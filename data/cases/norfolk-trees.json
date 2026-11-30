@@ -1,7 +1,7 @@
 {
   "id": "norfolk-trees",
   "title": "Norfolk's street trees: the rules that protect them, and whether the City maintains them",
-  "summary": "The City's own records show request-driven tree care with a documented backlog: in FY2021-FY2023 its budget reported fulfilling 5-9% of street-tree pruning requests, a draft City Auditor report says Forestry has been unable to adopt a proactive maintenance program, and the tree inventory has not been officially re-done since about 2000. They do not show that the City prefers cutting to maintaining: contracted work, an aging tree population, the pandemic, Dominion Energy and the Navy all play a part.",
+  "summary": "What the records show as of November 30, 2026. The City cares for street trees mainly on request and by safety priority, with a documented backlog: its FY2024 budget reported fulfilling 5-9% of street-tree pruning requests in FY2021-FY2022 (actual), with 5% projected for FY2023, a draft April 2023 City Auditor report says Forestry has been unable to adopt a proactive maintenance program, the City's own page says its crews can't prune every tree each year, and the tree inventory has not been officially re-done since about 2000. Requests kept coming: the FY2026 book reports 1,723 pruning requests received in FY2023 and 1,790 in FY2024. Since FY2025 the budget books no longer report what share of requests were fulfilled, and the FY2027 book measures trees planted (700 adopted) instead. The records don't show that the City prefers cutting to maintaining: the City added $250,000 (FY2024) and $400,000 (FY2025) for tree-care contracts to remove decaying trees and cut the pandemic backlog, and the FY2027 budget adds a second Forestry Supervisor (the FY2024 budget had left one unfunded) while showing one fewer Forestry Crew Leader. An aging tree population, Dominion Energy's line clearing and the Navy also play a part. A $4 million federal urban forestry grant Council accepted in November 2024 is designated for the St. Paul's Blue/Greenway park's operations and maintenance; the City's letter doesn't mention street trees. The City Code makes harming a city tree without a permit a misdemeanor, and the City's mitigation standards set replanting or payments; the Tree Commission, nine Council appointees, only advises and is to report to Council each year. WHRO reported in July 2026 a goal of 30% canopy by 2040, against about 26% now.",
   "steward": "Jason Edelman (Siren operator)",
   "license": "CC-BY-4.0",
   "findings": [
@@ -14,13 +14,13 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/78214/10-Department-Budgets"
       },
       "quote": "Percent of street tree pruning requests fulfilled",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreify3tf33lpxbpg3wcopfx55jnkitaj3y3a6jscdbpdtlmowxomoee",
         "bytes": 4403562,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -33,13 +33,27 @@
     {
       "id": "measure-dropped",
       "stance": "context",
-      "claim": "The researcher found the fulfillment measure absent from the FY2025 and FY2026 budget books, and the FY2027 book replaces pruning measures with trees planted. Not yet re-checked by a second reader.",
+      "claim": "The FY2027 adopted budget measures the Park and Forestry Operations program's tree work by the number of trees planted: a target of 1,000, N/A for FY2024 and FY2025 actuals, 700 projected for FY2026 and 700 adopted for FY2027. The FY2025 and FY2026 books measured street tree pruning requests received instead (see pruning-requests-fy2025 and pruning-requests-fy2026); none of the three shows the percent of requests fulfilled that the FY2024 book reported.",
       "source": {
-        "title": "City of Norfolk FY2027 Adopted Budget, Department Budgets",
+        "title": "City of Norfolk, Adopted FY 2027 Budget: Department Budgets",
         "url": "https://www.norfolk.gov/DocumentCenter/View/114013/09-Department-Budgets"
       },
-      "unverified": true,
-      "found_by": "Claude research agent for Siren, 2026-11-04"
+      "quote": "Number of trees planted 1,000 N/A N/A 700 700",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiarhcnarkmm3a5mnz3sqjf26e5gkc7ozztdopmany5pakdyj7ipsm",
+        "bytes": 4324999,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Number of trees planted 1,000 N/A N/A 700 700",
+        "prefix": "1,560 1,566 1,297 1,600 1,700 ",
+        "suffix": " Park Planning and Development Safe"
+      }
     },
     {
       "id": "audit-not-proactive",
@@ -50,13 +64,13 @@
         "url": "https://www.norfolkpubliclibrary.org/DocumentCenter/View/77060/Ground-Maintenance-Audit-Report"
       },
       "quote": "Forestry has been unable to adopt a pro-active tree maintenance program",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreibmhjh763nzispgqajlgtf57vgazugdqm2shkpebbb7prhjveiau4",
         "bytes": 6426762,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -75,13 +89,13 @@
         "url": "https://www.norfolkpubliclibrary.org/DocumentCenter/View/77060/Ground-Maintenance-Audit-Report"
       },
       "quote": "1,408 - Not completed requests at June 30, 2022",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreibmhjh763nzispgqajlgtf57vgazugdqm2shkpebbb7prhjveiau4",
         "bytes": 6426762,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -100,13 +114,13 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/78214/10-Department-Budgets"
       },
       "quote": "The supervisor will allow the existing staff to be split into two crews",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreify3tf33lpxbpg3wcopfx55jnkitaj3y3a6jscdbpdtlmowxomoee",
         "bytes": 4403562,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -125,13 +139,13 @@
         "url": "https://gicinc.org/wp-content/uploads/Norfolk_VA_TSW_Report.pdf"
       },
       "quote": "Norfolk does not currently have an UFMP",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreif4dvueirgyz3hzoi56qafdbsf2ivzru4eomorsvstbwyzd3hofze",
         "bytes": 6166948,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -150,13 +164,13 @@
         "url": "https://gicinc.org/wp-content/uploads/Norfolk_VA_TSW_Report.pdf"
       },
       "quote": "the city lacks the resource allocation to conduct a city-wide assessment",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreif4dvueirgyz3hzoi56qafdbsf2ivzru4eomorsvstbwyzd3hofze",
         "bytes": 6166948,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -175,13 +189,13 @@
         "url": "https://norfolk.gov/5460/Urban-Forestry"
       },
       "quote": "The main priority of the city's tree management is public safety",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreihh4wvle3e2muc7y36ncy63tsqi274oynz3t3wwfjjad3ykqjsoja",
-        "bytes": 105851,
-        "read": "2026-11-09",
+        "cid": "bafkreidkfpeqgef7yrtiqbh734jt2nfrdytgbpjg6rj2jqbd7rnvd5oezi",
+        "bytes": 107327,
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -200,13 +214,13 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/78214/10-Department-Budgets"
       },
       "quote": "Technical adjustment to support a $250,000 contractual increase in expenses and increased utilization of the city's tree care maintenance contract. The contract is used to remove decaying or diseased trees throughout the city.",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreify3tf33lpxbpg3wcopfx55jnkitaj3y3a6jscdbpdtlmowxomoee",
         "bytes": 4403562,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -225,13 +239,13 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/88686/08-Department-Budgets"
       },
       "quote": "decrease the backlog of tree maintenance that built up during the pandemic",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreibmbyayoe7xu6onux6cn35lcwii273osakifcyigiaff3oj27u27a",
         "bytes": 1884469,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -250,13 +264,13 @@
         "url": "https://www.norfolkpubliclibrary.org/DocumentCenter/View/77060/Ground-Maintenance-Audit-Report"
       },
       "quote": "aging tree population has contributed to",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreibmhjh763nzispgqajlgtf57vgazugdqm2shkpebbb7prhjveiau4",
         "bytes": 6426762,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -275,13 +289,13 @@
         "url": "https://www.dominionenergy.com/safety/electric-safety/tree-trimming-and-powerlines/va-tree-trimming-and-powerlines"
       },
       "quote": "Nearly all of our neighborhood power lines are cleared on a four year cycle",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreicut22uheg3mlm25rchzcfltdus2y764a6r6r3sh4gi76o3gknb7u",
-        "bytes": 258714,
-        "read": "2026-11-09",
+        "cid": "bafkreiaywqqxjkfmohqsad7xdoxpl2er7xqwwn5q74ym4vsmm2ydcfo4s4",
+        "bytes": 259048,
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -300,13 +314,13 @@
         "url": "https://treefund.org/wp-content/uploads/2016/06/Hauer-et-al-article-from-Arborist-News__2016_06.pdf"
       },
       "quote": "6.6-year",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreicbmox3sollv2yc2lop3ybf72kcl6wfae2w26npvo75lejm4ha5de",
         "bytes": 402785,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -337,12 +351,12 @@
       },
       "quote": "it shall be unlawful for any person except an authorized employee of the bureau of parks and forestry to perform any of the following acts on city-owned property without first obtaining a permit from the director",
       "found_by": "Claude research agent for Siren, 2026-11-04",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreigvsdckgpimwu4sulzok2rrtpfuhhpnjthd6smbdh46uv5ic2zkyi",
         "bytes": 827673,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -362,12 +376,12 @@
       },
       "quote": "Each day a violation continues shall be deemed a new violation",
       "found_by": "Claude research agent for Siren, 2026-11-04",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreigvsdckgpimwu4sulzok2rrtpfuhhpnjthd6smbdh46uv5ic2zkyi",
         "bytes": 827673,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -387,12 +401,12 @@
       },
       "quote": "shall be used solely for the purpose of enhancing urban forestry programs and operations",
       "found_by": "Claude research agent for Siren, 2026-11-04",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreigvsdckgpimwu4sulzok2rrtpfuhhpnjthd6smbdh46uv5ic2zkyi",
         "bytes": 827673,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -412,12 +426,12 @@
       },
       "quote": "within the resource protection area or intensely developed areas in the Chesapeake Bay Preservation Area Overlay District without first obtaining a permit from the director",
       "found_by": "Claude research agent for Siren, 2026-11-04",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreigvsdckgpimwu4sulzok2rrtpfuhhpnjthd6smbdh46uv5ic2zkyi",
         "bytes": 827673,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -437,12 +451,12 @@
       },
       "quote": "Residents of Norfolk may apply for a permit to prune and trim city trees located between the curbs and sidewalks",
       "found_by": "Claude research agent for Siren, 2026-11-04",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreigvsdckgpimwu4sulzok2rrtpfuhhpnjthd6smbdh46uv5ic2zkyi",
         "bytes": 827673,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -462,12 +476,12 @@
       },
       "quote": "To direct a comprehensive municipal forestry program encompassing natural resource conservation, preventative, corrective and routine maintenance, and reforestation components",
       "found_by": "Claude research agent for Siren, 2026-11-04",
-      "checked": "2026-11-09",
+      "checked": "2026-11-30",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreigvsdckgpimwu4sulzok2rrtpfuhhpnjthd6smbdh46uv5ic2zkyi",
         "bytes": 827673,
-        "read": "2026-11-09",
+        "read": "2026-11-30",
         "via": "live"
       },
       "selector": {
@@ -476,12 +490,356 @@
         "prefix": "the following responsibilities: (a) ",
         "suffix": ". (b) To administer the tree ordinance"
       }
+    },
+    {
+      "id": "pruning-requests-fy2025",
+      "stance": "context",
+      "claim": "The FY2025 adopted budget reports 1,367 street tree pruning requests received in FY2022 (actual) and 1,723 in FY2023 (actual), with 1,400 projected for FY2024 and 1,400 adopted for FY2025, against a target of 1,384.",
+      "source": {
+        "title": "City of Norfolk, Adopted FY 2025 Budget: Department Budgets",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88686/08-Department-Budgets"
+      },
+      "quote": "Number of street tree pruning requests received 1,384 1,367 1,723 1,400 1,400",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibmbyayoe7xu6onux6cn35lcwii273osakifcyigiaff3oj27u27a",
+        "bytes": 1884469,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Number of street tree pruning requests received 1,384 1,367 1,723 1,400 1,400",
+        "prefix": "incident responses 830 N/A N/A 730 730 ",
+        "suffix": " Percent of city properties maintained"
+      }
+    },
+    {
+      "id": "pruning-requests-fy2026",
+      "stance": "context",
+      "claim": "The FY2026 adopted budget reports 1,723 street tree pruning requests received in FY2023 (actual) and 1,790 in FY2024 (actual), with 1,800 projected for FY2025 and 1,800 adopted for FY2026, against a target of 1,790.",
+      "source": {
+        "title": "City of Norfolk, Adopted FY 2026 Budget: Department Budgets",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/102264/09-Department-Budgets"
+      },
+      "quote": "Number of street tree pruning requests received 1,790 1,723 1,790 1,800 1,800",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih2mwrrp2neydxewpk47d4mnmpkmg25ojoso3opnmb4ytxgln255u",
+        "bytes": 1529699,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Number of street tree pruning requests received 1,790 1,723 1,790 1,800 1,800",
+        "prefix": "responses 1,560 N/A 1,566 1,600 1,600 ",
+        "suffix": " Percent of city properties maintained"
+      }
+    },
+    {
+      "id": "fy2027-forestry-supervisor",
+      "stance": "weakens",
+      "claim": "The FY2027 adopted budget's Parks and Recreation position summary shows Forestry Supervisor positions rising from 1.0 adopted in FY2026 to 2.0 adopted in FY2027.",
+      "source": {
+        "title": "City of Norfolk, Adopted FY 2027 Budget: Department Budgets",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/114013/09-Department-Budgets"
+      },
+      "quote": "Forestry Supervisor 1.0 1.0 2.0",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiarhcnarkmm3a5mnz3sqjf26e5gkc7ozztdopmany5pakdyj7ipsm",
+        "bytes": 4324999,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Forestry Supervisor 1.0 1.0 2.0",
+        "prefix": "1.0 Forestry Crew Leader 6.0 (1.0) 5.0 ",
+        "suffix": " Groundskeeper Crew Leader 23.0 0.0"
+      }
+    },
+    {
+      "id": "fy2027-forestry-crew-leader",
+      "stance": "context",
+      "claim": "The same position summary shows Forestry Crew Leader positions falling from 6.0 adopted in FY2026 to 5.0 adopted in FY2027.",
+      "source": {
+        "title": "City of Norfolk, Adopted FY 2027 Budget: Department Budgets",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/114013/09-Department-Budgets"
+      },
+      "quote": "Forestry Crew Leader 6.0 (1.0) 5.0",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiarhcnarkmm3a5mnz3sqjf26e5gkc7ozztdopmany5pakdyj7ipsm",
+        "bytes": 4324999,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Forestry Crew Leader 6.0 (1.0) 5.0",
+        "prefix": "Monitoring Specialist I 1.0 0.0 1.0 ",
+        "suffix": " Forestry Supervisor 1.0 1.0 2.0"
+      }
+    },
+    {
+      "id": "fy2027-program-budget",
+      "stance": "context",
+      "claim": "The Park and Forestry Operations program, which covers mowing, landscaping, litter control and playgrounds as well as tree pruning, removal and planting, is budgeted at $13,139,514 adopted for FY2027, up from $12,661,811 adopted for FY2026 ($11,416,476 and $12,414,957 actual in FY2024 and FY2025). The budget does not split out tree work.",
+      "source": {
+        "title": "City of Norfolk, Adopted FY 2027 Budget: Department Budgets",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/114013/09-Department-Budgets"
+      },
+      "quote": "Park and Forestry Operations 11,416,476 12,414,957 12,661,811 13,139,514",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiarhcnarkmm3a5mnz3sqjf26e5gkc7ozztdopmany5pakdyj7ipsm",
+        "bytes": 4324999,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Park and Forestry Operations 11,416,476 12,414,957 12,661,811 13,139,514",
+        "prefix": "1,155,346 1,074,618 1,088,086 ",
+        "suffix": " Park Planning and Development 190,775"
+      }
+    },
+    {
+      "id": "tree-count",
+      "stance": "context",
+      "claim": "The City's urban forestry page says Parks and Recreation tree crews manage about 200,000 trees, about 80,000 of them street trees.",
+      "source": {
+        "title": "City of Norfolk: Urban Forestry",
+        "url": "https://norfolk.gov/5460/Urban-Forestry"
+      },
+      "quote": "approximately 200,000 trees throughout the city, 80,000 of which are considered street trees",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidkfpeqgef7yrtiqbh734jt2nfrdytgbpjg6rj2jqbd7rnvd5oezi",
+        "bytes": 107327,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "approximately 200,000 trees throughout the city, 80,000 of which are considered street trees",
+        "prefix": "are responsible for the management of ",
+        "suffix": " (trees that line the city's streets,"
+      }
+    },
+    {
+      "id": "cannot-prune-all",
+      "stance": "confirms",
+      "claim": "The City's urban forestry page says that, because of the amount of safety-related work, its crews only remove crape myrtle base sprouts as necessary in winter, and that its crews can't prune all crape myrtles or other trees each year; it asks residents to remove small sprouts and limbs on city trees next to their property.",
+      "source": {
+        "title": "City of Norfolk: Urban Forestry",
+        "url": "https://norfolk.gov/5460/Urban-Forestry"
+      },
+      "quote": "Since it is not possible for city tree crews to prune all crape myrtles or other trees each year",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidkfpeqgef7yrtiqbh734jt2nfrdytgbpjg6rj2jqbd7rnvd5oezi",
+        "bytes": 107327,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Since it is not possible for city tree crews to prune all crape myrtles or other trees each year",
+        "prefix": "necessary, during the winter months. ",
+        "suffix": ", residents are encouraged to remove"
+      }
+    },
+    {
+      "id": "mitigation-fines",
+      "stance": "rules",
+      "claim": "The City's tree mitigation standards (2015) set payments for topping, improper or unpermitted pruning, or other damage to a city tree where the tree may recover, as assessed by the City Forester: $150 per tree for a first incident (at most $300 for a first incident on a single-family lot) and $300 per tree for any further incident.",
+      "source": {
+        "title": "City of Norfolk: Norfolk tree mitigation standards (2015)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/23107/Norfolk-tree-mitigation-standards-2015"
+      },
+      "quote": "$150.00 per tree for first incident (not to exceed $300.00 for first incident for single family residential lots) and $300.00 per tree for any additional incident",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicwdxrjpakvlw5wfxs65nxax2x6kbxesubjkk5ehflsv5744kotpa",
+        "bytes": 2227393,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "$150.00 per tree for first incident (not to exceed $300.00 for first incident for single family residential lots) and $300.00 per tree for any additional incident",
+        "prefix": "is approved See required payment. ",
+        "suffix": " 1 inch caliper of new tree shall be"
+      }
+    },
+    {
+      "id": "mitigation-replanting",
+      "stance": "rules",
+      "claim": "Under the same standards, when a city tree other than a crape myrtle is damaged to the point it must be removed, the property owner is responsible for removing it, and replacement planting is 2 inches of caliper per inch of trunk diameter for trees up to 23 inches and 4 inches per inch for trees 24 inches or more, or a payment of $200 or $400 per inch of diameter where there is no room or payment is approved.",
+      "source": {
+        "title": "City of Norfolk: Norfolk tree mitigation standards (2015)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/23107/Norfolk-tree-mitigation-standards-2015"
+      },
+      "quote": "Trees greater than or equal to 24 inches DBH: 4 inches of caliper shall be planted for every 1 inch diameter of tree damaged and subsequently removed.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicwdxrjpakvlw5wfxs65nxax2x6kbxesubjkk5ehflsv5744kotpa",
+        "bytes": 2227393,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Trees greater than or equal to 24 inches DBH: 4 inches of caliper shall be planted for every 1 inch diameter of tree damaged and subsequently removed.",
+        "prefix": "be at least 2 inch caliper in size.  ",
+        "suffix": " New trees shall be at least 2 inch"
+      }
+    },
+    {
+      "id": "tree-commission-annual-report",
+      "stance": "rules",
+      "claim": "City Code sec. 45-30(h), in the Code as abstracted in April 2016, lists among the Tree Commission's duties preparing and submitting an annual report to the council and presenting annually.",
+      "source": {
+        "title": "Code of Ordinances, City of Norfolk (abstracted April 2016), Virginia Tree Ordinance Database, Virginia Tech",
+        "url": "https://vtod.frec.vt.edu/Documents/Norfolk.pdf"
+      },
+      "quote": "Prepare and submit an annual report to the council and make presentations on an annual basis and as requested by the council",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigvsdckgpimwu4sulzok2rrtpfuhhpnjthd6smbdh46uv5ic2zkyi",
+        "bytes": 827673,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Prepare and submit an annual report to the council and make presentations on an annual basis and as requested by the council",
+        "prefix": "recreation, parks, open spaces; (h) ",
+        "suffix": "; (i) The tree commission is"
+      }
+    },
+    {
+      "id": "tree-commission-advisory",
+      "stance": "who_decides",
+      "claim": "City Code sec. 45-27 (as abstracted in April 2016) creates the Norfolk Tree Commission to act in an advisory capacity to the director; this section gives it no decision-making power.",
+      "source": {
+        "title": "Code of Ordinances, City of Norfolk (abstracted April 2016), Virginia Tree Ordinance Database, Virginia Tech",
+        "url": "https://vtod.frec.vt.edu/Documents/Norfolk.pdf"
+      },
+      "quote": "which shall act in an advisory capacity to the director",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigvsdckgpimwu4sulzok2rrtpfuhhpnjthd6smbdh46uv5ic2zkyi",
+        "bytes": 827673,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "which shall act in an advisory capacity to the director",
+        "prefix": "designated as \"tree commission,\" and ",
+        "suffix": ". (Ord. No. 41,728, § 1, 2-15-05) Sec."
+      }
+    },
+    {
+      "id": "tree-commission-appointed",
+      "stance": "who_decides",
+      "claim": "The City's Tree Commission page says the board has nine commissioners appointed by City Council for three-year terms, and that it advises the City on policies concerning trees and other vegetation.",
+      "source": {
+        "title": "City of Norfolk: Tree Commission",
+        "url": "https://www.norfolk.gov/6553/Tree-Commission"
+      },
+      "quote": "The board is composed of nine commissioners, appointed by the City Council for a term of three years.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidh3lskzcedzkadvhcol6tn6zd3xqjhkqwjys35x2endnbhsg7rfy",
+        "bytes": 147461,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The board is composed of nine commissioners, appointed by the City Council for a term of three years.",
+        "prefix": ". Board Details ",
+        "suffix": ""
+      }
+    },
+    {
+      "id": "canopy-goal",
+      "stance": "context",
+      "claim": "WHRO reported (July 14, 2026) that Norfolk wants 30% urban tree canopy by 2040 and is at about 26%.",
+      "source": {
+        "title": "WHRO, \"A Norfolk couple's quest to save a live oak tree from development\" (July 14, 2026)",
+        "url": "https://www.whro.org/environment/2026-07-14/a-norfolk-couples-quest-to-save-a-live-oak-tree-from-development"
+      },
+      "quote": "Norfolk wants to achieve 30% urban tree canopy by 2040, meaning 30% of land in the city would be covered by trees. It's currently at about 26%.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigqb5ziq2k5ps4j6wfamu2bvn6u4jydhirohqzi7qaspfk2tzp2nu",
+        "bytes": 184166,
+        "read": "2026-11-30",
+        "via": "live"
+      }
+    },
+    {
+      "id": "usfs-grant-blue-greenway",
+      "stance": "context",
+      "claim": "City Council unanimously approved, on November 12, 2024, a $4,000,000 grant agreement with the USDA Forest Service under its Inflation Reduction Act Urban and Community Forestry program for the St. Paul's Blue/Greenway project. The City's transmittal letter says the funds are designated for the Blue/Greenway Park's operations and maintenance (including \"Norfolk Green Crews\" maintaining it and the Ohio Creek Watershed and Norfolk Resilience Park); the letter does not mention street-tree care.",
+      "source": {
+        "title": "Norfolk City Council, Ordinance No. 49793 (USDA Forest Service grant agreement, St. Paul's Blue Greenway)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=4999"
+      },
+      "quote": "The grant funds are specifically designated for operations and maintenance costs associated with the Blue/Greenway Park.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-11-30",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihwu7c7nxqlsfnellm4pxw3kfwfif2kt36r5vshocz462cf52roxe",
+        "bytes": 35349,
+        "read": "2026-11-30",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The grant funds are specifically designated for operations and maintenance costs associated with the Blue/Greenway Park.",
+        "prefix": "Watershed and Norfolk Resilience Park. ",
+        "suffix": " Park construction is anticipated to"
+      }
     }
   ],
   "what_would_help": [
     {
-      "text": "Fund the Forestry Supervisor the department requested for FY2024, so staff can work as two crews.",
-      "finding": "supervisor-not-funded"
+      "text": "Say whether the second Forestry Supervisor in the FY2027 budget lets staff work as two crews, as the FY2024 request said it would.",
+      "finding": "fy2027-forestry-supervisor"
     },
     {
       "text": "Restore the 'percent of pruning requests fulfilled' measure in the budget, so progress can be tracked.",
@@ -501,9 +859,17 @@
     "A Forestry work-order export with the number of trees per order, request source, priority, and whether a City crew or a contractor did the work.",
     "The open pruning-request backlog by priority and age, and the data behind the FY2021-FY2024 'requests fulfilled' measure.",
     "Any street tree or urban forest management plan, pruning-cycle policy, and the final version of the 2023 Ground Maintenance audit.",
-    "Tree Commission annual reports and minutes since 2018."
+    "Tree Commission annual reports and minutes since 2018.",
+    "Forestry's list of street trees scheduled for removal, with the planned removal date and the condition or reason for each.",
+    "The written criteria Forestry uses to decide that a street tree is removed rather than pruned, the position that approves a removal, and counts of removals by request source (with names left out).",
+    "The canopy study behind the 30%-by-2040 goal and the current canopy figure, and any plan adopted to reach it."
   ],
   "pending": [
-    "Canopy change 2014-2021 from the USGS/Chesapeake Conservancy 1-m land cover (researcher computed about -2.4%); not yet re-checked."
-  ]
+    "Canopy change 2014-2021 from the USGS/Chesapeake Conservancy 1-m land cover (researcher computed about -2.4%); not yet re-checked. WHRO's July 2026 figure of about 26% canopy (canopy-goal) has no City source found yet.",
+    "Whether the FY2027 position changes (one fewer Forestry Crew Leader, a second Forestry Supervisor) let tree staff work as two crews; the budget book doesn't explain the change.",
+    "Tree Commission annual reports: the City's DocumentCenter links for the 2020 and 2022 reports returned 404 on November 30, 2026, and no later report was found online.",
+    "City Code sec. 45 is cited from Virginia Tech's April 2016 abstract; the current Code (Municode) wasn't read, so later amendments aren't reflected.",
+    "The unverified finding tree-commission cites City Code sec. 45-27 for the annual report; the Code abstract puts that duty in sec. 45-30(h) (verified as tree-commission-annual-report). It is kept, labeled unverified, because test/plugins.test.js uses it as its unverified example; the steward may drop it with that test."
+  ],
+  "reviewed": "2026-11-30"
 }
