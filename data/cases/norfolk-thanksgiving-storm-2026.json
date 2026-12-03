@@ -1,0 +1,593 @@
+{
+  "id": "norfolk-thanksgiving-storm-2026",
+  "title": "What did the Thanksgiving 2026 nor'easter do in Norfolk, and will state or federal disaster help follow?",
+  "summary": "As of December 3, 2026: the November 25-26 nor'easter brought Norfolk its fourth-highest storm surge on record (7.59 feet at Sewell's Point, per City officials to WHRO, December 1). The City Manager, as Director of Emergency Management, declared a local emergency on November 25; Council's December 1 agenda carried the resolution confirming it, but the result isn't in a public record yet. The Governor declared a statewide emergency effective November 27 for 30 days. The City submitted its Initial Damage Assessment through VDEM on November 30: about $18 million on 249 homes, about $22 million on 12 commercial properties, and about $4.44 million in City costs, all preliminary. Whether federal help follows is not settled: VDEM decides whether the Commonwealth pursues a Presidential Major Disaster Declaration, the Governor would make the request, and residents can apply for FEMA Individual Assistance only if a Presidential declaration authorizes it. The worst public damage was the Ocean View Beach Park knee wall; repair bids close December 9, with construction expected in spring 2027 (WHRO).",
+  "steward": "Jason Edelman (Siren operator)",
+  "license": "CC-BY-4.0",
+  "reviewed": "2026-12-03",
+  "findings": [
+    {
+      "id": "surge-rank",
+      "stance": "context",
+      "claim": "WHRO reported on December 1, 2026, from City officials, that the Thanksgiving storm was Norfolk's fourth-highest storm surge on record, with the Sewell's Point tide gauge reaching 7.59 feet.",
+      "source": {
+        "title": "WHRO, \"Norfolk still cleaning up from Thanksgiving nor'easter, the city's fourth-highest storm on record\" (December 1, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-01/norfolk-still-cleaning-up-from-thanksgiving-noreaster-the-citys-fourth-highest-storm-on-record"
+      },
+      "quote": "The Thanksgiving storm will go down as the 4th-highest storm-surge event on record for Norfolk, where data at Sewell's Point dates to 1927. The tide gauge reached 7.59 feet",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreievznjmown2u2f62blfi53uvtvxdrojhqhc2moc5kikrjbtip6b6y",
+        "bytes": 160469,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The Thanksgiving storm will go down as the 4th-highest storm-surge event on record for Norfolk, where data at Sewell's Point dates to 1927. The tide gauge reached 7.59 feet",
+        "prefix": "does the Thanksgiving storm rank? ",
+        "suffix": " when high tide peaked in the 10 a.m."
+      }
+    },
+    {
+      "id": "rescues",
+      "stance": "context",
+      "claim": "WHRO reported that Norfolk Fire-Rescue answered 45 water-rescue calls and rescued 39 people and two dogs, with no injuries reported.",
+      "source": {
+        "title": "WHRO, \"Norfolk still cleaning up from Thanksgiving nor'easter, the city's fourth-highest storm on record\" (December 1, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-01/norfolk-still-cleaning-up-from-thanksgiving-noreaster-the-citys-fourth-highest-storm-on-record"
+      },
+      "quote": "Norfolk Fire-Rescue was responsible for the primary water rescue efforts, responding to 45 calls and rescuing 39 people and two dogs while reporting no injuries.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreievznjmown2u2f62blfi53uvtvxdrojhqhc2moc5kikrjbtip6b6y",
+        "bytes": 160469,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Norfolk Fire-Rescue was responsible for the primary water rescue efforts, responding to 45 calls and rescuing 39 people and two dogs while reporting no injuries.",
+        "prefix": "received 3,877 emergency calls. ",
+        "suffix": " Norfolk Police responded to three"
+      }
+    },
+    {
+      "id": "ida-submitted",
+      "stance": "confirms",
+      "claim": "The City says it finished its Initial Damage Assessment and submitted it through the Virginia Department of Emergency Management by 5 p.m. on November 30, 2026: the first step toward any state or federal aid.",
+      "source": {
+        "title": "City of Norfolk, Thanksgiving Storm recovery page (read 2026-12-03)",
+        "url": "https://www.norfolk.gov/ThanksgivingStorm"
+      },
+      "quote": "The City finalized its Initial Damage Assessment (IDA) and submitted through the Virginia Department of Emergency Management (VDEM) by 5 p.m. on November 30.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigrsyvmzub3lprqgyvwzgoo3tg6a5bx6dmy4nnyzb5rqvmclctyl4",
+        "bytes": 258508,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The City finalized its Initial Damage Assessment (IDA) and submitted through the Virginia Department of Emergency Management (VDEM) by 5 p.m. on November 30.",
+        "prefix": "community in the months ahead. ",
+        "suffix": " This information will assist the"
+      }
+    },
+    {
+      "id": "residential-damage",
+      "stance": "confirms",
+      "claim": "The City's preliminary assessment counted 249 damaged homes with about $18 million in estimated damage.",
+      "source": {
+        "title": "City of Norfolk, Thanksgiving Storm recovery page (read 2026-12-03)",
+        "url": "https://www.norfolk.gov/ThanksgivingStorm"
+      },
+      "quote": "A total of 249 residential properties were identified as having sustained approximately $18 million in estimated damages",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigrsyvmzub3lprqgyvwzgoo3tg6a5bx6dmy4nnyzb5rqvmclctyl4",
+        "bytes": 258508,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A total of 249 residential properties were identified as having sustained approximately $18 million in estimated damages",
+        "prefix": "Residential Property Damage: ",
+        "suffix": " Affected: 95 properties (5% of"
+      }
+    },
+    {
+      "id": "commercial-damage",
+      "stance": "confirms",
+      "claim": "The City's preliminary assessment counted 12 damaged commercial properties with about $22 million in estimated damage.",
+      "source": {
+        "title": "City of Norfolk, Thanksgiving Storm recovery page (read 2026-12-03)",
+        "url": "https://www.norfolk.gov/ThanksgivingStorm"
+      },
+      "quote": "A total of 12 commercial properties were identified as having sustained approximately $22 million in estimated damages",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigrsyvmzub3lprqgyvwzgoo3tg6a5bx6dmy4nnyzb5rqvmclctyl4",
+        "bytes": 258508,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A total of 12 commercial properties were identified as having sustained approximately $22 million in estimated damages",
+        "prefix": "value) Commercial Property Damage: ",
+        "suffix": " Affected: 2 properties Minor: 10"
+      }
+    },
+    {
+      "id": "city-costs",
+      "stance": "confirms",
+      "claim": "The City's Office of Emergency Management put the City's own preliminary storm costs, with Norfolk Public Schools, at about $4.44 million.",
+      "source": {
+        "title": "City of Norfolk, Thanksgiving Storm recovery page (read 2026-12-03)",
+        "url": "https://www.norfolk.gov/ThanksgivingStorm"
+      },
+      "quote": "compiled preliminary costs totaling approximately $4.44 million for storm preparation, response, debris removal, recovery operations, and damage to public infrastructure",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigrsyvmzub3lprqgyvwzgoo3tg6a5bx6dmy4nnyzb5rqvmclctyl4",
+        "bytes": 258508,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "compiled preliminary costs totaling approximately $4.44 million for storm preparation, response, debris removal, recovery operations, and damage to public infrastructure",
+        "prefix": "Office of Emergency Management (OEM) ",
+        "suffix": ". To self-report damage in the City's"
+      }
+    },
+    {
+      "id": "figures-preliminary",
+      "stance": "weakens",
+      "claim": "The City says the damage figures are preliminary and that submitting them does not guarantee federal assistance or reimbursement.",
+      "source": {
+        "title": "City of Norfolk, Thanksgiving Storm recovery page (read 2026-12-03)",
+        "url": "https://www.norfolk.gov/ThanksgivingStorm"
+      },
+      "quote": "It is important to note that these figures are preliminary and will continue to be refined as additional information becomes available and recovery operations progress. The submission of the IDA does not guarantee federal assistance or reimbursement.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigrsyvmzub3lprqgyvwzgoo3tg6a5bx6dmy4nnyzb5rqvmclctyl4",
+        "bytes": 258508,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "It is important to note that these figures are preliminary and will continue to be refined as additional information becomes available and recovery operations progress. The submission of the IDA does not guarantee federal assistance or reimbursement.",
+        "prefix": "Major Disaster Declaration. ",
+        "suffix": " OEM will continue working with VDEM"
+      }
+    },
+    {
+      "id": "ia-needs-presidential",
+      "stance": "rules",
+      "claim": "Residents can apply for FEMA Individual Assistance only if a Presidential disaster declaration authorizes it for Norfolk; the local and state declarations alone do not.",
+      "source": {
+        "title": "City of Norfolk, Thanksgiving Storm recovery page (read 2026-12-03)",
+        "url": "https://www.norfolk.gov/ThanksgivingStorm"
+      },
+      "quote": "A Presidential disaster declaration authorizing FEMA Individual Assistance for Norfolk would be necessary for residents to apply for that assistance.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigrsyvmzub3lprqgyvwzgoo3tg6a5bx6dmy4nnyzb5rqvmclctyl4",
+        "bytes": 258508,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A Presidential disaster declaration authorizing FEMA Individual Assistance for Norfolk would be necessary for residents to apply for that assistance.",
+        "prefix": "financial assistance available. ",
+        "suffix": " Crews continue clean-up efforts"
+      }
+    },
+    {
+      "id": "next-steps-vdem",
+      "stance": "who_decides",
+      "claim": "The City says VDEM will decide, from what Norfolk and other localities submitted, whether the Commonwealth pursues a Presidential Major Disaster Declaration.",
+      "source": {
+        "title": "City of Norfolk, Thanksgiving Storm recovery page (read 2026-12-03)",
+        "url": "https://www.norfolk.gov/ThanksgivingStorm"
+      },
+      "quote": "VDEM will review the information submitted by Norfolk and other impacted localities to assist the Commonwealth in determining whether to pursue a Presidential Major Disaster Declaration.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigrsyvmzub3lprqgyvwzgoo3tg6a5bx6dmy4nnyzb5rqvmclctyl4",
+        "bytes": 258508,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "VDEM will review the information submitted by Norfolk and other impacted localities to assist the Commonwealth in determining whether to pursue a Presidential Major Disaster Declaration.",
+        "prefix": "StormHeadline . Next Steps ",
+        "suffix": " It is important to note that these"
+      }
+    },
+    {
+      "id": "governor-requests",
+      "stance": "who_decides",
+      "claim": "WHRO reported, from City officials, that any request for a federal declaration would come from the Governor.",
+      "source": {
+        "title": "WHRO, \"Norfolk still cleaning up from Thanksgiving nor'easter, the city's fourth-highest storm on record\" (December 1, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-01/norfolk-still-cleaning-up-from-thanksgiving-noreaster-the-citys-fourth-highest-storm-on-record"
+      },
+      "quote": "The formal request for a federal declaration would come from the governor.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreievznjmown2u2f62blfi53uvtvxdrojhqhc2moc5kikrjbtip6b6y",
+        "bytes": 160469,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The formal request for a federal declaration would come from the governor.",
+        "prefix": "Major Disaster Declaration. ",
+        "suffix": " Although the storm has passed, the"
+      }
+    },
+    {
+      "id": "federal-share",
+      "stance": "weakens",
+      "claim": "WHRO reported that FEMA generally pays at least 75% of eligible public costs under a federal declaration, but that no local or state declaration guarantees federal reimbursement.",
+      "source": {
+        "title": "WHRO, \"Norfolk still cleaning up from Thanksgiving nor'easter, the city's fourth-highest storm on record\" (December 1, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-01/norfolk-still-cleaning-up-from-thanksgiving-noreaster-the-citys-fourth-highest-storm-on-record"
+      },
+      "quote": "The federal cost share is generally at least 75% of eligible costs. However, neither a local nor a state declaration guarantees federal reimbursement.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreievznjmown2u2f62blfi53uvtvxdrojhqhc2moc5kikrjbtip6b6y",
+        "bytes": 160469,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The federal cost share is generally at least 75% of eligible costs. However, neither a local nor a state declaration guarantees federal reimbursement.",
+        "prefix": "of damaged public infrastructure. ",
+        "suffix": " Is the local emergency still in"
+      }
+    },
+    {
+      "id": "state-emergency",
+      "stance": "confirms",
+      "claim": "The Governor declared a statewide state of emergency for the storm, effective November 27, 2026, for 30 days unless amended or rescinded (that is, through late December).",
+      "source": {
+        "title": "Governor of Virginia, Executive Order 23 (2026): Declaration of a State of Emergency Due to Severe Coastal Storm",
+        "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-23-declaration-of-a-state-of-emergency-due-to-severe-coastal-storm.pdf"
+      },
+      "quote": "This Executive Order shall be effective November 27, 2026, and shall remain in full force and effect for 30 days",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidnvc6uyck65m54ac27eu2nrxew6u2husdndcffqjpneabpmoorxy",
+        "bytes": 226707,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "This Executive Order shall be effective November 27, 2026, and shall remain in full force and effect for 30 days",
+        "prefix": "Effective Date of this Executive Order ",
+        "suffix": " pursuant to § 44-146.17(A)(1) of the"
+      }
+    },
+    {
+      "id": "state-funds",
+      "stance": "context",
+      "claim": "The Governor authorized up to $250,000 in state sum-sufficient funds for state and local mission assignments and state response and recovery operations coordinated through VDEM.",
+      "source": {
+        "title": "Governor of Virginia, Executive Order 23 (2026): Declaration of a State of Emergency Due to Severe Coastal Storm",
+        "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-23-declaration-of-a-state-of-emergency-due-to-severe-coastal-storm.pdf"
+      },
+      "quote": "Authorization of a maximum of $250,000 in state sum sufficient funds for state and local government mission assignments and state response and recovery operations",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidnvc6uyck65m54ac27eu2nrxew6u2husdndcffqjpneabpmoorxy",
+        "bytes": 226707,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Authorization of a maximum of $250,000 in state sum sufficient funds for state and local government mission assignments and state response and recovery operations",
+        "prefix": "Virginia related to price gouging. 5. ",
+        "suffix": " authorized and coordinated through the"
+      }
+    },
+    {
+      "id": "vdem-evaluating",
+      "stance": "weakens",
+      "claim": "As of November 28, 2026, VDEM said the state was still evaluating the reported impacts and whether the damages were eligible costs, so further assistance was not yet decided.",
+      "source": {
+        "title": "Virginia Department of Emergency Management, November 2026 Coastal Storm Recovery",
+        "url": "https://www.vdem.virginia.gov/disaster-events/november-2026-coastal-storm-recovery/"
+      },
+      "quote": "The state will evaluate the reported impacts, determine whether the damages are eligible costs, and whether additional assistance is needed, and consider appropriate actions based on the findings.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibne52ijvwfjmkwrjfaaa3yfpjo5kxlj6bdkk2dkzcz64mordgnym",
+        "bytes": 74093,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The state will evaluate the reported impacts, determine whether the damages are eligible costs, and whether additional assistance is needed, and consider appropriate actions based on the findings.",
+        "prefix": "will inform the state's next steps. ",
+        "suffix": " State of Emergency Documents Governor"
+      }
+    },
+    {
+      "id": "council-confirmation-docketed",
+      "stance": "who_decides",
+      "claim": "Council's December 1, 2026 agenda carried a resolution confirming the local emergency the Director of Emergency Management declared on November 25, 2026 at 5 p.m. (the agenda shows it was docketed, not how Council voted).",
+      "source": {
+        "title": "Norfolk City Council agenda, December 1, 2026",
+        "url": "https://www.norfolk.gov/AgendaCenter/ViewFile/Agenda/_12012026-1330"
+      },
+      "quote": "A Resolution Confirming a Declaration of a State of Local Emergency Made on November 25, 2026, at 5:00 P.M. by the Director of Emergency Management for the City of Norfolk Pursuant to Virginia Code Section 44-146.21, Due To the Hazards of Storm and Flood Conditions.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreie4y3nuy32w46vpq34bmuozygfydyexz22rcbita6vct2ghbvmlly",
+        "bytes": 701172,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A Resolution Confirming a Declaration of a State of Local Emergency Made on November 25, 2026, at 5:00 P.M. by the Director of Emergency Management for the City of Norfolk Pursuant to Virginia Code Section 44-146.21, Due To the Hazards of Storm and Flood Conditions.",
+        "prefix": "Located at 200 E. Plume Street. ZͲϭϮ ",
+        "suffix": " ADJOURNMENT 3 CITY COUNCIL AGENDA"
+      }
+    },
+    {
+      "id": "code-confirmation",
+      "stance": "rules",
+      "claim": "State law lets the local emergency director declare an emergency when Council can't convene, but the declaration must then be confirmed by Council at its next regular meeting or a special meeting within 45 days, whichever comes first.",
+      "source": {
+        "title": "Code of Virginia § 44-146.21, Declaration of local emergency",
+        "url": "https://law.lis.virginia.gov/vacode/title44/chapter3.2/section44-146.21/"
+      },
+      "quote": "subject to confirmation by the governing body at its next regularly scheduled meeting or at a special meeting within 45 days of the declaration, whichever occurs first",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidm4vctrucejzocoub247nvietpcs5v4u5dgf2m57spqyp25a4tj4",
+        "bytes": 33421,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "subject to confirmation by the governing body at its next regularly scheduled meeting or at a special meeting within 45 days of the declaration, whichever occurs first",
+        "prefix": "the existence of a local emergency, ",
+        "suffix": ". The governing body, when in its"
+      }
+    },
+    {
+      "id": "code-ending",
+      "stance": "who_decides",
+      "claim": "Council, not the director, ends a declared local emergency once it judges all emergency actions have been taken.",
+      "source": {
+        "title": "Code of Virginia § 44-146.21, Declaration of local emergency",
+        "url": "https://law.lis.virginia.gov/vacode/title44/chapter3.2/section44-146.21/"
+      },
+      "quote": "The governing body, when in its judgment all emergency actions have been taken, shall take appropriate action to end the declared emergency.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidm4vctrucejzocoub247nvietpcs5v4u5dgf2m57spqyp25a4tj4",
+        "bytes": 33421,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The governing body, when in its judgment all emergency actions have been taken, shall take appropriate action to end the declared emergency.",
+        "prefix": "declaration, whichever occurs first. ",
+        "suffix": " B. A declaration of a local emergency"
+      }
+    },
+    {
+      "id": "director-is-city-manager",
+      "stance": "who_decides",
+      "claim": "Under the 2026 Emergency Operations Plan Council adopted on June 23, 2026, the City Manager is Norfolk's Director of Emergency Management.",
+      "source": {
+        "title": "Resolution No. 1980, adopting the City of Norfolk's 2026 Emergency Operations Plan (adopted June 23, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5859"
+      },
+      "quote": "This Resolution reappoints the City Manager as the City's Director of Emergency Management",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicj2fwhxnviy5l75nexie5gfvuvrv7yzsvphlfknwuyk3o7cw55rq",
+        "bytes": 36020,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "This Resolution reappoints the City Manager as the City's Director of Emergency Management",
+        "prefix": "Emergency Operations Plans. &#xa0; ",
+        "suffix": ", in accordance with the 2026 Emergency"
+      }
+    },
+    {
+      "id": "ocean-view-kneewall",
+      "stance": "context",
+      "claim": "WHRO reported, from City officials, that dune erosion at Ocean View Beach Park undermined the knee wall there and caused a major structural failure, the most significant infrastructure damage.",
+      "source": {
+        "title": "WHRO, \"Norfolk still cleaning up from Thanksgiving nor'easter, the city's fourth-highest storm on record\" (December 1, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-01/norfolk-still-cleaning-up-from-thanksgiving-noreaster-the-citys-fourth-highest-storm-on-record"
+      },
+      "quote": "The loss of dune support undermined the adjacent knee wall, resulting in a major structural failure of the wall, officials said.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreievznjmown2u2f62blfi53uvtvxdrojhqhc2moc5kikrjbtip6b6y",
+        "bytes": 160469,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The loss of dune support undermined the adjacent knee wall, resulting in a major structural failure of the wall, officials said.",
+        "prefix": "of the protective dune system. ",
+        "suffix": " City staff and consultants are"
+      }
+    },
+    {
+      "id": "kneewall-timeline",
+      "stance": "weakens",
+      "claim": "WHRO reported that bids for the knee wall repair close December 9, 2026, with construction expected to start in spring 2027, so the damaged area stays closed for months.",
+      "source": {
+        "title": "WHRO, \"Norfolk still cleaning up from Thanksgiving nor'easter, the city's fourth-highest storm on record\" (December 1, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-01/norfolk-still-cleaning-up-from-thanksgiving-noreaster-the-citys-fourth-highest-storm-on-record"
+      },
+      "quote": "The city is currently soliciting bids for the repair project, with bids scheduled to close on Dec. 9. Following bid review and contract award, construction is anticipated to begin in spring 2027.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreievznjmown2u2f62blfi53uvtvxdrojhqhc2moc5kikrjbtip6b6y",
+        "bytes": 160469,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The city is currently soliciting bids for the repair project, with bids scheduled to close on Dec. 9. Following bid review and contract award, construction is anticipated to begin in spring 2027.",
+        "prefix": "ensure it is safe for public access. ",
+        "suffix": " Photo by Katherine Hafner Waves from"
+      }
+    },
+    {
+      "id": "flood-infrastructure",
+      "stance": "context",
+      "claim": "WHRO reported that City officials said Norfolk's stormwater and flood protection infrastructure generally performed as expected; the one problem flagged was a backup generator at the Tidewater Drive and Wall Street pump station that failed to start, while the pump station kept running.",
+      "source": {
+        "title": "WHRO, \"Norfolk still cleaning up from Thanksgiving nor'easter, the city's fourth-highest storm on record\" (December 1, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-01/norfolk-still-cleaning-up-from-thanksgiving-noreaster-the-citys-fourth-highest-storm-on-record"
+      },
+      "quote": "The City's stormwater and flood protection infrastructure generally performed as expected during this historic storm event, Norfolk officials told WHRO.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreievznjmown2u2f62blfi53uvtvxdrojhqhc2moc5kikrjbtip6b6y",
+        "bytes": 160469,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The City's stormwater and flood protection infrastructure generally performed as expected during this historic storm event, Norfolk officials told WHRO.",
+        "prefix": "fail or underperform during the storm? ",
+        "suffix": " The only issue Norfolk flagged was at"
+      }
+    },
+    {
+      "id": "debris-curb",
+      "stance": "context",
+      "claim": "The City asks residents to put storm-related yard debris at the curb, with no Norfolk Cares request needed.",
+      "source": {
+        "title": "City of Norfolk, Thanksgiving Storm recovery page (read 2026-12-03)",
+        "url": "https://www.norfolk.gov/ThanksgivingStorm"
+      },
+      "quote": "Placing storm-related yard debris at the curb (no Norfolk Cares request needed)",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-03",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigrsyvmzub3lprqgyvwzgoo3tg6a5bx6dmy4nnyzb5rqvmclctyl4",
+        "bytes": 258508,
+        "read": "2026-12-03",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Placing storm-related yard debris at the curb (no Norfolk Cares request needed)",
+        "prefix": "can help speed these efforts by: ",
+        "suffix": " Bagging leaves and small debris Piling"
+      }
+    }
+  ],
+  "what_would_help": [
+    {
+      "text": "Report damage to homes and businesses in the City's CrisisTrack system, with photos, so the assessment counts it.",
+      "finding": "figures-preliminary"
+    },
+    {
+      "text": "Ask Council, when it next takes up the emergency, for a public account of what emergency contracts and spending the declaration authorized.",
+      "finding": "code-ending"
+    },
+    {
+      "text": "Ask the City to publish the Initial Damage Assessment it sent VDEM, with totals by neighborhood, so residents can see where damage was counted and where it may have been missed.",
+      "finding": "ida-submitted"
+    },
+    {
+      "text": "Follow VDEM's decision on a Presidential declaration; if FEMA Individual Assistance is approved, residents apply through FEMA, not the City.",
+      "finding": "ia-needs-presidential"
+    }
+  ],
+  "records_to_request": [
+    "The Director of Emergency Management's declaration of a local emergency made November 25, 2026, and the resolution Council voted on December 1, 2026, with the vote.",
+    "The Initial Damage Assessment Norfolk submitted to VDEM on November 30, 2026, with its supporting worksheets (property counts and damage categories by area, without owners' names).",
+    "The Office of Emergency Management's compilation of City storm costs (about $4.44 million), by department.",
+    "Every emergency contract, purchase order and equipment rental made under the local emergency since November 25, 2026.",
+    "The staff and consultant assessments of the Ocean View Beach Park knee wall and dunes, the repair solicitation, and the bids received on December 9, 2026.",
+    "Maintenance and testing records for the backup generator at the Tidewater Drive and Wall Street pump station, and the incident report for November 26, 2026."
+  ],
+  "pending": [
+    "How Council voted on December 1, 2026 on the resolution confirming the local emergency: the agenda is public, the result and minutes aren't yet (the legislative record was still in draft on the iqm2 portal on December 3).",
+    "Whether VDEM and the Governor request a Presidential Major Disaster Declaration, and whether FEMA holds a Joint Preliminary Damage Assessment in Norfolk.",
+    "When Council ends the local emergency, and whether the Governor extends Executive Order 23 past its 30 days (it took effect November 27, 2026).",
+    "Refined damage figures as insurance is calculated (the City calls the November 30 numbers preliminary).",
+    "The Ocean View Beach Park knee wall repair: the City's own solicitation (on its OpenGov procurement portal, not read), the bids due December 9, 2026, and the contract award."
+  ]
+}
