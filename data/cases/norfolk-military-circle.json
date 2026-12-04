@@ -16,12 +16,12 @@
       },
       "quote": "An Ordinance Approving the Conveyance to the City of Norfolk by the Economic Development Authority of the City of Norfolk of Those Certain Parcels of Property Known as Military Circle Mall and Located Generally at 880 N. Military Highway",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreidk2pf5jtgwqgkfedsqtgbqzc52foyn3rpszv7vywccdl4qj2s4lm",
+        "cid": "bafkreigfbbsljulpettjnqp42r7krydtu7hgcvzxdyfjpgt572xbzx3rpm",
         "bytes": 32151,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -41,12 +41,12 @@
       },
       "quote": "The EDA has been operating and managing the mall since 2020.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreib3c7ngwuxhi73chxz5jc3he4cd6ulye2w45ksapk2fys7nfepupa",
+        "cid": "bafkreiaurxq24ablku3nsv7waadqvivo44njxkbnq6msttt6ez772a53za",
         "bytes": 34973,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -66,12 +66,12 @@
       },
       "quote": "The Economic Development Authority will transfer up to $600,000 to the City of Norfolk to fund the necessary operating expenses related to Military Circle Mall.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreib3c7ngwuxhi73chxz5jc3he4cd6ulye2w45ksapk2fys7nfepupa",
+        "cid": "bafkreiaurxq24ablku3nsv7waadqvivo44njxkbnq6msttt6ez772a53za",
         "bytes": 34973,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -91,12 +91,12 @@
       },
       "quote": "The City agrees to advance $200,000 to the EDA to enable the EDA to complete site readiness testing at the property owned by the City of Norfolk known as Military Circle.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreif7peaghgcuqurebnyqvmvr37xeohiqmtflxxjqn34s2thkevhoj4",
+        "cid": "bafkreichc7i2ub6vntaywa62aurqjwfqaoxekp4klf5li47h555w5fe4aq",
         "bytes": 35074,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -116,12 +116,12 @@
       },
       "quote": "The Authority has been awarded and anticipates receiving funds in the amount of Three Hundred Thirty-Seven Thousand Seven Hundred Fifty and 00/100 Dollars ($337,750.00) from the VBRSP Accelerated Site Characterization Grant FY’26",
       "found_by": "Claude Code (independent review of PR #52), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreidpx5pjwticq6wuithlxriig455hev6mfdbjp7svirotwnmafi77u",
         "bytes": 136538,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -141,12 +141,12 @@
       },
       "quote": "a duly organized and existing body corporate and politic constituting a political subdivision of the Commonwealth of Virginia",
       "found_by": "Claude Code (independent review of PR #52), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreidpx5pjwticq6wuithlxriig455hev6mfdbjp7svirotwnmafi77u",
         "bytes": 136538,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -166,12 +166,12 @@
       },
       "quote": "The necessary site readiness studies are a prerequisite for applying for a Virginia Business Ready Sites Program Site Development for future infrastructure development.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreif7peaghgcuqurebnyqvmvr37xeohiqmtflxxjqn34s2thkevhoj4",
+        "cid": "bafkreichc7i2ub6vntaywa62aurqjwfqaoxekp4klf5li47h555w5fe4aq",
         "bytes": 35074,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       }
     },
@@ -185,12 +185,12 @@
       },
       "quote": "This effort aims to advance Military Circle’s status from Tier 2 to Tier 3.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreihthsy4nxdvifxyfy5rzy7m6vx54hg3yiiykpnnyzrohdv5v7hquq",
-        "bytes": 161340,
-        "read": "2026-11-14",
+        "cid": "bafkreiax7mzcopqt4dzybhmvrstiv5vcwms74jtgs5wl7yynbaabsvkspi",
+        "bytes": 162869,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -210,12 +210,12 @@
       },
       "quote": "The reports are expected to take six to eight months to finish, with results likely available by next spring",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreihthsy4nxdvifxyfy5rzy7m6vx54hg3yiiykpnnyzrohdv5v7hquq",
-        "bytes": 161340,
-        "read": "2026-11-14",
+        "cid": "bafkreiax7mzcopqt4dzybhmvrstiv5vcwms74jtgs5wl7yynbaabsvkspi",
+        "bytes": 162869,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -235,12 +235,12 @@
       },
       "quote": "Williams said no specific master plan is in place yet for the site following demolition and testing.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreihthsy4nxdvifxyfy5rzy7m6vx54hg3yiiykpnnyzrohdv5v7hquq",
-        "bytes": 161340,
-        "read": "2026-11-14",
+        "cid": "bafkreiax7mzcopqt4dzybhmvrstiv5vcwms74jtgs5wl7yynbaabsvkspi",
+        "bytes": 162869,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -260,12 +260,12 @@
       },
       "quote": "he expects the city to establish one within the next year once the technical studies conclude, with hopes that incremental development, coordinated alongside Sentara, can begin within three years.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreihthsy4nxdvifxyfy5rzy7m6vx54hg3yiiykpnnyzrohdv5v7hquq",
-        "bytes": 161340,
-        "read": "2026-11-14",
+        "cid": "bafkreiax7mzcopqt4dzybhmvrstiv5vcwms74jtgs5wl7yynbaabsvkspi",
+        "bytes": 162869,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -285,12 +285,12 @@
       },
       "quote": "The demolition budget, approved at $10 million in 2023, will not grow, according to Williams.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreihthsy4nxdvifxyfy5rzy7m6vx54hg3yiiykpnnyzrohdv5v7hquq",
-        "bytes": 161340,
-        "read": "2026-11-14",
+        "cid": "bafkreiax7mzcopqt4dzybhmvrstiv5vcwms74jtgs5wl7yynbaabsvkspi",
+        "bytes": 162869,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -310,12 +310,12 @@
       },
       "quote": "Demolition of Military Circle Mall is priced at nearly $3 million, with the first phase set to begin next month.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreif7hgyusu6473v5ektzxkrost5k57gwixwcik3rzdwvrnyrwfyuke",
-        "bytes": 111758,
-        "read": "2026-11-14",
+        "cid": "bafkreig3r375wafucvggucoawbz7dajyerpx562guwhtmc3da5pmyoijny",
+        "bytes": 111531,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -335,12 +335,12 @@
       },
       "quote": "The city anticipates the demolition itself will take about 15 months.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreidkcq3kouhsho2pszv5veacfdwod2245o66oltmnlsa2wjbm2qgke",
-        "bytes": 109128,
-        "read": "2026-11-14",
+        "cid": "bafkreie3dxsyfcnlixpb6t3gnsjloggxjollt4n743xu7d32p4wplsrxyq",
+        "bytes": 108902,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -360,12 +360,12 @@
       },
       "quote": "The city owns much of the mall footprint, but Sentara holds ownership of the former J.C. Penney building and much of the parking area inside the ring road.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreihthsy4nxdvifxyfy5rzy7m6vx54hg3yiiykpnnyzrohdv5v7hquq",
-        "bytes": 161340,
-        "read": "2026-11-14",
+        "cid": "bafkreiax7mzcopqt4dzybhmvrstiv5vcwms74jtgs5wl7yynbaabsvkspi",
+        "bytes": 162869,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -385,12 +385,12 @@
       },
       "quote": "Williams previously said the mix of property ownership could result in redevelopment happening in phases.",
       "found_by": "Claude Code (independent review of PR #52), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreidkcq3kouhsho2pszv5veacfdwod2245o66oltmnlsa2wjbm2qgke",
-        "bytes": 109128,
-        "read": "2026-11-14",
+        "cid": "bafkreie3dxsyfcnlixpb6t3gnsjloggxjollt4n743xu7d32p4wplsrxyq",
+        "bytes": 108902,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -410,12 +410,12 @@
       },
       "quote": "Even though Ross is a tenant of the city property, the discount retailer essentially has veto power under an old-operating agreement inside the ring road.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreic36a4bfugppt3zh25nqfthamjtbavy4tlnqwmfj7pcs4vpusdroa",
+        "cid": "bafkreigvwcd6aftipcdujsz73dft5ao2g7jddfaysnb34jin6kmtnfraq4",
         "bytes": 54214,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -435,12 +435,12 @@
       },
       "quote": "While their lease, signed prior to city ownership, is set to expire this year, they have extension options through 2036.",
       "found_by": "Claude Code (independent review of PR #52), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreic36a4bfugppt3zh25nqfthamjtbavy4tlnqwmfj7pcs4vpusdroa",
+        "cid": "bafkreigvwcd6aftipcdujsz73dft5ao2g7jddfaysnb34jin6kmtnfraq4",
         "bytes": 54214,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -460,12 +460,12 @@
       },
       "quote": "Ross had still not given their consent to the demolition.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreic36a4bfugppt3zh25nqfthamjtbavy4tlnqwmfj7pcs4vpusdroa",
+        "cid": "bafkreigvwcd6aftipcdujsz73dft5ao2g7jddfaysnb34jin6kmtnfraq4",
         "bytes": 54214,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -485,12 +485,12 @@
       },
       "quote": "An ongoing dispute with Ross Dress for Less over its lease would reportedly cost up to $16 million to break.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreic7yqui5f2pce45jsn5gmynioohoaza7uzojrdqf63ck7p5ysygce",
-        "bytes": 113948,
-        "read": "2026-11-14",
+        "cid": "bafkreidha7ynele44u4ilwkh6enhokpusnqody72vbos3kfbdfepp74kdu",
+        "bytes": 113721,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -510,12 +510,12 @@
       },
       "quote": "Williams said the city is still negotiating the Ross lease situation and hopes it will be resolved by the time demolition concludes.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreihthsy4nxdvifxyfy5rzy7m6vx54hg3yiiykpnnyzrohdv5v7hquq",
-        "bytes": 161340,
-        "read": "2026-11-14",
+        "cid": "bafkreiax7mzcopqt4dzybhmvrstiv5vcwms74jtgs5wl7yynbaabsvkspi",
+        "bytes": 162869,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -535,12 +535,12 @@
       },
       "quote": "By late 2023, WHRO reported that all three proposals had been shelved as financially unworkable",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreihthsy4nxdvifxyfy5rzy7m6vx54hg3yiiykpnnyzrohdv5v7hquq",
-        "bytes": 161340,
-        "read": "2026-11-14",
+        "cid": "bafkreiax7mzcopqt4dzybhmvrstiv5vcwms74jtgs5wl7yynbaabsvkspi",
+        "bytes": 162869,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -560,12 +560,12 @@
       },
       "quote": "To avoid delays tied to the Military Circle Mall site, the city selected the former Poplar Hall Elementary School for the project after considering alternatives and assessing site readiness, Roberts said.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreigmsluhg6zvvpxr2mshissr3n4rrjqhpnnknkpqepgv5wo4q77rom",
-        "bytes": 161689,
-        "read": "2026-11-14",
+        "cid": "bafkreibmd3iqi5pym3dnuas4oifjhaqezhipr2jcpbekhcszdz7qlvyntm",
+        "bytes": 163232,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -586,12 +586,12 @@
       "quote": "This project will be used to begin the preliminary design and site planning for a combination library and recreation center to be constructed on the former Poplar Hall Elementary School site.",
       "absent": "Military Circle",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreialxouolmwymuywmjn72rp3cbjr5cxsdzmrv34zrwnks3gzc4a5ya",
         "bytes": 987745,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -611,12 +611,12 @@
       },
       "quote": "vision for the Military Circle area is for a completely redeveloped high density urban mixed use neighborhood.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreihblxoox7qzovnf6burllehjubie6hhds7cwsrtgdg57wr2ykzvau",
         "bytes": 7369082,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -636,12 +636,12 @@
       },
       "quote": "provided that no such real property, whether improved or unimproved, shall be disposed of until the governing body has held a public hearing concerning such disposal.",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreih7e5stghsj3vjehfp5ooerxfuh37ejx6egzhkksu52uoicizo36q",
-        "bytes": 31862,
-        "read": "2026-11-14",
+        "cid": "bafkreiauigz2l7emqknp7ybbnhuvrcsiyftrfao2r4gn7lar2mmm46g2jq",
+        "bytes": 33939,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -661,12 +661,12 @@
       },
       "quote": "However, the holding of a public hearing shall not apply to (i) the leasing of real property to another public body, political subdivision or authority of the Commonwealth",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreih7e5stghsj3vjehfp5ooerxfuh37ejx6egzhkksu52uoicizo36q",
-        "bytes": 31862,
-        "read": "2026-11-14",
+        "cid": "bafkreiauigz2l7emqknp7ybbnhuvrcsiyftrfao2r4gn7lar2mmm46g2jq",
+        "bytes": 33939,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -686,12 +686,12 @@
       },
       "quote": "Site Certification Report, Preliminary Geotechnical Report, ALTA, Boundary Survey, Topographic Survey, Phase I ESA, Phase II ESA, Cultural Resource Review, Threatened & Endangered Species Review, Wetland Assessment, Traffic Impact Analysis, and PER – Water, Sewer, & Transportation Infrastructure, related to the property owned by City of Norfolk and known as Military Circle Mall",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreidpx5pjwticq6wuithlxriig455hev6mfdbjp7svirotwnmafi77u",
         "bytes": 136538,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -711,12 +711,12 @@
       },
       "quote": "The funds will be provided by VBRSP to the Authority as a reimbursement for costs incurred by the Authority to complete",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreidpx5pjwticq6wuithlxriig455hev6mfdbjp7svirotwnmafi77u",
         "bytes": 136538,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -736,12 +736,12 @@
       },
       "quote": "The Authority shall work in good faith to cause the Site Reports to be completed in a timely manner to ensure reimbursement via the Grant from VBRSP.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreidpx5pjwticq6wuithlxriig455hev6mfdbjp7svirotwnmafi77u",
         "bytes": 136538,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -761,12 +761,12 @@
       },
       "quote": "Upon receipt of the Grant funds, the Authority will reimburse City for the full amount of the Site Reports Funding Advance.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreidpx5pjwticq6wuithlxriig455hev6mfdbjp7svirotwnmafi77u",
         "bytes": 136538,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -786,12 +786,12 @@
       },
       "quote": "\"Site characterization grant\" means a grant to ascertain and designate a site's level of development as outlined in the Virginia Business Ready Sites Program Fund guidelines.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreiaqwbj2vd6dgga4pp3gksbzmkrdmkcnrasfro5gd3xh52x2eazhtq",
-        "bytes": 35522,
-        "read": "2026-11-14",
+        "cid": "bafkreiafpksktkwcnbr3iuepkfopq26zpfsfrc3q2nolfhfkltt3ktinry",
+        "bytes": 35521,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -811,12 +811,12 @@
       },
       "quote": "The Governor shall award grants from the Fund only to political subdivisions of the Commonwealth.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreiaqwbj2vd6dgga4pp3gksbzmkrdmkcnrasfro5gd3xh52x2eazhtq",
-        "bytes": 35522,
-        "read": "2026-11-14",
+        "cid": "bafkreiafpksktkwcnbr3iuepkfopq26zpfsfrc3q2nolfhfkltt3ktinry",
+        "bytes": 35521,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -836,12 +836,12 @@
       },
       "quote": "To qualify to receive a grant from the Fund, a grant recipient shall enter into a performance agreement with the Authority that contains, at a minimum, provisions for disbursement of the grant, use of the proceeds, reporting, and repayment obligations in the event that the recipient fails to meet the terms of the performance agreement.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreiaqwbj2vd6dgga4pp3gksbzmkrdmkcnrasfro5gd3xh52x2eazhtq",
-        "bytes": 35522,
-        "read": "2026-11-14",
+        "cid": "bafkreiafpksktkwcnbr3iuepkfopq26zpfsfrc3q2nolfhfkltt3ktinry",
+        "bytes": 35521,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -861,12 +861,12 @@
       },
       "quote": "By virtue of its ownership of the Property, the EDA is party to various leases, service agreements, and an operating agreement, all of which the City will assume from the EDA.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreicul6xsplp2rvpmi32rfm3eo2j3vrrvdgqfj53o6d2yiqjnyqalba",
+        "cid": "bafkreihrux6ck6f43e43svtvnyjgzcnh3yro3sx4fixypvavaf4yq2gazi",
         "bytes": 34489,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -886,12 +886,12 @@
       },
       "quote": "all of Assignor’s right, title and interest in, to and under that certain Operating Agreement February 21, 1968, recorded in Deed Book 1104, page 628",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreicnluzzaxnvvtuyt3mtfpisavi2bcnd3uimhby6r5lugmslma3pva",
         "bytes": 174514,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -911,12 +911,12 @@
       },
       "quote": "1040 Ross Dress for Retail Net 30,187.00 02/01/2021 01/31/2026",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-14",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifj4fkt5nme6765hyrfvs6dqqtf4aj7qcaslubl37eissezij3wqm",
         "bytes": 374137,
-        "read": "2026-11-14",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {

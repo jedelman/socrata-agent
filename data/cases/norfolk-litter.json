@@ -15,13 +15,13 @@
       },
       "quote": "Localities where the disposable plastic bag tax currently applies",
       "absent": "Norfolk",
-      "checked": "2026-11-09",
+      "checked": "2026-12-04",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreicclwb4rvqqbxise3ryv4eid3sljahzvrkvabe3tn4wvg4y7woo5e",
-        "bytes": 71579,
-        "read": "2026-11-09",
+        "cid": "bafkreih7zbcramxkp5ebxwbnsph3rrv4lp3utwmjx3jnyelge2pqzm4qpe",
+        "bytes": 71523,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -37,16 +37,21 @@
       "claim": "Virginia law lets a locality adopt a 5-cent bag tax, with revenue for environmental cleanup, education, and mitigating pollution and litter, or reusable bags for SNAP and WIC recipients.",
       "source": {
         "title": "Va. Code 58.1-1745",
-        "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter17/section58.1-1745/"
+        "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter17/section58.1-1745/",
+        "archive": {
+          "url": "https://web.archive.org/web/20261104181146/https://law.lis.virginia.gov/vacode/title58.1/chapter17/section58.1-1745/",
+          "timestamp": "20261104181146",
+          "verified": "2026-12-04"
+        }
       },
       "quote": "environmental cleanup",
-      "checked": "2026-11-09",
+      "checked": "2026-12-04",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreignjom6jinr5f2udtumb3atfe5bsaaqo2y7ayriopc6epka2ye6bm",
+        "cid": "bafkreiagv7ef3lckg42k5axajpzq6nmed4xri4onhipdb27tc4mnuciuni",
         "bytes": 31533,
-        "read": "2026-11-09",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -62,16 +67,21 @@
       "claim": "State regulation requires litter receptacles at gasoline stations, fast-food restaurants, shopping centers, public parking lots and business-district sidewalks: the kinds of places along Norfolk's worst-littered corridors. No record of Norfolk enforcing it was found.",
       "source": {
         "title": "9VAC20-190-40, places requiring litter receptacles",
-        "url": "https://law.lis.virginia.gov/admincode/title9/agency20/chapter190/section40/"
+        "url": "https://law.lis.virginia.gov/admincode/title9/agency20/chapter190/section40/",
+        "archive": {
+          "url": "https://web.archive.org/web/20260614200723/https://law.lis.virginia.gov/admincode/title9/agency20/chapter190/section40/",
+          "timestamp": "20260614200723",
+          "verified": "2026-12-04"
+        }
       },
       "quote": "Sidewalks in business districts",
-      "checked": "2026-11-09",
+      "checked": "2026-12-04",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreibvkd7sc6ebmlurytuasi7lzmstndjbdipsc3lr7iv6jqhszynbwm",
+        "cid": "bafkreihqmyj7pka6mwts7igosvi6npep4h3tsh2ecwf6xt4n752wpwxi4a",
         "bytes": 30461,
-        "read": "2026-11-09",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -87,16 +97,21 @@
       "claim": "Keep Norfolk Beautiful offers businesses free cigarette receptacles while supplies last, and recycles butts through TerraCycle.",
       "source": {
         "title": "City of Norfolk, Keep Norfolk Beautiful: cigarette litter",
-        "url": "https://norfolk.gov/6372"
+        "url": "https://norfolk.gov/6372",
+        "archive": {
+          "url": "https://web.archive.org/web/20261204075815/https://norfolk.gov/6372",
+          "timestamp": "20261204075815",
+          "verified": "2026-12-04"
+        }
       },
       "quote": "Request a FREE cigarette receptacle while supplies last",
-      "checked": "2026-11-09",
+      "checked": "2026-12-04",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreiczpyn5sfdwfgyca2zkgcl5kpfcd3rrttf3ipbofag4t5zqumfi3a",
-        "bytes": 106728,
-        "read": "2026-11-09",
+        "cid": "bafkreiendpk437d7zksx6yay6m72vu5itvpljnkxknuuvckwth5t3ti4pm",
+        "bytes": 106721,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -112,16 +127,21 @@
       "claim": "The 2022 Litterati project was presented as helping Norfolk develop strategies to prevent litter on commercial corridors. No published results of that prevention work were found.",
       "source": {
         "title": "Litterati, The City Fingerprint Project",
-        "url": "https://litterati.org/the-city-fingerprint-project"
+        "url": "https://litterati.org/the-city-fingerprint-project",
+        "archive": {
+          "url": "https://web.archive.org/web/20250813014605/https://www.litterati.org/the-city-fingerprint-project",
+          "timestamp": "20250813014605",
+          "verified": "2026-12-04"
+        }
       },
       "quote": "littering on commercial corridors",
-      "checked": "2026-11-09",
+      "checked": "2026-12-04",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreicvmql35txj37y4wrq3iydza6vje43ajldhhwva2ilr6n2qhceo74",
-        "bytes": 184993,
-        "read": "2026-11-09",
+        "cid": "bafkreigw7wosw2oduzvthfdbjveinsqiqcoykwihnkckseobmlbv4kd7fu",
+        "bytes": 337625,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -137,16 +157,21 @@
       "claim": "Hampton Roads Transit says it can collect trash at only about 7% of its highest-volume stops with passenger amenities; volunteers empty bins through Adopt-A-Stop.",
       "source": {
         "title": "Hampton Roads Transit, Adopt-A-Stop",
-        "url": "https://gohrt.com/adopt-a-stop"
+        "url": "https://gohrt.com/adopt-a-stop",
+        "archive": {
+          "url": "https://web.archive.org/web/20180901083750/https://gohrt.com/adopt-a-stop/",
+          "timestamp": "20180901083750",
+          "verified": "2026-12-04"
+        }
       },
       "quote": "HRT can collect trash at only around 7%",
-      "checked": "2026-11-09",
+      "checked": "2026-12-04",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreihyz3xphydyi2tukk6zxooc6k7cwucnvgyjt6ncewh3py4ldc7sdm",
-        "bytes": 46633,
-        "read": "2026-11-09",
+        "cid": "bafkreibtqx6z7df7sbal2qzjoeb4xmxqsoysrr37nz3cphsk24et5hxdx4",
+        "bytes": 47534,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -162,16 +187,21 @@
       "claim": "Litter attracts litter: in a classic field experiment, 41% of people littered in a littered setting against 11% in a clean one, so prompt cleanup is partly prevention.",
       "source": {
         "title": "Cialdini, Reno & Kallgren (1990), Journal of Personality and Social Psychology",
-        "url": "https://public.websites.umich.edu/~prestos/Consumption/pdfs/Cialdinietal1990.pdf"
+        "url": "https://public.websites.umich.edu/~prestos/Consumption/pdfs/Cialdinietal1990.pdf",
+        "archive": {
+          "url": "https://web.archive.org/web/20240518100512/https://public.websites.umich.edu/~prestos/Consumption/pdfs/Cialdinietal1990.pdf",
+          "timestamp": "20240518100512",
+          "verified": "2026-12-04"
+        }
       },
       "quote": "41% vs. 11%",
-      "checked": "2026-11-09",
+      "checked": "2026-12-04",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreiaz7i4ft2p4ujztik2bhvbo33x7fjywwfjqqm3zz26pcws67l7p4m",
         "bytes": 2245855,
-        "read": "2026-11-09",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -187,16 +217,21 @@
       "claim": "Across U.S. shoreline cleanups, bag policies cut plastic bags' share of collected items by 25 to 47%.",
       "source": {
         "title": "Papp & Oremus (2025), Science",
-        "url": "https://wwals.net/pictures/2025-06-19--plastic-bag-ban-benefits-science/science.adp9274.pdf"
+        "url": "https://wwals.net/pictures/2025-06-19--plastic-bag-ban-benefits-science/science.adp9274.pdf",
+        "archive": {
+          "url": "https://web.archive.org/web/20261204075850/https://wwals.net/pictures/2025-06-19--plastic-bag-ban-benefits-science/science.adp9274.pdf",
+          "timestamp": "20261204075850",
+          "verified": "2026-12-04"
+        }
       },
       "quote": "lead to a 25 to 47% decrease",
-      "checked": "2026-11-09",
+      "checked": "2026-12-04",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreigeqydqz5cwcaoitymy6a7xpzkgfddn4vjginvgpnfd42kooy7hcq",
         "bytes": 3005187,
-        "read": "2026-11-09",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -215,13 +250,13 @@
         "url": "https://kab.org/communities-report-prolonged-success-in-reducing-cigarette-butt-litter-2"
       },
       "quote": "reduce cigarette litter by half",
-      "checked": "2026-11-09",
+      "checked": "2026-12-04",
       "found_by": "Claude research agent for Siren, 2026-11-04",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreicvaopst2ro75oqxnxjm7n7ebhjed6qjmkrwdvvlexcojrsjcoebi",
-        "bytes": 351831,
-        "read": "2026-11-09",
+        "cid": "bafkreiaqxxwcdzzbmt45gnrap7in3ki2fzsgxax4xbc43offalecyknr4u",
+        "bytes": 342905,
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {

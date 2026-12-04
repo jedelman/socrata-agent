@@ -16,12 +16,12 @@
       },
       "quote": "The use tables identify the zoning districts in which different uses are allowed, identify what type of permit or review is required to establish them",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -41,12 +41,12 @@
       },
       "quote": "Any use that is not listed in a use table is prohibited.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -66,12 +66,12 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
       },
       "found_by": "Claude Code (independent review of PR #53), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -91,12 +91,12 @@
       },
       "quote": "A “P” under a zoning district column indicates that the use is an allowable use in the district, subject to any referenced performance standards and all other applicable regulations of this Ordinance.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -116,12 +116,12 @@
       },
       "quote": "A “C” under a zoning district column indicates that the use is an allowable use in the zoning district only on approval of a Conditional Use Permit in accordance with Section 2.4.8, Conditional Use Permit, and subject to any referenced performance standards and all other applicable regulations of this Ordinance.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -141,12 +141,12 @@
       },
       "quote": "A “P/C” under a zoning district column indicates that the use is an allowable use in the district but that approval of a Conditional Use Permit in accordance with Section 2.4.8, Conditional Use Permit may be required, as determined by the applicable performance standards.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -166,12 +166,12 @@
       },
       "quote": "A blank cell under a zoning district column indicates that the use is prohibited as a principal use or conditional use in the zoning district.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -191,12 +191,12 @@
       },
       "quote": "A P under an overlay zoning district column indicates that, irrespective of whether the use is prohibited in the underlying base district, the use is allowable as a permitted use in the overlay zoning district.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -216,12 +216,12 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
       },
       "found_by": "Claude Code (independent review of PR #53), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -241,12 +241,12 @@
       },
       "quote": "A Conditional Use Permit may be approved if the applicant demonstrates that the proposed conditional use: Is consistent with the purposes, goals and policies of the comprehensive plan and other applicable city-adopted plans;",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -266,12 +266,12 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
       },
       "found_by": "Claude Code (independent review of PR #53), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -291,12 +291,12 @@
       },
       "quote": "Will not cause a negative cumulative effect, when its effect is considered in conjunction with the cumulative effect of various Conditional Use Permits of all types on the immediate neighborhood and the effect of the proposed type of Conditional Use Permit on the city as a whole;",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -316,12 +316,12 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
       },
       "found_by": "Claude Code (independent review of PR #53), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -341,12 +341,12 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
       },
       "found_by": "Claude Code (independent review of PR #53), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -366,12 +366,12 @@
       },
       "quote": "If construction does not begin or the use is not commenced within 12 months from the date of approval of the Conditional Use Permit, the permit shall become null and void, subject to the vesting provisions of the Code of Virginia. Upon request by the applicant prior to the permit’s expiration, the ZA may grant an extension of the permit for up to an additional six months, for good cause, if the conditional use complies with all applicable provisions of this Ordinance. Any further extensions shall require the approval of the City Council.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -391,12 +391,12 @@
       },
       "quote": "If the use allowed by the Conditional Use Permit is discontinued for a period of greater than two years, the permit shall become null and void.",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -416,12 +416,12 @@
       },
       "quote": "It shall be the final authority as to the status of the current zoning district classification of land in the city",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -441,12 +441,12 @@
       },
       "quote": "the ZA shall have the authority to interpret the district boundaries (Section 2.4.17, Interpretation). The ZA’s interpretation may be appealed to the BZA",
       "found_by": "Claude Code routine (Siren: fulfill a source request), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -466,12 +466,12 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
       },
       "found_by": "Claude Code (independent review of PR #53), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
@@ -491,12 +491,12 @@
         "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
       },
       "found_by": "Claude Code (independent review of PR #53), run by Jason Edelman",
-      "checked": "2026-11-13",
+      "checked": "2026-12-04",
       "checked_via": "live",
       "evidence": {
         "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
         "bytes": 18274064,
-        "read": "2026-11-13",
+        "read": "2026-12-04",
         "via": "live"
       },
       "selector": {
