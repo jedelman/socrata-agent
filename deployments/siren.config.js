@@ -168,6 +168,14 @@ export default {
       // design vision and document list; they name only the Mayor, in office.
       'www.norfolk.gov/6267/MacArthur-Center',
       'www.norfolk.gov/6702/Project-Overview',
+      // Read 2026-12-03 by the case-file routine (Thanksgiving storm case
+      // file): the City's Thanksgiving Storm recovery page (the short link
+      // www.norfolk.gov/ThanksgivingStorm redirects here). It gives the
+      // Initial Damage Assessment totals, the state and federal next steps,
+      // what residents should do and debris pickup; its text names no one
+      // (the site menu names the Mayor and Council members, in office). The
+      // City says it will keep updating it.
+      'www.norfolk.gov/6852/Thanksgiving-Storm',
       // News, by section only (Jason, 2026-11-11: "If a name is quoted in a
       // news article it's public info and OK to quote. News orgs have vetting
       // and fact checking liabilities that we can gate on."). A whole news
