@@ -1,0 +1,698 @@
+{
+  "id": "norfolk-legislative-agenda-2027",
+  "title": "What is Norfolk asking the Virginia General Assembly for in 2027, and who decides?",
+  "summary": "What the records show as of December 7, 2026. City Council adopted Resolution No. 1989 unanimously on October 27, 2026, approving the City of Norfolk 2027 Virginia General Assembly Legislative Agenda (a 13-page exhibit) and directing City officials to present it to state and federal officials. The agenda has five policy priorities: a state fund to help pay the local match on federally approved flood projects; state money to offset the disabled veterans real estate tax exemption, which the City says costs it about $11.8 million a year; a streamlined way to obtain state-owned bottomlands for Army Corps of Engineers projects such as the floodwall (a carryover from the 2026 session); authority for escalating civil penalties on owners of residential properties with repeated code violations; and a Virginia Port Authority study of port and rail noise. It has two budget requests ($20 million toward emergency beach and dune protection in Ocean View, and $350 million more for the Community Flood Preparedness Fund) and five regional priorities. The resolution sends requests; the General Assembly decides, in a session WHRO reports convenes January 13, 2027, limited to thirty days unless extended. The agenda names legislative patrons for the bottomlands request; for the flood match fund its stated 2027 strategy is to press for funding of a JLARC study. No bill number for a 2027 request was found yet, and the City's Intergovernmental Relations page still showed the 2026 agenda on December 7, 2026.",
+  "steward": "Jason Edelman (Siren operator)",
+  "license": "CC-BY-4.0",
+  "reviewed": "2026-12-07",
+  "findings": [
+    {
+      "id": "council-approved-agenda",
+      "stance": "who_decides",
+      "claim": "City Council decides what Norfolk asks for: its Resolution No. 1989 approves the City's 2027 Virginia General Assembly Legislative Agenda in its entirety.",
+      "source": {
+        "title": "Resolution No. 1989: A Resolution Supporting the 2027 Legislative Priorities for the City of Norfolk (City Attorney printout, adopted October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=59221"
+      },
+      "quote": "That the Council hereby approves the City of Norfolk 2027 Virginia General Assembly Legislative Agenda in its entirety",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiby6w5mhfuxcylfuh3hx2h4rmnesh7breei45heb2domp5h43xudu",
+        "bytes": 394553,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "That the Council hereby approves the City of Norfolk 2027 Virginia General Assembly Legislative Agenda in its entirety",
+        "prefix": "of the City of Norfolk: Section 1:- ",
+        "suffix": ", a copy of which is attached to this"
+      }
+    },
+    {
+      "id": "adopted-october-27",
+      "stance": "confirms",
+      "claim": "The resolution was adopted by Council on October 27, 2026 and took effect the same day.",
+      "source": {
+        "title": "Resolution No. 1989: A Resolution Supporting the 2027 Legislative Priorities for the City of Norfolk (City Attorney printout, adopted October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=59221"
+      },
+      "quote": "Adopted by Council October 27, 2026 Effective October 27, 2026",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiby6w5mhfuxcylfuh3hx2h4rmnesh7breei45heb2domp5h43xudu",
+        "bytes": 394553,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Adopted by Council October 27, 2026 Effective October 27, 2026",
+        "prefix": "Assembly Legislative Agenda (13 pages) ",
+        "suffix": " TRUE COPY TESTE: RICHARD ALLAN BULL"
+      }
+    },
+    {
+      "id": "vote-unanimous",
+      "stance": "confirms",
+      "claim": "Council's legislative record for Resolution No. 1989 shows it adopted unanimously.",
+      "source": {
+        "title": "Norfolk City Council legislative record: Resolution No. 1989 (meeting of October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=6049"
+      },
+      "quote": "RESULT: ADOPTED [UNANIMOUS]",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibipuldmeowjxn7q23lmvhcwuazftrkslka3urxpde2bzi5imruzi",
+        "bytes": 30678,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "RESULT: ADOPTED [UNANIMOUS]",
+        "prefix": "Baserville, 420 Monticello Avenue ",
+        "suffix": " AYES: Kenneth Cooper Alexander, Carlos"
+      }
+    },
+    {
+      "id": "officials-present-it",
+      "stance": "who_decides",
+      "claim": "The resolution directs City officials to present it and its supporting documents to state and federal officials.",
+      "source": {
+        "title": "Resolution No. 1989: A Resolution Supporting the 2027 Legislative Priorities for the City of Norfolk (City Attorney printout, adopted October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=59221"
+      },
+      "quote": "authorizes and directs the proper City officials to take all necessary actions to present this Resolution, together with any supporting documentation, to the appropriate Commonwealth and federal officials",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiby6w5mhfuxcylfuh3hx2h4rmnesh7breei45heb2domp5h43xudu",
+        "bytes": 394553,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "authorizes and directs the proper City officials to take all necessary actions to present this Resolution, together with any supporting documentation, to the appropriate Commonwealth and federal officials",
+        "prefix": "Section 2:- That the Council ",
+        "suffix": ". Section 3:- That this resolution"
+      }
+    },
+    {
+      "id": "assembly-meets-january",
+      "stance": "who_decides",
+      "claim": "The General Assembly meets each year starting the second Wednesday in January, and a regular session in an odd-numbered year such as 2027 is limited to thirty days unless two-thirds of each house extend it by up to thirty more.",
+      "source": {
+        "title": "Constitution of Virginia, Article IV, Section 6. Legislative sessions",
+        "url": "https://law.lis.virginia.gov/constitution/article4/section6/"
+      },
+      "quote": "The General Assembly shall meet once each year on the second Wednesday in January. Except as herein provided for reconvened sessions, no regular session of the General Assembly convened in an even-numbered year shall continue longer than sixty days; no regular session of the General Assembly convened in an odd-numbered year shall continue longer than thirty days; but with the concurrence of two-thirds of the members elected to each house, any regular session may be extended for a period not exceeding thirty days",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicdnrwxdfnuwazzztowac7komh7226iz4uqraauczaekz52xuklim",
+        "bytes": 26740,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The General Assembly shall meet once each year on the second Wednesday in January. Except as herein provided for reconvened sessions, no regular session of the General Assembly convened in an even-numbered year shall continue longer than sixty days; no regular session of the General Assembly convened in an odd-numbered year shall continue longer than thirty days; but with the concurrence of two-thirds of the members elected to each house, any regular session may be extended for a period not exceeding thirty days",
+        "prefix": "Section 6. Legislative sessions ",
+        "suffix": ". Neither house shall, without the"
+      }
+    },
+    {
+      "id": "session-date-whro",
+      "stance": "context",
+      "claim": "WHRO reported on December 4, 2026 that Hampton Roads cities had released their legislative asks and that the General Assembly convenes January 13.",
+      "source": {
+        "title": "WHRO: Hampton Roads cities ask General Assembly to nix state mandates, boost funding in legislative wish lists (December 4, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-04/hampton-roads-cities-ask-general-assembly-to-nix-state-mandates-boost-funding-in-legislative-wish-lists"
+      },
+      "quote": "Hampton Roads cities have released their legislative asks for the General Assembly, which convenes Jan. 13.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifzpm3w523jhegs4nd2cbvqhxm3soydwdo5weak4dacz26p2nygjy",
+        "bytes": 162739,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Hampton Roads cities have released their legislative asks for the General Assembly, which convenes Jan. 13.",
+        "prefix": "3:36 Photo by Doug Francis, Flickr ",
+        "suffix": " Local leaders are urging Richmond to"
+      }
+    },
+    {
+      "id": "agenda-shape",
+      "stance": "context",
+      "claim": "The agenda holds five policy priorities, two state budget requests and five regional priorities.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "Norfolk’s 2027 legislative agenda outlines ﬁve core policy priorities, two Commonwealth budget requests, and ﬁve regional priorities.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Norfolk’s 2027 legislative agenda outlines ﬁve core policy priorities, two Commonwealth budget requests, and ﬁve regional priorities.",
+        "prefix": "in meeting shared statewide goals. ",
+        "suffix": " This year's legislative requests"
+      }
+    },
+    {
+      "id": "p1-flood-match-fund",
+      "stance": "confirms",
+      "claim": "Priority 1 asks the 2027 General Assembly to create a state fund that would help pay the nonfederal match on federally approved flood mitigation projects.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "request that the 2027 General Assembly establish a Commonwealth Flood Mitigation Local Nonfederal Match Fund to provide Commonwealth support for the nonfederal match requirements associated with federally approved and funded local ﬂood mitigation and resilience projects",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "request that the 2027 General Assembly establish a Commonwealth Flood Mitigation Local Nonfederal Match Fund to provide Commonwealth support for the nonfederal match requirements associated with federally approved and funded local ﬂood mitigation and resilience projects",
+        "prefix": "and the broader Hampton Roads region ",
+        "suffix": ". Rational: Virginia local governments"
+      }
+    },
+    {
+      "id": "p1-strategy-is-a-study",
+      "stance": "weakens",
+      "claim": "For Priority 1 the agenda's stated 2027 strategy is to join a coalition pressing the General Assembly to prioritize and fund a JLARC study (HJ 434).",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "The City will support and participate in a regional and statewide stakeholder coalition advocating for the General Assembly to prioritize and fund HJ 434 (Feggans), JLARC Study",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The City will support and participate in a regional and statewide stakeholder coalition advocating for the General Assembly to prioritize and fund HJ 434 (Feggans), JLARC Study",
+        "prefix": "projects. 2027 Legislative Strategy: ",
+        "suffix": ": \"Coastal Storm Risk Management"
+      }
+    },
+    {
+      "id": "p2-veterans-exemption-request",
+      "stance": "confirms",
+      "claim": "Priority 2's desired outcome is a funding partnership in which the state shares the cost of the disabled veterans tax exemption with local governments.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "Establish a fair and sustainable Commonwealth-local funding partnership that recognizes the statewide nature of the disabled veterans tax exemption while reducing the disproportionate ﬁscal burden placed on individual local governments.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Establish a fair and sustainable Commonwealth-local funding partnership that recognizes the statewide nature of the disabled veterans tax exemption while reducing the disproportionate ﬁscal burden placed on individual local governments.",
+        "prefix": "Estate Tax Exemption. Desired Outcome: ",
+        "suffix": " Priority 3-Establish a Streamlined"
+      }
+    },
+    {
+      "id": "p2-veterans-exemption-cost",
+      "stance": "context",
+      "claim": "The agenda says the real estate tax revenue Norfolk forgoes to the exemption grew from about $563,000 to about $11.8 million a year. The figures are the City's own.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "Foregone local real estate tax revenue increased from approximately $563,000 to $11.8 million annually.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Foregone local real estate tax revenue increased from approximately $563,000 to $11.8 million annually.",
+        "prefix": "$875 million to $1.50 billion.  ",
+        "suffix": " The City's 2026 data indicate that"
+      }
+    },
+    {
+      "id": "p2-exemption-is-state-law",
+      "stance": "rules",
+      "claim": "The exemption is required by the Constitution of Virginia: the General Assembly must exempt the principal residence of a veteran with a 100 percent service-connected, permanent and total disability.",
+      "source": {
+        "title": "Constitution of Virginia, Article X, Section 6-A. Property tax exemption; certain veterans and their surviving spouses",
+        "url": "https://law.lis.virginia.gov/constitution/article10/section6-A/"
+      },
+      "quote": "the General Assembly by general law, and within the restrictions and conditions prescribed therein, shall exempt from taxation the real property, including the joint real property of husband and wife, of any veteran who has been determined by the United States Department of Veterans Affairs or its successor agency pursuant to federal law to have a one hundred percent service-connected, permanent, and total disability",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidzeow2qriyxou234mto5s2v5apn2ca65rbmnrby4my4jekwttywm",
+        "bytes": 28149,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the General Assembly by general law, and within the restrictions and conditions prescribed therein, shall exempt from taxation the real property, including the joint real property of husband and wife, of any veteran who has been determined by the United States Department of Veterans Affairs or its successor agency pursuant to federal law to have a one hundred percent service-connected, permanent, and total disability",
+        "prefix": "the provisions of Section 6, ",
+        "suffix": ", and who occupies the real property as"
+      }
+    },
+    {
+      "id": "p3-bottomlands-carryover",
+      "stance": "weakens",
+      "claim": "Priority 3, a streamlined way for localities to get state-owned bottomlands needed for federally funded Army Corps of Engineers projects, is labeled a carryover from the 2026 session.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "Priority 3—Establish a Streamlined Process for State-Owned Bottomlands Needed for Federally Funded Corps of Engineers Projects (Carryover from the 2026 Session).",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Priority 3—Establish a Streamlined Process for State-Owned Bottomlands Needed for Federally Funded Corps of Engineers Projects (Carryover from the 2026 Session).",
+        "prefix": "on individual local governments. ",
+        "suffix": " Legislative Request: The City of"
+      }
+    },
+    {
+      "id": "p3-bottomlands-request",
+      "stance": "confirms",
+      "claim": "Priority 3 asks for legislation letting local governments obtain fee simple interest in state-owned bottomlands, with easements, for federally funded Army Corps of Engineers Civil Works projects.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "enact legislation establishing a formal, streamlined process through which Virginia local governments may obtain fee simple interest in state-owned bottomlands, together with necessary easements, for federally funded U.S. Army Corps of Engineers Civil Works projects",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "enact legislation establishing a formal, streamlined process through which Virginia local governments may obtain fee simple interest in state-owned bottomlands, together with necessary easements, for federally funded U.S. Army Corps of Engineers Civil Works projects",
+        "prefix": "request that the 2027 General Assembly ",
+        "suffix": ". Rational: Large-scale federal"
+      }
+    },
+    {
+      "id": "p3-patrons-named",
+      "stance": "confirms",
+      "claim": "For Priority 3 the agenda names a state senator and a delegate as patrons.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "Patrons: Senator Williams Graves and Delegate Hernandez",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Patrons: Senator Williams Graves and Delegate Hernandez",
+        "prefix": "by the City's legislative patrons. ",
+        "suffix": " Desired Outcome: Enact legislation"
+      }
+    },
+    {
+      "id": "p3-governor-decides",
+      "stance": "who_decides",
+      "claim": "Under the proposal, the Governor would keep the final decision on each transfer of bottomland rights.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "The Governor would retain ﬁnal decision-making authority regarding the transfer of fee simple interest or other required bottomland rights.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The Governor would retain ﬁnal decision-making authority regarding the transfer of fee simple interest or other required bottomland rights.",
+        "prefix": "recommendation to the Governor. 5 ",
+        "suffix": " The legislation would also clarify how"
+      }
+    },
+    {
+      "id": "p3-easements-today",
+      "stance": "rules",
+      "claim": "Under current state law, the Marine Resources Commission may grant easements over or under state-owned beds outside the Baylor Survey with the approval of the Attorney General and the Governor, for a period of up to five years.",
+      "source": {
+        "title": "Code of Virginia § 28.2-1208. Granting easements in, permitting the use of, or leasing the beds of certain waters",
+        "url": "https://law.lis.virginia.gov/vacode/title28.2/chapter12/section28.2-1208/"
+      },
+      "quote": "The Commission may, with the approval of the Attorney General and the Governor, grant easements over or under or lease the beds of the waters of the Commonwealth outside of the Baylor Survey. Every easement or lease executed pursuant to this section shall be for a period not to exceed five years",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreie6dcbuzk42w3nxtkc2vgg2jvnvvimeeqcysd6c3fvces7sv6qwla",
+        "bytes": 35830,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The Commission may, with the approval of the Attorney General and the Governor, grant easements over or under or lease the beds of the waters of the Commonwealth outside of the Baylor Survey. Every easement or lease executed pursuant to this section shall be for a period not to exceed five years",
+        "prefix": "leasing the beds of certain waters. A. ",
+        "suffix": ", except in the case of offshore"
+      }
+    },
+    {
+      "id": "p4-landlord-penalties",
+      "stance": "confirms",
+      "claim": "Priority 4 asks for authority to set escalating civil penalties on owners of residential properties with repeated, unresolved building, maintenance, health or safety violations, after notice and a chance to comply.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "requests expanded statutory authority to establish escalating civil penalties and other reasonable compliance mechanisms for owners of residential properties with repeated, unresolved building, property-maintenance, health, or safety violations following reasonable notice and an opportunity to comply",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "requests expanded statutory authority to establish escalating civil penalties and other reasonable compliance mechanisms for owners of residential properties with repeated, unresolved building, property-maintenance, health, or safety violations following reasonable notice and an opportunity to comply",
+        "prefix": "Request: The City of Norfolk ",
+        "suffix": ". Amend § 15.2-907.1. Authority to"
+      }
+    },
+    {
+      "id": "p4-statute-to-amend",
+      "stance": "context",
+      "claim": "Priority 4 names the state's derelict-building law as a statute to amend.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "Amend § 15.2-907.1. Authority to require removal, repair, etc., of buildings that are declared to be derelict; civil penalty.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Amend § 15.2-907.1. Authority to require removal, repair, etc., of buildings that are declared to be derelict; civil penalty.",
+        "prefix": "notice and an opportunity to comply. ",
+        "suffix": " Amend § 58.1-3958. Payment of"
+      }
+    },
+    {
+      "id": "p4-current-penalty-cap",
+      "stance": "rules",
+      "claim": "The state's derelict-building law, § 15.2-907.1, now caps the civil penalty at $500 a month and at the cost of demolishing the building in total.",
+      "source": {
+        "title": "Code of Virginia § 15.2-907.1. Authority to require removal, repair, etc., of buildings that are declared to be derelict; civil penalty",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter9/section15.2-907.1/"
+      },
+      "quote": "Such remedy may include imposition of a civil penalty not exceeding $500 per month until such time as the owner has submitted a plan in accordance with this section; however, the total civil penalty imposed shall not exceed the cost to demolish the derelict building.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihcv2zdfs2si5qjosyhd47jcl2fftvixnyxci6crgudkhyobwpfu4",
+        "bytes": 36449,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Such remedy may include imposition of a civil penalty not exceeding $500 per month until such time as the owner has submitted a plan in accordance with this section; however, the total civil penalty imposed shall not exceed the cost to demolish the derelict building.",
+        "prefix": "or as otherwise provided by law. ",
+        "suffix": " Any such civil penalty shall be paid"
+      }
+    },
+    {
+      "id": "p5-port-noise-study",
+      "stance": "confirms",
+      "claim": "Priority 5 asks the General Assembly to direct the Virginia Port Authority to study the noise its round-the-clock port and rail operations cause for Norfolk residents and businesses.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "direct the Virginia Port Authority (VPA) to conduct a comprehensive Acoustic Noise Analysis evaluating the environmental noise impacts of its 24-hour maritime and intermodal operations on Norfolk residents and businesses",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "direct the Virginia Port Authority (VPA) to conduct a comprehensive Acoustic Noise Analysis evaluating the environmental noise impacts of its 24-hour maritime and intermodal operations on Norfolk residents and businesses",
+        "prefix": "that the 2027 General Assembly ",
+        "suffix": ". Rational: Norfolk is home to major"
+      }
+    },
+    {
+      "id": "p5-outside-city-jurisdiction",
+      "stance": "who_decides",
+      "claim": "The agenda says the City asks the state because the Port Authority's property is outside the City's ordinary regulatory reach.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "Because the Virginia Port Authority operates on state-owned property outside the City's ordinary municipal regulatory jurisdiction, a comprehensive state-directed study would provide an objective basis for understanding the issue.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Because the Virginia Port Authority operates on state-owned property outside the City's ordinary municipal regulatory jurisdiction, a comprehensive state-directed study would provide an objective basis for understanding the issue.",
+        "prefix": "of these operations. Proposed Study: ",
+        "suffix": " The analysis should include: "
+      }
+    },
+    {
+      "id": "budget-ocean-view-20m",
+      "stance": "confirms",
+      "claim": "Budget request 1: $20 million from the state toward an emergency beach and sand dune hurricane protection project along the Ocean View shoreline.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "requests $20 million in Commonwealth funding toward an emergency beach and sand dune hurricane protection project along the Ocean View shoreline",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "requests $20 million in Commonwealth funding toward an emergency beach and sand dune hurricane protection project along the Ocean View shoreline",
+        "prefix": "Budget Request: The City of Norfolk ",
+        "suffix": ". The project is intended to address"
+      }
+    },
+    {
+      "id": "budget-cfpf-350m",
+      "stance": "confirms",
+      "claim": "Budget request 2, made with the region: $350 million more for the Community Flood Preparedness Fund in the FY 2026 to FY 2028 state budget.",
+      "source": {
+        "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
+      },
+      "quote": "request a $350 million supplemental funding increase for the Community Flood Preparedness Fund (CFPF) in the FY 2026–FY 2028 biennium budget",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibcytlr7e5s6ze45643ixqpzayiftbq7uafdgqdadl7dniq66uk5e",
+        "bytes": 4087631,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "request a $350 million supplemental funding increase for the Community Flood Preparedness Fund (CFPF) in the FY 2026–FY 2028 biennium budget",
+        "prefix": "Norfolk and the Hampton Roads region ",
+        "suffix": ". Rational: The Commonwealth's"
+      }
+    },
+    {
+      "id": "city-page-still-2026",
+      "stance": "context",
+      "claim": "As of December 7, 2026 the City's Intergovernmental Relations page still lists the 2026 agenda and does not mention 2027; the 2027 agenda is the exhibit attached to Resolution No. 1989 in Council's legislation records.",
+      "source": {
+        "title": "City of Norfolk: Intergovernmental Relations (read December 7, 2026)",
+        "url": "https://www.norfolk.gov/3656/Intergovernmental-Relations"
+      },
+      "quote": "Norfolk&rsquo;s 2026 legislative agenda includes:",
+      "absent": "2027",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigzy2w3ezp6bthxbiulst62wtdicc3b2bri5m3mnrh6cgl4lddcna",
+        "bytes": 126041,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Norfolk&rsquo;s 2026 legislative agenda includes:",
+        "prefix": "that uphold these core principals. ",
+        "suffix": " Establish a Flood Mitigation Local"
+      }
+    },
+    {
+      "id": "legislative-dinner",
+      "stance": "context",
+      "claim": "Council's calendar lists a Legislative Dinner on December 14, 2026 at 5:30 p.m. at Slover Library.",
+      "source": {
+        "title": "Norfolk City Council: Legislative Dinner, December 14, 2026 (meeting page, read December 7, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_Meeting.aspx?ID=4819"
+      },
+      "quote": "Legislative Dinner 12/14/2026 5:30 PM Slover Library",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiebqddhqd2u7odlblpu44pmbtrft6yopk3t6hraknbfpg7e6vle2u",
+        "bytes": 22280,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Legislative Dinner 12/14/2026 5:30 PM Slover Library",
+        "prefix": "Link #1 Quick Link #2 --> City Council ",
+        "suffix": " 235 E. Plume Street Norfolk, VA 23510"
+      }
+    }
+  ],
+  "what_would_help": [
+    {
+      "text": "Read the agenda itself: it is the exhibit attached to Resolution No. 1989 in Council's legislation records. On December 7, 2026 the City's Intergovernmental Relations page still showed the 2026 agenda.",
+      "finding": "city-page-still-2026"
+    },
+    {
+      "text": "The General Assembly decides, in a short session: a regular session in an odd-numbered year is limited to thirty days unless extended. Once bills are filed, the state Legislative Information System (lis.virginia.gov) is where to follow them.",
+      "finding": "assembly-meets-january"
+    },
+    {
+      "text": "Council's Legislative Dinner is on its calendar for December 14, 2026 at Slover Library; watch the meeting page for an agenda.",
+      "finding": "legislative-dinner"
+    },
+    {
+      "text": "For the bottomlands request, the agenda says a state-led workgroup is finalizing recommended legislation; a filed bill would show whether it matches what the City describes (the Governor keeps the final decision on each transfer).",
+      "finding": "p3-governor-decides"
+    }
+  ],
+  "records_to_request": [
+    "Bill drafts, draft budget amendments and correspondence between the City (Government Relations, City Attorney) and members of the General Assembly or their staff on the 2027 Legislative Agenda's five priorities and two budget requests, since July 1, 2026.",
+    "The City's contracts with any outside lobbying or government relations firm for the 2027 General Assembly session, with scope of work and fees.",
+    "The Real Estate Assessor's or Commissioner of the Revenue's figures behind the agenda's disabled veterans exemption numbers: exemptions, exempt assessed value and foregone tax, by year from 2011 to 2026.",
+    "The cost estimate, scope and schedule for the emergency beach and sand dune hurricane protection project along the Ocean View shoreline for which the agenda requests $20 million.",
+    "The analysis behind the agenda's estimate that a streamlined bottomlands process would save the Coastal Storm Risk Management project $1.5 million to $2 million.",
+    "Noise complaints the City has received about port, rail yard and freight truck operations since 2023, with any noise measurements the City has taken (personal information redacted).",
+    "The Mayor's Housing Commission analysis the agenda cites for the share of Norfolk's affordable housing that is naturally occurring and unsubsidized."
+  ],
+  "pending": [
+    "Bill numbers and status for the 2027 requests: none found as of December 7, 2026. The state Legislative Information System was down for its nightly backup when this file was compiled, so the status of the measures the agenda names (HJ 434 of 2025, the JLARC study of nonfederal sponsor contributions; HB 1241, the Hampton Roads Regional Framework Study; HJ 28, the Hampton Roads Transit Study) was not read.",
+    "What happened to the 2026 requests in the 2026 session. The agenda calls the bottomlands request a carryover; the City's Intergovernmental Relations page (still showing 2026) lists a request to defer interest and repayment on Community Flood Preparedness Fund projects, and Code of Virginia § 10.1-603.25 B now defers interest and repayment for funds disbursed under its subsection E until a project is completed or cancelled. Whether that language came from the City's request, and when it was enacted, was not checked.",
+    "Who attends Council's December 14, 2026 Legislative Dinner and what is on its agenda: the meeting page held no agenda on December 7, 2026.",
+    "The second statute Priority 4 would amend, Code of Virginia § 58.1-3958 (payment of administrative costs), was not read; nor was the City Code's current penalty schedule for property maintenance violations.",
+    "The agenda's veterans exemption figures are the City's own and were not checked against assessment records. Its bullet on assessed value removed from the tax base (\"from approximately $875 million to $1.50 billion\" since 2011) sits oddly beside 262 exemptions in 2011; ask the City before repeating it.",
+    "The legislative agendas of the bodies the City endorses (Norfolk Public Schools, HRPDC, HRTPO, HRMFFA, Hampton Roads Transit, the Virginia Municipal League, Virginia First Cities) were not read.",
+    "The Governor's proposed amendments to the state budget for the 2027 session were not looked for; they would show whether either budget request is in the Governor's proposal.",
+    "WHRO's December 4, 2026 report continues past the part read here (the page as fetched ends partway through its account of land-use requests); what it says about Norfolk beyond the veterans exemption was not read."
+  ]
+}
