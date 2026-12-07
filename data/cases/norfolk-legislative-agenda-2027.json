@@ -1,7 +1,7 @@
 {
   "id": "norfolk-legislative-agenda-2027",
   "title": "What is Norfolk asking the Virginia General Assembly for in 2027, and who decides?",
-  "summary": "What the records show as of December 7, 2026. City Council adopted Resolution No. 1989 unanimously on October 27, 2026, approving the City of Norfolk 2027 Virginia General Assembly Legislative Agenda (a 13-page exhibit) and directing City officials to present it to state and federal officials. The agenda has five policy priorities: a state fund to help pay the local match on federally approved flood projects; state money to offset the disabled veterans real estate tax exemption, which the City says costs it about $11.8 million a year; a streamlined way to obtain state-owned bottomlands for Army Corps of Engineers projects such as the floodwall (a carryover from the 2026 session); authority for escalating civil penalties on owners of residential properties with repeated code violations; and a Virginia Port Authority study of port and rail noise. It has two budget requests ($20 million toward emergency beach and dune protection in Ocean View, and $350 million more for the Community Flood Preparedness Fund) and five regional priorities. The resolution sends requests; the General Assembly decides, in a session WHRO reports convenes January 13, 2027, limited to thirty days unless extended. The agenda names legislative patrons for the bottomlands request; for the flood match fund its stated 2027 strategy is to press for funding of a JLARC study. No bill number for a 2027 request was found yet, and the City's Intergovernmental Relations page still showed the 2026 agenda on December 7, 2026.",
+  "summary": "What the records show as of December 7, 2026. City Council adopted Resolution No. 1989 on October 27, 2026, approving the City of Norfolk 2027 Virginia General Assembly Legislative Agenda and directing City officials to present the resolution and its supporting documents to state and federal officials. The agenda has five policy priorities: a state fund to help pay the local match on federally approved flood projects; state money to offset the disabled veterans real estate tax exemption, which the City says costs it about $11.8 million a year; a streamlined way to obtain state-owned bottomlands for federally funded Army Corps of Engineers projects (labeled a carryover from the 2026 session); authority for escalating civil penalties on owners of residential properties with repeated code violations; and a Virginia Port Authority study of noise from its maritime and intermodal operations. WHRO reported (December 4, 2026) that the flood match fund is the City's biggest priority and that on code violations the City wants a $150 administrative fee cap doubled. It has two budget requests ($20 million toward emergency beach and dune protection in Ocean View, and $350 million more for the Community Flood Preparedness Fund) and five regional priorities. The resolution sends requests; the General Assembly decides, in a session WHRO reports convenes Jan. 13, limited to thirty days unless extended. The agenda names legislative patrons for the bottomlands request (it also names patrons for the port noise study and the Ocean View money, and none for the other requests); for the flood match fund its stated 2027 strategy is to press for funding of a JLARC study. Bill numbers for the 2027 requests were not looked up, and the City's Intergovernmental Relations page still showed the 2026 agenda on December 7, 2026.",
   "steward": "Jason Edelman (Siren operator)",
   "license": "CC-BY-4.0",
   "reviewed": "2026-12-07",
@@ -57,31 +57,6 @@
       }
     },
     {
-      "id": "vote-unanimous",
-      "stance": "confirms",
-      "claim": "Council's legislative record for Resolution No. 1989 shows it adopted unanimously.",
-      "source": {
-        "title": "Norfolk City Council legislative record: Resolution No. 1989 (meeting of October 27, 2026)",
-        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=6049"
-      },
-      "quote": "RESULT: ADOPTED [UNANIMOUS]",
-      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
-      "checked": "2026-12-07",
-      "checked_via": "live",
-      "evidence": {
-        "cid": "bafkreibipuldmeowjxn7q23lmvhcwuazftrkslka3urxpde2bzi5imruzi",
-        "bytes": 30678,
-        "read": "2026-12-07",
-        "via": "live"
-      },
-      "selector": {
-        "type": "TextQuoteSelector",
-        "exact": "RESULT: ADOPTED [UNANIMOUS]",
-        "prefix": "Baserville, 420 Monticello Avenue ",
-        "suffix": " AYES: Kenneth Cooper Alexander, Carlos"
-      }
-    },
-    {
       "id": "officials-present-it",
       "stance": "who_decides",
       "claim": "The resolution directs City officials to present it and its supporting documents to state and federal officials.",
@@ -134,26 +109,26 @@
     {
       "id": "session-date-whro",
       "stance": "context",
-      "claim": "WHRO reported on December 4, 2026 that Hampton Roads cities had released their legislative asks and that the General Assembly convenes January 13.",
+      "claim": "WHRO reported (December 4, 2026) that the General Assembly convenes January 13 and that Hampton Roads cities are asking it to cover costs they say the state has shifted onto local budgets.",
       "source": {
         "title": "WHRO: Hampton Roads cities ask General Assembly to nix state mandates, boost funding in legislative wish lists (December 4, 2026)",
         "url": "https://www.whro.org/local-government/2026-12-04/hampton-roads-cities-ask-general-assembly-to-nix-state-mandates-boost-funding-in-legislative-wish-lists"
       },
-      "quote": "Hampton Roads cities have released their legislative asks for the General Assembly, which convenes Jan. 13.",
+      "quote": "This year, Hampton Roads cities are asking the General Assembly, which convenes Jan. 13, to cover costs they say the state has shifted onto local budgets",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
       "checked": "2026-12-07",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreifzpm3w523jhegs4nd2cbvqhxm3soydwdo5weak4dacz26p2nygjy",
+        "cid": "bafkreif7taoaltnzj3xfwzwdsgg722rmhbwwnnx4vrhaezf4kbhv32cfl4",
         "bytes": 162739,
         "read": "2026-12-07",
         "via": "live"
       },
       "selector": {
         "type": "TextQuoteSelector",
-        "exact": "Hampton Roads cities have released their legislative asks for the General Assembly, which convenes Jan. 13.",
-        "prefix": "3:36 Photo by Doug Francis, Flickr ",
-        "suffix": " Local leaders are urging Richmond to"
+        "exact": "This year, Hampton Roads cities are asking the General Assembly, which convenes Jan. 13, to cover costs they say the state has shifted onto local budgets",
+        "prefix": "wish lists are destined for Richmond. ",
+        "suffix": ", while guarding their authority over"
       }
     },
     {
@@ -289,7 +264,7 @@
         "title": "Constitution of Virginia, Article X, Section 6-A. Property tax exemption; certain veterans and their surviving spouses",
         "url": "https://law.lis.virginia.gov/constitution/article10/section6-A/"
       },
-      "quote": "the General Assembly by general law, and within the restrictions and conditions prescribed therein, shall exempt from taxation the real property, including the joint real property of husband and wife, of any veteran who has been determined by the United States Department of Veterans Affairs or its successor agency pursuant to federal law to have a one hundred percent service-connected, permanent, and total disability",
+      "quote": "the General Assembly by general law, and within the restrictions and conditions prescribed therein, shall exempt from taxation the real property, including the joint real property of husband and wife, of any veteran who has been determined by the United States Department of Veterans Affairs or its successor agency pursuant to federal law to have a one hundred percent service-connected, permanent, and total disability, and who occupies the real property as his or her principal place of residence",
       "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
       "checked": "2026-12-07",
       "checked_via": "live",
@@ -301,9 +276,9 @@
       },
       "selector": {
         "type": "TextQuoteSelector",
-        "exact": "the General Assembly by general law, and within the restrictions and conditions prescribed therein, shall exempt from taxation the real property, including the joint real property of husband and wife, of any veteran who has been determined by the United States Department of Veterans Affairs or its successor agency pursuant to federal law to have a one hundred percent service-connected, permanent, and total disability",
+        "exact": "the General Assembly by general law, and within the restrictions and conditions prescribed therein, shall exempt from taxation the real property, including the joint real property of husband and wife, of any veteran who has been determined by the United States Department of Veterans Affairs or its successor agency pursuant to federal law to have a one hundred percent service-connected, permanent, and total disability, and who occupies the real property as his or her principal place of residence",
         "prefix": "the provisions of Section 6, ",
-        "suffix": ", and who occupies the real property as"
+        "suffix": ". The General Assembly shall also"
       }
     },
     {
@@ -358,7 +333,7 @@
     },
     {
       "id": "p3-patrons-named",
-      "stance": "confirms",
+      "stance": "context",
       "claim": "For Priority 3 the agenda names a state senator and a delegate as patrons.",
       "source": {
         "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
@@ -409,7 +384,7 @@
     {
       "id": "p3-easements-today",
       "stance": "rules",
-      "claim": "Under current state law, the Marine Resources Commission may grant easements over or under state-owned beds outside the Baylor Survey with the approval of the Attorney General and the Governor, for a period of up to five years.",
+      "claim": "Under current state law, the Marine Resources Commission may grant easements over or under, or lease, state-owned beds outside the Baylor Survey with the approval of the Attorney General and the Governor, each for a period of no more than five years.",
       "source": {
         "title": "Code of Virginia § 28.2-1208. Granting easements in, permitting the use of, or leasing the beds of certain waters",
         "url": "https://law.lis.virginia.gov/vacode/title28.2/chapter12/section28.2-1208/"
@@ -484,7 +459,7 @@
     {
       "id": "p4-current-penalty-cap",
       "stance": "rules",
-      "claim": "The state's derelict-building law, § 15.2-907.1, now caps the civil penalty at $500 a month and at the cost of demolishing the building in total.",
+      "claim": "The state's derelict-building law, § 15.2-907.1, lets a locality charge the owner of a derelict building who has not submitted a plan a civil penalty of no more than $500 a month, and no more in total than the cost of demolishing the building.",
       "source": {
         "title": "Code of Virginia § 15.2-907.1. Authority to require removal, repair, etc., of buildings that are declared to be derelict; civil penalty",
         "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter9/section15.2-907.1/"
@@ -509,7 +484,7 @@
     {
       "id": "p5-port-noise-study",
       "stance": "confirms",
-      "claim": "Priority 5 asks the General Assembly to direct the Virginia Port Authority to study the noise its round-the-clock port and rail operations cause for Norfolk residents and businesses.",
+      "claim": "Priority 5 asks the General Assembly to direct the Virginia Port Authority to study the noise its round-the-clock maritime and intermodal operations cause for Norfolk residents and businesses.",
       "source": {
         "title": "Exhibit A to Resolution No. 1989: City of Norfolk 2027 Virginia General Assembly Legislative Agenda (dated October 27, 2026)",
         "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=25825"
@@ -554,6 +529,81 @@
         "exact": "Because the Virginia Port Authority operates on state-owned property outside the City's ordinary municipal regulatory jurisdiction, a comprehensive state-directed study would provide an objective basis for understanding the issue.",
         "prefix": "of these operations. Proposed Study: ",
         "suffix": " The analysis should include: "
+      }
+    },
+    {
+      "id": "p4-whro-fee-cap",
+      "stance": "context",
+      "claim": "WHRO reported what the City wants changed: it argues a $150 administrative fee cap for nuisance abatement and derelict structure violations is too low, and wants it doubled with room to go higher on later violations.",
+      "source": {
+        "title": "WHRO: Hampton Roads cities ask General Assembly to nix state mandates, boost funding in legislative wish lists (December 4, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-04/hampton-roads-cities-ask-general-assembly-to-nix-state-mandates-boost-funding-in-legislative-wish-lists"
+      },
+      "quote": "Norfolk argues the current $150 administrative fee cap for nuisance abatement and derelict structure violations is too low to change behavior. It wants the cap doubled, as well as the ability to increase the cost beyond that cap on subsequent violations.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif7taoaltnzj3xfwzwdsgg722rmhbwwnnx4vrhaezf4kbhv32cfl4",
+        "bytes": 162739,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Norfolk argues the current $150 administrative fee cap for nuisance abatement and derelict structure violations is too low to change behavior. It wants the cap doubled, as well as the ability to increase the cost beyond that cap on subsequent violations.",
+        "prefix": "out-of-state LLC-owned properties. ",
+        "suffix": " Virginia Beach The city is among the"
+      }
+    },
+    {
+      "id": "p4-whro-chronic-defined",
+      "stance": "context",
+      "claim": "WHRO reported that a City spokesperson defined chronic code violations as more than three within two years.",
+      "source": {
+        "title": "WHRO: Hampton Roads cities ask General Assembly to nix state mandates, boost funding in legislative wish lists (December 4, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-04/hampton-roads-cities-ask-general-assembly-to-nix-state-mandates-boost-funding-in-legislative-wish-lists"
+      },
+      "quote": "a spokesperson for the City of Norfolk said it defines “chronic code violations” as more than three within two years",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif7taoaltnzj3xfwzwdsgg722rmhbwwnnx4vrhaezf4kbhv32cfl4",
+        "bytes": 162739,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "a spokesperson for the City of Norfolk said it defines “chronic code violations” as more than three within two years",
+        "prefix": "written responses to WHRO's questions, ",
+        "suffix": ". The city says more than 50% of"
+      }
+    },
+    {
+      "id": "p1-whro-biggest-priority",
+      "stance": "context",
+      "claim": "WHRO described the flood match fund as Norfolk's biggest priority and put the Coastal Storm Risk Management project at $6 billion.",
+      "source": {
+        "title": "WHRO: Hampton Roads cities ask General Assembly to nix state mandates, boost funding in legislative wish lists (December 4, 2026)",
+        "url": "https://www.whro.org/local-government/2026-12-04/hampton-roads-cities-ask-general-assembly-to-nix-state-mandates-boost-funding-in-legislative-wish-lists"
+      },
+      "quote": "Norfolk’s biggest priority is the establishment of a state fund to help localities cover their share of federally approved flood projects, such as the $6 billion Norfolk Coastal Storm Risk Management project in progress with the U.S. Army Corps of Engineers.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-07",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif7taoaltnzj3xfwzwdsgg722rmhbwwnnx4vrhaezf4kbhv32cfl4",
+        "bytes": 162739,
+        "read": "2026-12-07",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Norfolk’s biggest priority is the establishment of a state fund to help localities cover their share of federally approved flood projects, such as the $6 billion Norfolk Coastal Storm Risk Management project in progress with the U.S. Army Corps of Engineers.",
+        "prefix": "stands out by city and county Norfolk ",
+        "suffix": " The city says seeking state help one"
       }
     },
     {
@@ -645,7 +695,7 @@
       "checked": "2026-12-07",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreiebqddhqd2u7odlblpu44pmbtrft6yopk3t6hraknbfpg7e6vle2u",
+        "cid": "bafkreibyv2riuopzuj4rn2wxf2pkn2qagyvnyua4qzhpeqx4wbo74x2req",
         "bytes": 22280,
         "read": "2026-12-07",
         "via": "live"
@@ -672,12 +722,12 @@
       "finding": "legislative-dinner"
     },
     {
-      "text": "For the bottomlands request, the agenda says a state-led workgroup is finalizing recommended legislation; a filed bill would show whether it matches what the City describes (the Governor keeps the final decision on each transfer).",
+      "text": "For the bottomlands request, a filed bill would show whether it matches what the City describes (the Governor keeps the final decision on each transfer).",
       "finding": "p3-governor-decides"
     }
   ],
   "records_to_request": [
-    "Bill drafts, draft budget amendments and correspondence between the City (Government Relations, City Attorney) and members of the General Assembly or their staff on the 2027 Legislative Agenda's five priorities and two budget requests, since July 1, 2026.",
+    "Bill drafts, draft budget amendments and correspondence between the City (Intergovernmental Relations, City Attorney) and members of the General Assembly or their staff on the 2027 Legislative Agenda's five priorities and two budget requests, since July 1, 2026.",
     "The City's contracts with any outside lobbying or government relations firm for the 2027 General Assembly session, with scope of work and fees.",
     "The Real Estate Assessor's or Commissioner of the Revenue's figures behind the agenda's disabled veterans exemption numbers: exemptions, exempt assessed value and foregone tax, by year from 2011 to 2026.",
     "The cost estimate, scope and schedule for the emergency beach and sand dune hurricane protection project along the Ocean View shoreline for which the agenda requests $20 million.",
@@ -686,13 +736,14 @@
     "The Mayor's Housing Commission analysis the agenda cites for the share of Norfolk's affordable housing that is naturally occurring and unsubsidized."
   ],
   "pending": [
-    "Bill numbers and status for the 2027 requests: none found as of December 7, 2026. The state Legislative Information System was down for its nightly backup when this file was compiled, so the status of the measures the agenda names (HJ 434 of 2025, the JLARC study of nonfederal sponsor contributions; HB 1241, the Hampton Roads Regional Framework Study; HJ 28, the Hampton Roads Transit Study) was not read.",
-    "What happened to the 2026 requests in the 2026 session. The agenda calls the bottomlands request a carryover; the City's Intergovernmental Relations page (still showing 2026) lists a request to defer interest and repayment on Community Flood Preparedness Fund projects, and Code of Virginia § 10.1-603.25 B now defers interest and repayment for funds disbursed under its subsection E until a project is completed or cancelled. Whether that language came from the City's request, and when it was enacted, was not checked.",
+    "Bill numbers and status for the 2027 requests: not looked up. The state Legislative Information System was down for its nightly backup when this file was compiled, so the status of the measures the agenda names (HJ 434 of 2025, the JLARC study of nonfederal sponsor contributions; HB 1241, the Hampton Roads Regional Framework Study; HJ 28, the Hampton Roads Transit Study) was not read.",
+    "What happened to the 2026 requests in the 2026 session. The agenda calls the bottomlands request a carryover; the City's Intergovernmental Relations page (still showing 2026) lists a request to defer interest and repayment on Community Flood Preparedness Fund projects, and Code of Virginia § 10.1-603.25 B now defers interest and repayment for funds disbursed under its subsection E until the project or study is completed or cancelled. Whether that language came from the City's request, and when it was enacted, was not checked.",
     "Who attends Council's December 14, 2026 Legislative Dinner and what is on its agenda: the meeting page held no agenda on December 7, 2026.",
     "The second statute Priority 4 would amend, Code of Virginia § 58.1-3958 (payment of administrative costs), was not read; nor was the City Code's current penalty schedule for property maintenance violations.",
     "The agenda's veterans exemption figures are the City's own and were not checked against assessment records. Its bullet on assessed value removed from the tax base (\"from approximately $875 million to $1.50 billion\" since 2011) sits oddly beside 262 exemptions in 2011; ask the City before repeating it.",
     "The legislative agendas of the bodies the City endorses (Norfolk Public Schools, HRPDC, HRTPO, HRMFFA, Hampton Roads Transit, the Virginia Municipal League, Virginia First Cities) were not read.",
     "The Governor's proposed amendments to the state budget for the 2027 session were not looked for; they would show whether either budget request is in the Governor's proposal.",
-    "WHRO's December 4, 2026 report continues past the part read here (the page as fetched ends partway through its account of land-use requests); what it says about Norfolk beyond the veterans exemption was not read."
+    "WHRO's December 4, 2026 report says the City's proposal on code violations would double a $150 administrative fee cap; the agenda names two statutes to amend (§ 15.2-907.1 and § 58.1-3958) and speaks of raising penalty ceilings. How the fee cap WHRO describes maps onto those statutes was not worked out; the $500-a-month civil penalty in § 15.2-907.1 is a different limit.",
+    "Council's legislative record shows the vote on Resolution No. 1989; it is not a finding here because the text beside it on that page names members of the public who spoke."
   ]
 }
