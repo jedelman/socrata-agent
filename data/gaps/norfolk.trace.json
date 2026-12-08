@@ -1,7 +1,6 @@
 {
   "city": "norfolk",
-  "built": "2026-12-02",
-  "rebuilt": "2026-12-07",
+  "built": "2026-12-08",
   "note": "Every request the gap build made, in order, and each response as read (trimmed to the fields the build uses). build-gaps --check replays these.",
   "steps": [
     {
@@ -103,8 +102,8 @@
       "n": 12,
       "tool": "gap catalog: Complete removals since a year ago",
       "dataset": "qzfe-wj25",
-      "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20part%2C%20sum(case(street%20IS%20NULL%20AND%20ward%20IS%20NULL%20AND%20civic_league%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_loc%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20created_datetime%20%3E%3D%20'2025-12-02T00%3A00%3A00'%20LIMIT%20100",
-      "soql": "SELECT count(*) AS whole, sum(case(street IS NULL,1,true,0)) AS part, sum(case(street IS NULL AND ward IS NULL AND civic_league IS NULL,1,true,0)) AS no_loc WHERE area = 'Forestry' AND primary_task_description = 'Removal' AND status_code = 999 AND created_datetime >= '2025-12-02T00:00:00' LIMIT 100",
+      "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20part%2C%20sum(case(street%20IS%20NULL%20AND%20ward%20IS%20NULL%20AND%20civic_league%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_loc%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20created_datetime%20%3E%3D%20'2025-12-08T00%3A00%3A00'%20LIMIT%20100",
+      "soql": "SELECT count(*) AS whole, sum(case(street IS NULL,1,true,0)) AS part, sum(case(street IS NULL AND ward IS NULL AND civic_league IS NULL,1,true,0)) AS no_loc WHERE area = 'Forestry' AND primary_task_description = 'Removal' AND status_code = 999 AND created_datetime >= '2025-12-08T00:00:00' LIMIT 100",
       "ok": true,
       "rows": 1
     },
@@ -112,8 +111,8 @@
       "n": 13,
       "tool": "gap catalog: Complete removals ending in the last year: end date vs created",
       "dataset": "qzfe-wj25",
-      "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(date_trunc_ymd(end_date)%20%3C%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20before%2C%20sum(case(date_trunc_ymd(end_date)%20%3D%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20same%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20end_date%20%3E%3D%20'2025-12-02T00%3A00%3A00'%20AND%20end_date%20%3C%20'2026-12-02T00%3A00%3A00'%20LIMIT%20100",
-      "soql": "SELECT count(*) AS whole, sum(case(date_trunc_ymd(end_date) < date_trunc_ymd(created_datetime),1,true,0)) AS before, sum(case(date_trunc_ymd(end_date) = date_trunc_ymd(created_datetime),1,true,0)) AS same WHERE area = 'Forestry' AND primary_task_description = 'Removal' AND status_code = 999 AND end_date >= '2025-12-02T00:00:00' AND end_date < '2026-12-02T00:00:00' LIMIT 100",
+      "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(date_trunc_ymd(end_date)%20%3C%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20before%2C%20sum(case(date_trunc_ymd(end_date)%20%3D%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20same%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20end_date%20%3E%3D%20'2025-12-08T00%3A00%3A00'%20AND%20end_date%20%3C%20'2026-12-08T00%3A00%3A00'%20LIMIT%20100",
+      "soql": "SELECT count(*) AS whole, sum(case(date_trunc_ymd(end_date) < date_trunc_ymd(created_datetime),1,true,0)) AS before, sum(case(date_trunc_ymd(end_date) = date_trunc_ymd(created_datetime),1,true,0)) AS same WHERE area = 'Forestry' AND primary_task_description = 'Removal' AND status_code = 999 AND end_date >= '2025-12-08T00:00:00' AND end_date < '2026-12-08T00:00:00' LIMIT 100",
       "ok": true,
       "rows": 1
     },
@@ -171,13 +170,22 @@
       "n": 20,
       "tool": "gap catalog: median created_datetime",
       "dataset": "qzfe-wj25",
-      "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20ORDER%20BY%20created_datetime%2C%20work_order_number%20LIMIT%201%20OFFSET%20176",
-      "soql": "SELECT created_datetime WHERE area = 'Forestry' AND primary_task_description = 'Removal' AND status_code in (2, 4) ORDER BY created_datetime, work_order_number LIMIT 1 OFFSET 176",
+      "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20ORDER%20BY%20created_datetime%2C%20work_order_number%20LIMIT%201%20OFFSET%20173",
+      "soql": "SELECT created_datetime WHERE area = 'Forestry' AND primary_task_description = 'Removal' AND status_code in (2, 4) ORDER BY created_datetime, work_order_number LIMIT 1 OFFSET 173",
       "ok": true,
       "rows": 1
     },
     {
       "n": 21,
+      "tool": "gap catalog: median created_datetime (second row)",
+      "dataset": "qzfe-wj25",
+      "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20ORDER%20BY%20created_datetime%2C%20work_order_number%20LIMIT%201%20OFFSET%20174",
+      "soql": "SELECT created_datetime WHERE area = 'Forestry' AND primary_task_description = 'Removal' AND status_code in (2, 4) ORDER BY created_datetime, work_order_number LIMIT 1 OFFSET 174",
+      "ok": true,
+      "rows": 1
+    },
+    {
+      "n": 22,
       "tool": "gap catalog: Forestry problem codes",
       "dataset": "qzfe-wj25",
       "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20problem_description%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20area%20%3D%20'Forestry'%20GROUP%20BY%20problem_description%20ORDER%20BY%20n%20DESC%2C%20problem_description%20LIMIT%20200",
@@ -186,7 +194,7 @@
       "rows": 18
     },
     {
-      "n": 22,
+      "n": 23,
       "tool": "gap catalog: city trees with no usable trunk size",
       "dataset": "cmvv-agyb",
       "url": "https://data.norfolk.gov/resource/cmvv-agyb.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(trunk_diameter_range%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_range%2C%20sum(case(trunk_diameter%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_dia%2C%20sum(case((trunk_diameter%20IS%20NULL%20OR%20trunk_diameter%20%3C%3D%200)%20AND%20trunk_diameter_range%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_usable%20WHERE%20(common_name%20IS%20NULL%20OR%20common_name%20!%3D%20'PRIVATE%20TREES')%20LIMIT%20100",
@@ -195,7 +203,7 @@
       "rows": 1
     },
     {
-      "n": 23,
+      "n": 24,
       "tool": "search datasets (raw counts)",
       "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=line+clearance",
       "soql": "q=line clearance",
@@ -203,7 +211,7 @@
       "rows": 0
     },
     {
-      "n": 24,
+      "n": 25,
       "tool": "search datasets (raw counts)",
       "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=Dominion",
       "soql": "q=Dominion",
@@ -211,7 +219,7 @@
       "rows": 4
     },
     {
-      "n": 25,
+      "n": 26,
       "tool": "check dataset name",
       "dataset": "dszu-h9cf",
       "url": "https://data.norfolk.gov/api/views/dszu-h9cf.json",
@@ -219,32 +227,32 @@
       "rows": null
     },
     {
-      "n": 26,
+      "n": 27,
       "tool": "gap catalog: upcoming public meetings",
       "dataset": "dszu-h9cf",
-      "url": "https://data.norfolk.gov/resource/dszu-h9cf.json?$query=SELECT%20date_and_time%2C%20organization%2C%20type%20WHERE%20date_and_time%20%3E%3D%20'2026-12-02T00%3A00%3A00'%20ORDER%20BY%20date_and_time%20LIMIT%2025",
-      "soql": "SELECT date_and_time, organization, type WHERE date_and_time >= '2026-12-02T00:00:00' ORDER BY date_and_time LIMIT 25",
+      "url": "https://data.norfolk.gov/resource/dszu-h9cf.json?$query=SELECT%20date_and_time%2C%20organization%2C%20type%20WHERE%20date_and_time%20%3E%3D%20'2026-12-08T00%3A00%3A00'%20ORDER%20BY%20date_and_time%20LIMIT%2025",
+      "soql": "SELECT date_and_time, organization, type WHERE date_and_time >= '2026-12-08T00:00:00' ORDER BY date_and_time LIMIT 25",
       "ok": true,
-      "rows": 25
+      "rows": 17
     }
   ],
   "responses": {
     "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=Dominion": {
-      "read": "2026-12-02T08:08:53.905Z",
+      "read": "2026-12-08T22:00:53.404Z",
       "status": 200,
       "body": {
         "resultSetSize": 4,
         "results": [
           {
             "resource": {
-              "id": "5qpt-tdve",
-              "name": "Streetlights and Outages Reports"
+              "id": "kdpy-v28a",
+              "name": "Street Light Outages"
             }
           },
           {
             "resource": {
-              "id": "kdpy-v28a",
-              "name": "Street Light Outages"
+              "id": "5qpt-tdve",
+              "name": "Streetlights and Outages Reports"
             }
           },
           {
@@ -263,7 +271,7 @@
       }
     },
     "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=line+clearance": {
-      "read": "2026-12-02T08:08:53.814Z",
+      "read": "2026-12-08T22:00:53.329Z",
       "status": 200,
       "body": {
         "resultSetSize": 0,
@@ -271,7 +279,7 @@
       }
     },
     "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=tree": {
-      "read": "2026-12-02T08:08:50.340Z",
+      "read": "2026-12-08T22:00:50.334Z",
       "status": 200,
       "body": {
         "resultSetSize": 5,
@@ -310,14 +318,14 @@
       }
     },
     "https://data.norfolk.gov/api/views/cmvv-agyb.json": {
-      "read": "2026-12-02T08:08:52.132Z",
+      "read": "2026-12-08T22:00:51.953Z",
       "status": 200,
       "body": {
         "id": "cmvv-agyb",
         "name": "City Tree Inventory",
         "description": "This dataset shows all city-managed trees, the majority of which are located on public property, lining streets, or in right of ways. The original inventory of these trees was conducted in the late 1990s/early 2000s by the Norfolk Master Gardeners. No official re-inventory has been conducted since then by City officials or ISA Certified Arborists, however, tree records in this dataset have been and are being updated over time by City Staff. This dataset will be updated in the Open Data Portal every weekday.",
         "attribution": "Parks & Recreation, Parks & Forestry Operations",
-        "rowsUpdatedAt": 1796128914,
+        "rowsUpdatedAt": 1796733257,
         "modifyingViewUid": null,
         "metadata": {
           "custom_fields": {
@@ -404,14 +412,14 @@
       }
     },
     "https://data.norfolk.gov/api/views/dszu-h9cf.json": {
-      "read": "2026-12-02T08:08:54.105Z",
+      "read": "2026-12-08T22:00:53.533Z",
       "status": 200,
       "body": {
         "id": "dszu-h9cf",
         "name": "Public Meeting Notices",
         "description": "The public meeting notices dataset includes a listing of public meetings conducted by the City of Norfolk. The date, time, location, address, and links to the meeting video, agenda, and minutes are included. The meetings listed in this dataset include, but are not limited to, City Council Work Session and Formal Session, Planning Commission, Board of Zoning Appeals, and Architectural Review Board meetings. This dataset will be updated twice-daily on weekdays.",
         "attribution": "City Clerk",
-        "rowsUpdatedAt": 1796146733,
+        "rowsUpdatedAt": 1796751118,
         "modifyingViewUid": null,
         "metadata": {
           "custom_fields": {
@@ -481,14 +489,14 @@
       }
     },
     "https://data.norfolk.gov/api/views/ere7-kake.json": {
-      "read": "2026-12-02T08:08:48.731Z",
+      "read": "2026-12-08T22:00:47.986Z",
       "status": 200,
       "body": {
         "id": "ere7-kake",
         "name": "Address Information",
         "description": "The Address Information Resource is a compilation of information related to active and pending addresses in the City of Norfolk.  It provides a consolidated source to allow for quick and easy access to information about an address including details related to school districts, municipal services, planning, public safety, and civic leadership.  It is one of the main data resources that provides content for the Norfolk AIR website (https://air.norfolk.gov/#/).",
         "attribution": "City of Norfolk's Information Technology Department",
-        "rowsUpdatedAt": 1796128828,
+        "rowsUpdatedAt": 1796646989,
         "modifyingViewUid": null,
         "metadata": {
           "custom_fields": {
@@ -938,7 +946,7 @@
       }
     },
     "https://data.norfolk.gov/api/views/jz6u-9g3c.json": {
-      "read": "2026-12-02T08:08:52.381Z",
+      "read": "2026-12-08T22:00:52.120Z",
       "status": 200,
       "body": {
         "id": "jz6u-9g3c",
@@ -1005,7 +1013,7 @@
       }
     },
     "https://data.norfolk.gov/api/views/mrv3-rcpc.json": {
-      "read": "2026-12-02T08:08:50.461Z",
+      "read": "2026-12-08T22:00:50.454Z",
       "status": 200,
       "body": {
         "id": "mrv3-rcpc",
@@ -1126,14 +1134,14 @@
       }
     },
     "https://data.norfolk.gov/api/views/qzfe-wj25.json": {
-      "read": "2026-12-02T08:08:52.252Z",
+      "read": "2026-12-08T22:00:52.040Z",
       "status": 200,
       "body": {
         "id": "qzfe-wj25",
         "name": "Work Orders",
         "description": "This dataset contains data on Work Orders performed by field crews from the Department of Parks & Recreation, the Department of Transportation, and the Environmental Storm Water Management and Streets & Bridges Divisions of the Department of Public Works. The data comes from the city’s implementation of CentralSquare’s Enterprise Asset Management platform, also known as Lucity. This dataset is updated daily on weekdays.",
         "attribution": "Departments of Parks and Recreation, Public Works, and Transportation",
-        "rowsUpdatedAt": 1796128849,
+        "rowsUpdatedAt": 1796733166,
         "modifyingViewUid": null,
         "metadata": {
           "custom_fields": {
@@ -1308,7 +1316,7 @@
       }
     },
     "https://data.norfolk.gov/api/views/u85v-sad9.json": {
-      "read": "2026-12-02T08:08:52.516Z",
+      "read": "2026-12-08T22:00:52.222Z",
       "status": 200,
       "body": {
         "id": "u85v-sad9",
@@ -1387,61 +1395,21 @@
       }
     },
     "https://data.norfolk.gov/resource/cmvv-agyb.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(trunk_diameter_range%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_range%2C%20sum(case(trunk_diameter%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_dia%2C%20sum(case((trunk_diameter%20IS%20NULL%20OR%20trunk_diameter%20%3C%3D%200)%20AND%20trunk_diameter_range%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_usable%20WHERE%20(common_name%20IS%20NULL%20OR%20common_name%20!%3D%20'PRIVATE%20TREES')%20LIMIT%20100": {
-      "read": "2026-12-02T08:08:53.724Z",
+      "read": "2026-12-08T22:00:53.269Z",
       "status": 200,
       "body": [
         {
-          "whole": "94003",
-          "no_range": "65869",
-          "no_dia": "25114",
-          "no_usable": "6905"
+          "whole": "94009",
+          "no_range": "65876",
+          "no_dia": "25109",
+          "no_usable": "6904"
         }
       ]
     },
-    "https://data.norfolk.gov/resource/dszu-h9cf.json?$query=SELECT%20date_and_time%2C%20organization%2C%20type%20WHERE%20date_and_time%20%3E%3D%20'2026-12-02T00%3A00%3A00'%20ORDER%20BY%20date_and_time%20LIMIT%2025": {
-      "read": "2026-12-02T08:08:54.365Z",
+    "https://data.norfolk.gov/resource/dszu-h9cf.json?$query=SELECT%20date_and_time%2C%20organization%2C%20type%20WHERE%20date_and_time%20%3E%3D%20'2026-12-08T00%3A00%3A00'%20ORDER%20BY%20date_and_time%20LIMIT%2025": {
+      "read": "2026-12-08T22:00:53.735Z",
       "status": 200,
       "body": [
-        {
-          "date_and_time": "2026-12-02T08:00:00.000",
-          "organization": "Hospital Authority of Norfolk",
-          "type": "Regular Meeting"
-        },
-        {
-          "date_and_time": "2026-12-02T12:00:00.000",
-          "organization": "Economic Development Authority",
-          "type": "Regular Meeting"
-        },
-        {
-          "date_and_time": "2026-12-02T17:30:00.000",
-          "organization": "City Council",
-          "type": "Public Event - 3+ Councilmembers may be present"
-        },
-        {
-          "date_and_time": "2026-12-03T09:00:00.000",
-          "organization": "Commission on Aging/Long-Term Care",
-          "type": "Regular Meeting"
-        },
-        {
-          "date_and_time": "2026-12-03T13:00:00.000",
-          "organization": "Norfolk Airport Authority",
-          "type": "Regular Meeting"
-        },
-        {
-          "date_and_time": "2026-12-03T16:00:00.000",
-          "organization": "The Tree Commission",
-          "type": "Regular Meeting"
-        },
-        {
-          "date_and_time": "2026-12-03T16:00:00.000",
-          "organization": "Bicycling, Pedestrian, and Active Transportation Commission",
-          "type": "Regular Meeting"
-        },
-        {
-          "date_and_time": "2026-12-07T16:00:00.000",
-          "organization": "Architectural Review Board",
-          "type": "Regular Meeting"
-        },
         {
           "date_and_time": "2026-12-09T09:30:00.000",
           "organization": "Southeastern Public Service Authority",
@@ -1474,12 +1442,12 @@
         },
         {
           "date_and_time": "2026-12-10T12:00:00.000",
-          "organization": "Norfolk Criminal Justice Board",
+          "organization": "Norfolk Recreation Commission",
           "type": "Regular Meeting"
         },
         {
           "date_and_time": "2026-12-10T12:00:00.000",
-          "organization": "Norfolk Recreation Commission",
+          "organization": "Norfolk Criminal Justice Board",
           "type": "Regular Meeting"
         },
         {
@@ -1530,7 +1498,7 @@
       ]
     },
     "https://data.norfolk.gov/resource/ere7-kake.json?$query=SELECT%20street_name%20AS%20s%20WHERE%20street_name%20IS%20NOT%20NULL%20GROUP%20BY%20street_name%20ORDER%20BY%20street_name%20LIMIT%20500%20OFFSET%200": {
-      "read": "2026-12-02T08:08:49.220Z",
+      "read": "2026-12-08T22:00:48.628Z",
       "status": 200,
       "body": [
         {
@@ -3036,7 +3004,7 @@
       ]
     },
     "https://data.norfolk.gov/resource/ere7-kake.json?$query=SELECT%20street_name%20AS%20s%20WHERE%20street_name%20IS%20NOT%20NULL%20GROUP%20BY%20street_name%20ORDER%20BY%20street_name%20LIMIT%20500%20OFFSET%201000": {
-      "read": "2026-12-02T08:08:49.641Z",
+      "read": "2026-12-08T22:00:48.901Z",
       "status": 200,
       "body": [
         {
@@ -4542,7 +4510,7 @@
       ]
     },
     "https://data.norfolk.gov/resource/ere7-kake.json?$query=SELECT%20street_name%20AS%20s%20WHERE%20street_name%20IS%20NOT%20NULL%20GROUP%20BY%20street_name%20ORDER%20BY%20street_name%20LIMIT%20500%20OFFSET%201500": {
-      "read": "2026-12-02T08:08:49.819Z",
+      "read": "2026-12-08T22:00:49.041Z",
       "status": 200,
       "body": [
         {
@@ -5898,7 +5866,7 @@
       ]
     },
     "https://data.norfolk.gov/resource/ere7-kake.json?$query=SELECT%20street_name%20AS%20s%20WHERE%20street_name%20IS%20NOT%20NULL%20GROUP%20BY%20street_name%20ORDER%20BY%20street_name%20LIMIT%20500%20OFFSET%20500": {
-      "read": "2026-12-02T08:08:49.439Z",
+      "read": "2026-12-08T22:00:48.778Z",
       "status": 200,
       "body": [
         {
@@ -7403,60 +7371,69 @@
         }
       ]
     },
-    "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(date_trunc_ymd(end_date)%20%3C%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20before%2C%20sum(case(date_trunc_ymd(end_date)%20%3D%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20same%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20end_date%20%3E%3D%20'2025-12-02T00%3A00%3A00'%20AND%20end_date%20%3C%20'2026-12-02T00%3A00%3A00'%20LIMIT%20100": {
-      "read": "2026-12-02T08:08:51.851Z",
+    "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(date_trunc_ymd(end_date)%20%3C%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20before%2C%20sum(case(date_trunc_ymd(end_date)%20%3D%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20same%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20end_date%20%3E%3D%20'2025-12-08T00%3A00%3A00'%20AND%20end_date%20%3C%20'2026-12-08T00%3A00%3A00'%20LIMIT%20100": {
+      "read": "2026-12-08T22:00:51.564Z",
       "status": 200,
       "body": [
         {
-          "whole": "377",
-          "before": "23",
-          "same": "95"
+          "whole": "383",
+          "before": "27",
+          "same": "102"
         }
       ]
     },
     "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(date_trunc_ymd(end_date)%20%3C%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20before%2C%20sum(case(date_trunc_ymd(end_date)%20%3D%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20same%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20end_date%20IS%20NOT%20NULL%20LIMIT%20100": {
-      "read": "2026-12-02T08:08:52.003Z",
+      "read": "2026-12-08T22:00:51.861Z",
       "status": 200,
       "body": [
         {
-          "whole": "2410",
-          "before": "632",
-          "same": "246"
+          "whole": "2428",
+          "before": "636",
+          "same": "253"
         }
       ]
     },
     "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(end_date%20IS%20NOT%20NULL%2C1%2Ctrue%2C0))%20AS%20with_end%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20LIMIT%20100": {
-      "read": "2026-12-02T08:08:52.712Z",
+      "read": "2026-12-08T22:00:52.394Z",
       "status": 200,
       "body": [
         {
-          "whole": "353",
-          "with_end": "50"
+          "whole": "348",
+          "with_end": "49"
         }
       ]
     },
-    "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20part%2C%20sum(case(street%20IS%20NULL%20AND%20ward%20IS%20NULL%20AND%20civic_league%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_loc%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20created_datetime%20%3E%3D%20'2025-12-02T00%3A00%3A00'%20LIMIT%20100": {
-      "read": "2026-12-02T08:08:51.664Z",
+    "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20part%2C%20sum(case(street%20IS%20NULL%20AND%20ward%20IS%20NULL%20AND%20civic_league%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_loc%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20created_datetime%20%3E%3D%20'2025-12-08T00%3A00%3A00'%20LIMIT%20100": {
+      "read": "2026-12-08T22:00:51.385Z",
       "status": 200,
       "body": [
         {
-          "whole": "281",
-          "part": "25",
-          "no_loc": "23"
+          "whole": "298",
+          "part": "24",
+          "no_loc": "21"
         }
       ]
     },
-    "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20ORDER%20BY%20created_datetime%2C%20work_order_number%20LIMIT%201%20OFFSET%20176": {
-      "read": "2026-12-02T08:08:52.921Z",
+    "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20ORDER%20BY%20created_datetime%2C%20work_order_number%20LIMIT%201%20OFFSET%20173": {
+      "read": "2026-12-08T22:00:52.534Z",
       "status": 200,
       "body": [
         {
-          "created_datetime": "2024-06-07T13:49:49.000"
+          "created_datetime": "2024-04-26T15:13:39.000"
+        }
+      ]
+    },
+    "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20ORDER%20BY%20created_datetime%2C%20work_order_number%20LIMIT%201%20OFFSET%20174": {
+      "read": "2026-12-08T22:00:52.648Z",
+      "status": 200,
+      "body": [
+        {
+          "created_datetime": "2024-05-31T16:38:13.000"
         }
       ]
     },
     "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20date_extract_y(created_datetime)%20AS%20y%2C%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20part%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20GROUP%20BY%20y%20ORDER%20BY%20y%20LIMIT%20100": {
-      "read": "2026-12-02T08:08:51.512Z",
+      "read": "2026-12-08T22:00:51.233Z",
       "status": 200,
       "body": [
         {
@@ -7486,61 +7463,61 @@
         },
         {
           "y": "2025",
-          "whole": "363",
-          "part": "112"
+          "whole": "364",
+          "part": "113"
         },
         {
           "y": "2026",
-          "whole": "268",
-          "part": "23"
+          "whole": "285",
+          "part": "22"
         }
       ]
     },
     "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20min(created_datetime)%20AS%20min_created_datetime%2C%20max(created_datetime)%20AS%20max_created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20LIMIT%20100": {
-      "read": "2026-12-02T08:08:51.205Z",
+      "read": "2026-12-08T22:00:51.089Z",
       "status": 200,
       "body": [
         {
           "min_created_datetime": "2020-08-05T08:31:36.000",
-          "max_created_datetime": "2026-11-30T15:10:41.000"
+          "max_created_datetime": "2026-12-07T10:51:58.000"
         }
       ]
     },
     "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20problem_description%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20area%20%3D%20'Forestry'%20GROUP%20BY%20problem_description%20ORDER%20BY%20n%20DESC%2C%20problem_description%20LIMIT%20200": {
-      "read": "2026-12-02T08:08:53.416Z",
+      "read": "2026-12-08T22:00:52.969Z",
       "status": 200,
       "body": [
         {
           "v": "General Maintenance",
-          "n": "4268"
+          "n": "4275"
         },
         {
           "v": "Stump",
-          "n": "2909"
+          "n": "2917"
         },
         {
           "v": "Limb / Tree Down",
-          "n": "833"
+          "n": "851"
         },
         {
           "v": "Dead Tree",
-          "n": "786"
+          "n": "789"
         },
         {
           "v": "Blocking Street",
-          "n": "562"
+          "n": "566"
         },
         {
           "v": "Routine Maintenance",
-          "n": "435"
+          "n": "436"
         },
         {
           "v": "Broken Hanging Limb",
-          "n": "356"
+          "n": "361"
         },
         {
           "v": "Damaged Tree",
-          "n": "267"
+          "n": "271"
         },
         {
           "v": "Diseased",
@@ -7548,7 +7525,7 @@
         },
         {
           "v": "Damaging Curb/Sidewalk",
-          "n": "82"
+          "n": "83"
         },
         {
           "v": "Raised",
@@ -7585,16 +7562,16 @@
       ]
     },
     "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20status_code%2C%20status_description%2C%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_street%2C%20sum(case(contractor_cost%20%3E%200%2C1%2Ctrue%2C0))%20AS%20cc%2C%20sum(case(end_date%20IS%20NOT%20NULL%2C1%2Ctrue%2C0))%20AS%20has_end%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20GROUP%20BY%20status_code%2C%20status_description%20ORDER%20BY%20status_code%2C%20status_description%20LIMIT%20100": {
-      "read": "2026-12-02T08:08:50.999Z",
+      "read": "2026-12-08T22:00:50.911Z",
       "status": 200,
       "body": [
         {
           "status_code": "2",
           "status_description": "New Work Order",
-          "whole": "337",
-          "no_street": "77",
+          "whole": "332",
+          "no_street": "75",
           "cc": "12",
-          "has_end": "41"
+          "has_end": "40"
         },
         {
           "status_code": "4",
@@ -7607,7 +7584,7 @@
         {
           "status_code": "940",
           "status_description": "Delete WO",
-          "whole": "7",
+          "whole": "8",
           "no_street": "6",
           "cc": "0",
           "has_end": "1"
@@ -7655,10 +7632,10 @@
         {
           "status_code": "999",
           "status_description": "Complete",
-          "whole": "2410",
+          "whole": "2428",
           "no_street": "587",
-          "cc": "567",
-          "has_end": "2410"
+          "cc": "580",
+          "has_end": "2428"
         }
       ]
     }

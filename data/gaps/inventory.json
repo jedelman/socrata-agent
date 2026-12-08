@@ -1,16 +1,14 @@
 {
   "note": "The running inventory of gaps: every gap Siren knows of and its state, built by scripts/gaps-inventory.js from the committed gap files. Generated: edit a catalog or proposal and rebuild, never this file. Approved entries are in the catalog; proposed entries are drafts awaiting Jason’s approval, never on the board.",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "inputs": [
     {
       "file": "data/gaps/norfolk.json",
-      "built": "2026-12-02",
-      "rebuilt": "2026-12-07"
+      "built": "2026-12-08"
     },
     {
       "file": "data/gaps/proposed-norfolk-budget.trace.json",
-      "built": "2026-12-02",
-      "rebuilt": "2026-12-07"
+      "built": "2026-12-08"
     }
   ],
   "stays_current": "Built by code from the committed gap files, never edited by hand. scripts/build-gaps.js and scripts/build-gaps-proposed.js rewrite it after every live or offline build, and their --check fails when it differs from what those files build. Automated since 2026-11-09 (Jason: \"yes, we should automate the gap refresh\"): every Tuesday refresh-gaps.yml re-measures the catalog and the proposals live; the weekly legislation refresh rebuilds both offline when the agenda index changes, and the monthly case-file archive job does the same in its pull request. scripts/gap-refresh.js sends a rebuild where only measured numbers moved, each within ±25%, and dates straight to main, and anything else (a state change, a gap on or off the board, an id added or removed, a jump beyond ±25%, a failed measure, evidence turning unverified) to a pull request for review. A pull request that changes a catalog, a proposal or their inputs reruns both builds itself, and the CI job check-gaps fails until it does.",
@@ -189,8 +187,7 @@
       "city": "norfolk",
       "file": "data/gaps/norfolk.json",
       "doc": "docs/gaps-norfolk.md",
-      "built": "2026-12-02",
-      "rebuilt": "2026-12-07",
+      "built": "2026-12-08",
       "entries": [
         {
           "id": "norfolk.311.restricted",
@@ -200,7 +197,7 @@
           "label": "Out of Siren's reach by rule",
           "topic": null,
           "state": "open",
-          "measured": "2026-12-07",
+          "measured": "2026-12-08",
           "shape": {
             "policy": {
               "dataset": "nbyu-xjez",
@@ -208,7 +205,7 @@
               "line": 38
             }
           },
-          "short": "I don't query MyNorfolk 311 requests for open-ended questions, by Siren's rule as read on 2026-12-07.",
+          "short": "I don't query MyNorfolk 311 requests for open-ended questions, by Siren's rule as read on 2026-12-08.",
           "evidence": [
             {
               "type": "policy",
@@ -221,7 +218,7 @@
               "qid": "q1",
               "text": "How many tree requests reached MyNorfolk 311 in my ward last year?",
               "blocks": "all",
-              "consequence": "I can't answer this: I don't query MyNorfolk 311 requests for open-ended questions, by Siren's rule as read on 2026-12-07."
+              "consequence": "I can't answer this: I don't query MyNorfolk 311 requests for open-ended questions, by Siren's rule as read on 2026-12-08."
             }
           ],
           "actions": [
@@ -242,7 +239,7 @@
           "label": "Partial coverage (in the records I read)",
           "topic": null,
           "state": "open",
-          "measured": "2026-12-07",
+          "measured": "2026-12-08",
           "shape": {
             "part": 709,
             "whole": 1489,
@@ -262,7 +259,7 @@
               "qid": "q1",
               "text": "Did the Council act on anything that affects my block?",
               "blocks": "part",
-              "consequence": "With Siren's agenda index (norfolk-legislation) I can answer this only in part: I found no street address in the titles of 709 of 1,489 agenda items (48%) in the index built 2026-12-07, measured 2026-12-07, so I can't match them to a block."
+              "consequence": "With Siren's agenda index (norfolk-legislation) I can answer this only in part: I found no street address in the titles of 709 of 1,489 agenda items (48%) in the index built 2026-12-07, measured 2026-12-08, so I can't match them to a block."
             }
           ],
           "actions": [
@@ -283,7 +280,7 @@
           "label": "Absent or empty field (in the records I read)",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "columns_absent": {
               "pattern": "/(^|_)(condition|health|risk|hazard|defect)\\w*/i",
@@ -296,32 +293,32 @@
               "cleared": 0
             }
           },
-          "short": "I found no column for tree condition, health or risk in any of the 4 tree datasets I read, measured 2026-12-02.",
+          "short": "I found no column for tree condition, health or risk in any of the 4 tree datasets I read, measured 2026-12-08.",
           "evidence": [
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-              "read": "2026-12-02T08:08:52.132Z"
+              "read": "2026-12-08T22:00:51.953Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/qzfe-wj25.json",
-              "read": "2026-12-02T08:08:52.252Z"
+              "read": "2026-12-08T22:00:52.040Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/jz6u-9g3c.json",
-              "read": "2026-12-02T08:08:52.381Z"
+              "read": "2026-12-08T22:00:52.120Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/u85v-sad9.json",
-              "read": "2026-12-02T08:08:52.516Z"
+              "read": "2026-12-08T22:00:52.222Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20problem_description%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20area%20%3D%20'Forestry'%20GROUP%20BY%20problem_description%20ORDER%20BY%20n%20DESC%2C%20problem_description%20LIMIT%20200",
-              "read": "2026-12-02T08:08:53.416Z"
+              "read": "2026-12-08T22:00:52.969Z"
             }
           ],
           "questions": [
@@ -329,13 +326,13 @@
               "qid": "q1",
               "text": "What condition are the street trees on my block in?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found problem codes such as “Dead Tree” on 786, “Diseased” on 128 and “Damaged Tree” on 267 Forestry work orders, measured 2026-12-02, and I found no column for condition in the City Tree Inventory (cmvv-agyb)."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found problem codes such as “Dead Tree” on 789, “Diseased” on 128 and “Damaged Tree” on 271 Forestry work orders, measured 2026-12-08, and I found no column for condition in the City Tree Inventory (cmvv-agyb)."
             },
             {
               "qid": "q2",
               "text": "Which street trees are at risk of failing?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found problem codes such as “Dead Tree” on 786, “Diseased” on 128 and “Damaged Tree” on 267 Forestry work orders, measured 2026-12-02, and I found no column for condition in the City Tree Inventory (cmvv-agyb)."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found problem codes such as “Dead Tree” on 789, “Diseased” on 128 and “Damaged Tree” on 271 Forestry work orders, measured 2026-12-08, and I found no column for condition in the City Tree Inventory (cmvv-agyb)."
             }
           ],
           "actions": [
@@ -361,39 +358,39 @@
           "label": "Absent or empty field (in the records I read)",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
-            "part": 6905,
-            "whole": 94003,
+            "part": 6904,
+            "whole": 94009,
             "share_pct": 7,
-            "read": "2026-12-02T08:08:53.724Z"
+            "read": "2026-12-08T22:00:53.269Z"
           },
-          "short": "I found 6,905 of 94,003 city trees (7%) with neither a trunk-size range nor a trunk diameter above zero in the City Tree Inventory, measured 2026-12-02.",
+          "short": "I found 6,904 of 94,009 city trees (7%) with neither a trunk-size range nor a trunk diameter above zero in the City Tree Inventory, measured 2026-12-08.",
           "evidence": [
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/cmvv-agyb.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(trunk_diameter_range%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_range%2C%20sum(case(trunk_diameter%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_dia%2C%20sum(case((trunk_diameter%20IS%20NULL%20OR%20trunk_diameter%20%3C%3D%200)%20AND%20trunk_diameter_range%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_usable%20WHERE%20(common_name%20IS%20NULL%20OR%20common_name%20!%3D%20'PRIVATE%20TREES')%20LIMIT%20100",
-              "read": "2026-12-02T08:08:53.724Z"
+              "read": "2026-12-08T22:00:53.269Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-              "read": "2026-12-02T08:08:52.132Z"
+              "read": "2026-12-08T22:00:51.953Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/qzfe-wj25.json",
-              "read": "2026-12-02T08:08:52.252Z"
+              "read": "2026-12-08T22:00:52.040Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/jz6u-9g3c.json",
-              "read": "2026-12-02T08:08:52.381Z"
+              "read": "2026-12-08T22:00:52.120Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/u85v-sad9.json",
-              "read": "2026-12-02T08:08:52.516Z"
+              "read": "2026-12-08T22:00:52.222Z"
             }
           ],
           "questions": [
@@ -401,7 +398,7 @@
               "qid": "q1",
               "text": "How big are the trees on my block?",
               "blocks": "part",
-              "consequence": "With the City Tree Inventory (cmvv-agyb) I can answer this only in part: I found 6,905 of 94,003 city trees (7%) with neither a trunk-size range nor a trunk diameter above zero, measured 2026-12-02, so I can't give their size."
+              "consequence": "With the City Tree Inventory (cmvv-agyb) I can answer this only in part: I found 6,904 of 94,009 city trees (7%) with neither a trunk-size range nor a trunk diameter above zero, measured 2026-12-08, so I can't give their size."
             }
           ],
           "actions": [
@@ -422,7 +419,7 @@
           "label": "Survey date stated by the source",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "columns_absent": {
               "pattern": "/(^|_)(date|survey\\w*|updated|modified|inspect\\w*|year)(_|$)/i",
@@ -432,12 +429,12 @@
               "cleared": 0
             }
           },
-          "short": "The City Tree Inventory's own description says its original inventory was conducted in the “late 1990s/early 2000s”, as I read it on 2026-12-02.",
+          "short": "The City Tree Inventory's own description says its original inventory was conducted in the “late 1990s/early 2000s”, as I read it on 2026-12-08.",
           "evidence": [
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-              "read": "2026-12-02T08:08:52.132Z"
+              "read": "2026-12-08T22:00:51.953Z"
             },
             {
               "type": "finding",
@@ -450,13 +447,13 @@
               "qid": "q1",
               "text": "How many street trees does Norfolk have now?",
               "blocks": "part",
-              "consequence": "With the City Tree Inventory (cmvv-agyb) I can answer this only in part: I found no column dating when each tree's record was surveyed or updated among its 13 data columns, measured 2026-12-02, so I can count its records but not date them."
+              "consequence": "With the City Tree Inventory (cmvv-agyb) I can answer this only in part: I found no column dating when each tree's record was surveyed or updated among its 13 data columns, measured 2026-12-08, so I can count its records but not date them."
             },
             {
               "qid": "q2",
               "text": "How current is the City's record of the trees on my block?",
               "blocks": "part",
-              "consequence": "With the City Tree Inventory (cmvv-agyb) I can answer this only in part: I found no column dating when each tree's record was surveyed or updated among its 13 data columns, measured 2026-12-02, so I can count its records but not date them."
+              "consequence": "With the City Tree Inventory (cmvv-agyb) I can answer this only in part: I found no column dating when each tree's record was surveyed or updated among its 13 data columns, measured 2026-12-08, so I can count its records but not date them."
             }
           ],
           "actions": [
@@ -477,7 +474,7 @@
           "label": "I found no records (sources checked)",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "columns_absent": {
               "pattern": "/(^|_)(utilit\\w*|power_?lines?|clearance|dominion)(_|$)/i",
@@ -506,42 +503,42 @@
               }
             ]
           },
-          "short": "I found no dataset in Norfolk's catalog for the search “line clearance” and no Forestry problem code naming utility lines, searched 2026-12-02.",
+          "short": "I found no dataset in Norfolk's catalog for the search “line clearance” and no Forestry problem code naming utility lines, searched 2026-12-08.",
           "evidence": [
             {
               "type": "catalog_search",
               "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=line+clearance",
-              "read": "2026-12-02T08:08:53.814Z"
+              "read": "2026-12-08T22:00:53.329Z"
             },
             {
               "type": "catalog_search",
               "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=Dominion",
-              "read": "2026-12-02T08:08:53.905Z"
+              "read": "2026-12-08T22:00:53.404Z"
             },
             {
               "type": "values",
               "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20problem_description%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20area%20%3D%20'Forestry'%20GROUP%20BY%20problem_description%20ORDER%20BY%20n%20DESC%2C%20problem_description%20LIMIT%20200",
-              "read": "2026-12-02T08:08:53.416Z"
+              "read": "2026-12-08T22:00:52.969Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-              "read": "2026-12-02T08:08:52.132Z"
+              "read": "2026-12-08T22:00:51.953Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/qzfe-wj25.json",
-              "read": "2026-12-02T08:08:52.252Z"
+              "read": "2026-12-08T22:00:52.040Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/jz6u-9g3c.json",
-              "read": "2026-12-02T08:08:52.381Z"
+              "read": "2026-12-08T22:00:52.120Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/u85v-sad9.json",
-              "read": "2026-12-02T08:08:52.516Z"
+              "read": "2026-12-08T22:00:52.222Z"
             },
             {
               "type": "finding",
@@ -554,7 +551,7 @@
               "qid": "q1",
               "text": "Which tree work near me was utility line clearance?",
               "blocks": "all",
-              "consequence": "I found no column for utility line clearance in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-02, so I can't answer this from them."
+              "consequence": "I found no column for utility line clearance in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-08, so I can't answer this from them."
             }
           ],
           "actions": [
@@ -575,24 +572,24 @@
           "label": "Created on or after its end date",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
-            "part": 118,
-            "whole": 377,
-            "share_pct": 31,
-            "read": "2026-12-02T08:08:51.851Z"
+            "part": 129,
+            "whole": 383,
+            "share_pct": 34,
+            "read": "2026-12-08T22:00:51.564Z"
           },
-          "short": "I found 118 of 377 Forestry removal work orders with status “Complete” ending 2025-12-02 through 2026-12-01 (31%) created on or after their end date, measured 2026-12-02.",
+          "short": "I found 129 of 383 Forestry removal work orders with status “Complete” ending 2025-12-08 through 2026-12-07 (34%) created on or after their end date, measured 2026-12-08.",
           "evidence": [
             {
               "type": "query",
-              "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(date_trunc_ymd(end_date)%20%3C%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20before%2C%20sum(case(date_trunc_ymd(end_date)%20%3D%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20same%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20end_date%20%3E%3D%20'2025-12-02T00%3A00%3A00'%20AND%20end_date%20%3C%20'2026-12-02T00%3A00%3A00'%20LIMIT%20100",
-              "read": "2026-12-02T08:08:51.851Z"
+              "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(date_trunc_ymd(end_date)%20%3C%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20before%2C%20sum(case(date_trunc_ymd(end_date)%20%3D%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20same%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20end_date%20%3E%3D%20'2025-12-08T00%3A00%3A00'%20AND%20end_date%20%3C%20'2026-12-08T00%3A00%3A00'%20LIMIT%20100",
+              "read": "2026-12-08T22:00:51.564Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(date_trunc_ymd(end_date)%20%3C%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20before%2C%20sum(case(date_trunc_ymd(end_date)%20%3D%20date_trunc_ymd(created_datetime)%2C1%2Ctrue%2C0))%20AS%20same%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20end_date%20IS%20NOT%20NULL%20LIMIT%20100",
-              "read": "2026-12-02T08:08:52.003Z"
+              "read": "2026-12-08T22:00:51.861Z"
             }
           ],
           "questions": [
@@ -600,7 +597,7 @@
               "qid": "q1",
               "text": "Can I find out before a street tree near me is removed?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found 118 of 377 Forestry removal work orders with status “Complete” and an end date from 2025-12-02 through 2026-12-01 (31%) created on or after the day of their end date, measured 2026-12-02, so a search of these records made before their end date finds no order for them."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found 129 of 383 Forestry removal work orders with status “Complete” and an end date from 2025-12-08 through 2026-12-07 (34%) created on or after the day of their end date, measured 2026-12-08, so a search of these records made before their end date finds no order for them."
             }
           ],
           "actions": [
@@ -627,7 +624,7 @@
           "label": "No field naming who decided (in the records I read)",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "columns_absent": {
               "pattern": "/(^|_)(request\\w*|approv\\w*|authori\\w*|decid\\w*|decision)(_|$)/i",
@@ -637,12 +634,12 @@
               "cleared": 0
             }
           },
-          "short": "I found no column naming a requester or approver of a work order among the 32 columns of the City's Work Orders records, measured 2026-12-02.",
+          "short": "I found no column naming a requester or approver of a work order among the 32 columns of the City's Work Orders records, measured 2026-12-08.",
           "evidence": [
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/qzfe-wj25.json",
-              "read": "2026-12-02T08:08:52.252Z"
+              "read": "2026-12-08T22:00:52.040Z"
             }
           ],
           "questions": [
@@ -650,7 +647,7 @@
               "qid": "q1",
               "text": "Which City office approves street-tree removals, and on what criteria?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found no column naming a requester or approver of a work order among its 32 columns, measured 2026-12-02, so I can name only the department, priority and problem code the records hold."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found no column naming a requester or approver of a work order among its 32 columns, measured 2026-12-08, so I can name only the department, priority and problem code the records hold."
             }
           ],
           "actions": [
@@ -676,12 +673,12 @@
           "label": "Absent or empty field (in the records I read)",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
-            "part": 567,
-            "whole": 2410,
+            "part": 580,
+            "whole": 2428,
             "share_pct": 24,
-            "read": "2026-12-02T08:08:50.999Z",
+            "read": "2026-12-08T22:00:50.911Z",
             "columns_absent": {
               "pattern": "/contract|invoice/i",
               "datasets": {
@@ -693,32 +690,32 @@
               "cleared": 1
             }
           },
-          "short": "I found no column linking a work order to a contract or invoice among the 32 columns of the City's Work Orders records, measured 2026-12-02.",
+          "short": "I found no column linking a work order to a contract or invoice among the 32 columns of the City's Work Orders records, measured 2026-12-08.",
           "evidence": [
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-              "read": "2026-12-02T08:08:52.132Z"
+              "read": "2026-12-08T22:00:51.953Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/qzfe-wj25.json",
-              "read": "2026-12-02T08:08:52.252Z"
+              "read": "2026-12-08T22:00:52.040Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/jz6u-9g3c.json",
-              "read": "2026-12-02T08:08:52.381Z"
+              "read": "2026-12-08T22:00:52.120Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/u85v-sad9.json",
-              "read": "2026-12-02T08:08:52.516Z"
+              "read": "2026-12-08T22:00:52.222Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20status_code%2C%20status_description%2C%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_street%2C%20sum(case(contractor_cost%20%3E%200%2C1%2Ctrue%2C0))%20AS%20cc%2C%20sum(case(end_date%20IS%20NOT%20NULL%2C1%2Ctrue%2C0))%20AS%20has_end%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20GROUP%20BY%20status_code%2C%20status_description%20ORDER%20BY%20status_code%2C%20status_description%20LIMIT%20100",
-              "read": "2026-12-02T08:08:50.999Z"
+              "read": "2026-12-08T22:00:50.911Z"
             },
             {
               "type": "finding",
@@ -731,13 +728,13 @@
               "qid": "q1",
               "text": "Does every contracted tree removal have a work order in these records?",
               "blocks": "all",
-              "consequence": "I found no column linking a work order to a contract or invoice in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-02, so I can't answer this from them."
+              "consequence": "I found no column linking a work order to a contract or invoice in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-08, so I can't answer this from them."
             },
             {
               "qid": "q2",
               "text": "How many trees did City contractors remove last year?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found a contractor cost above zero on 567 of 2,410 Forestry removal work orders with status “Complete” (24%), measured 2026-12-02, which counts orders, not trees."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found a contractor cost above zero on 580 of 2,428 Forestry removal work orders with status “Complete” (24%), measured 2026-12-08, which counts orders, not trees."
             }
           ],
           "actions": [
@@ -762,7 +759,7 @@
           "label": "Absent or empty field (in the records I read)",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "columns_absent": {
               "pattern": "/notice|notif|post|hanger/i",
@@ -775,27 +772,27 @@
               "cleared": 0
             }
           },
-          "short": "I found no column for notice to residents in any of the 4 tree datasets I read, measured 2026-12-02.",
+          "short": "I found no column for notice to residents in any of the 4 tree datasets I read, measured 2026-12-08.",
           "evidence": [
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-              "read": "2026-12-02T08:08:52.132Z"
+              "read": "2026-12-08T22:00:51.953Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/qzfe-wj25.json",
-              "read": "2026-12-02T08:08:52.252Z"
+              "read": "2026-12-08T22:00:52.040Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/jz6u-9g3c.json",
-              "read": "2026-12-02T08:08:52.381Z"
+              "read": "2026-12-08T22:00:52.120Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/u85v-sad9.json",
-              "read": "2026-12-02T08:08:52.516Z"
+              "read": "2026-12-08T22:00:52.222Z"
             }
           ],
           "questions": [
@@ -803,7 +800,7 @@
               "qid": "q1",
               "text": "How much notice does the City give before removing a street tree?",
               "blocks": "all",
-              "consequence": "I found no column for notice to residents in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-02, so I can't answer this from them."
+              "consequence": "I found no column for notice to residents in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-08, so I can't answer this from them."
             }
           ],
           "actions": [
@@ -824,7 +821,7 @@
           "label": "Absent or empty field (in the records I read)",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "columns_absent": {
               "pattern": "/plan|sched|due|target|projected/i",
@@ -837,37 +834,42 @@
               "cleared": 1
             }
           },
-          "short": "I found no column for a planned or scheduled date in any of the 4 tree datasets I read, measured 2026-12-02.",
+          "short": "I found no column for a planned or scheduled date in any of the 4 tree datasets I read, measured 2026-12-08.",
           "evidence": [
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-              "read": "2026-12-02T08:08:52.132Z"
+              "read": "2026-12-08T22:00:51.953Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/qzfe-wj25.json",
-              "read": "2026-12-02T08:08:52.252Z"
+              "read": "2026-12-08T22:00:52.040Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/jz6u-9g3c.json",
-              "read": "2026-12-02T08:08:52.381Z"
+              "read": "2026-12-08T22:00:52.120Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/u85v-sad9.json",
-              "read": "2026-12-02T08:08:52.516Z"
+              "read": "2026-12-08T22:00:52.222Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(end_date%20IS%20NOT%20NULL%2C1%2Ctrue%2C0))%20AS%20with_end%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20LIMIT%20100",
-              "read": "2026-12-02T08:08:52.712Z"
+              "read": "2026-12-08T22:00:52.394Z"
             },
             {
               "type": "query",
-              "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20ORDER%20BY%20created_datetime%2C%20work_order_number%20LIMIT%201%20OFFSET%20176",
-              "read": "2026-12-02T08:08:52.921Z"
+              "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20ORDER%20BY%20created_datetime%2C%20work_order_number%20LIMIT%201%20OFFSET%20173",
+              "read": "2026-12-08T22:00:52.534Z"
+            },
+            {
+              "type": "query",
+              "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20in%20(2%2C%204)%20ORDER%20BY%20created_datetime%2C%20work_order_number%20LIMIT%201%20OFFSET%20174",
+              "read": "2026-12-08T22:00:52.648Z"
             }
           ],
           "questions": [
@@ -875,7 +877,7 @@
               "qid": "q1",
               "text": "When is a logged tree removal on my street planned to happen?",
               "blocks": "all",
-              "consequence": "I found no column for a planned or scheduled date in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-02, so I can't answer this from them."
+              "consequence": "I found no column for a planned or scheduled date in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-08, so I can't answer this from them."
             }
           ],
           "actions": [
@@ -901,7 +903,7 @@
           "label": "Absent or empty field (in the records I read)",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "columns_absent": {
               "pattern": "/(^|_)(trees?|count|qty|quantity)(_|$)/i",
@@ -911,12 +913,12 @@
               "cleared": 0
             }
           },
-          "short": "I found no column for the number of trees on a work order among the 32 columns of the City's Work Orders records, measured 2026-12-02.",
+          "short": "I found no column for the number of trees on a work order among the 32 columns of the City's Work Orders records, measured 2026-12-08.",
           "evidence": [
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/qzfe-wj25.json",
-              "read": "2026-12-02T08:08:52.252Z"
+              "read": "2026-12-08T22:00:52.040Z"
             }
           ],
           "questions": [
@@ -924,7 +926,7 @@
               "qid": "q1",
               "text": "How many street trees did the City remove last year?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found no column for the number of trees on a work order among its 32 columns, measured 2026-12-02, so I can count removal orders, not trees."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found no column for the number of trees on a work order among its 32 columns, measured 2026-12-08, so I can count removal orders, not trees."
             }
           ],
           "actions": [
@@ -944,39 +946,39 @@
           "label": "Absent or empty field (in the records I read)",
           "topic": "trees",
           "state": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "part": 587,
-            "whole": 2410,
+            "whole": 2428,
             "share_pct": 24,
-            "read": "2026-12-02T08:08:50.999Z",
+            "read": "2026-12-08T22:00:50.911Z",
             "series": {
               "from": "2020",
               "through": "2026",
               "points": 7
             }
           },
-          "short": "I found 587 of 2,410 Forestry removal work orders with status “Complete” (24%) with no street, measured 2026-12-02.",
+          "short": "I found 587 of 2,428 Forestry removal work orders with status “Complete” (24%) with no street, measured 2026-12-08.",
           "evidence": [
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20status_code%2C%20status_description%2C%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_street%2C%20sum(case(contractor_cost%20%3E%200%2C1%2Ctrue%2C0))%20AS%20cc%2C%20sum(case(end_date%20IS%20NOT%20NULL%2C1%2Ctrue%2C0))%20AS%20has_end%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20GROUP%20BY%20status_code%2C%20status_description%20ORDER%20BY%20status_code%2C%20status_description%20LIMIT%20100",
-              "read": "2026-12-02T08:08:50.999Z"
+              "read": "2026-12-08T22:00:50.911Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20min(created_datetime)%20AS%20min_created_datetime%2C%20max(created_datetime)%20AS%20max_created_datetime%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20LIMIT%20100",
-              "read": "2026-12-02T08:08:51.205Z"
+              "read": "2026-12-08T22:00:51.089Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20date_extract_y(created_datetime)%20AS%20y%2C%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20part%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20GROUP%20BY%20y%20ORDER%20BY%20y%20LIMIT%20100",
-              "read": "2026-12-02T08:08:51.512Z"
+              "read": "2026-12-08T22:00:51.233Z"
             },
             {
               "type": "query",
-              "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20part%2C%20sum(case(street%20IS%20NULL%20AND%20ward%20IS%20NULL%20AND%20civic_league%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_loc%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20created_datetime%20%3E%3D%20'2025-12-02T00%3A00%3A00'%20LIMIT%20100",
-              "read": "2026-12-02T08:08:51.664Z"
+              "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20part%2C%20sum(case(street%20IS%20NULL%20AND%20ward%20IS%20NULL%20AND%20civic_league%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_loc%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20created_datetime%20%3E%3D%20'2025-12-08T00%3A00%3A00'%20LIMIT%20100",
+              "read": "2026-12-08T22:00:51.385Z"
             }
           ],
           "questions": [
@@ -984,19 +986,19 @@
               "qid": "q1",
               "text": "Was a city tree removed on my street?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found 587 of 2,410 Forestry removal work orders with status “Complete” (24%) with no street, measured 2026-12-02, so a street search can't find them."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found 587 of 2,428 Forestry removal work orders with status “Complete” (24%) with no street, measured 2026-12-08, so a street search can't find them."
             },
             {
               "qid": "q2",
               "text": "Is a tree removal logged for my street?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found 587 of 2,410 Forestry removal work orders with status “Complete” (24%) with no street, measured 2026-12-02, so a street search can't find them."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found 587 of 2,428 Forestry removal work orders with status “Complete” (24%) with no street, measured 2026-12-08, so a street search can't find them."
             },
             {
               "qid": "q3",
               "text": "Which streets had city tree removals last year?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found 587 of 2,410 Forestry removal work orders with status “Complete” (24%) with no street, measured 2026-12-02, so a street search can't find them."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found 587 of 2,428 Forestry removal work orders with status “Complete” (24%) with no street, measured 2026-12-08, so a street search can't find them."
             }
           ],
           "actions": [
@@ -1030,8 +1032,7 @@
       "file": "data/gaps/proposed-norfolk-budget.trace.json",
       "module": "src/gaps/proposed/norfolk-budget.js",
       "doc": "docs/gaps-budget-proposed.md",
-      "built": "2026-12-02",
-      "rebuilt": "2026-12-07",
+      "built": "2026-12-08",
       "entries": [
         {
           "id": "norfolk.budget.cip-no-ward",
@@ -1043,24 +1044,24 @@
           "state": "proposed",
           "awaiting": "Jason’s approval of the entry",
           "if_approved": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "part": 41,
             "whole": 93,
             "share_pct": 44,
-            "read": "2026-12-02T08:09:01.036Z"
+            "read": "2026-12-08T22:01:04.471Z"
           },
-          "short": "I found 41 of 93 projects (44%) with no ward in the City's adopted Capital Improvement Plan data, measured 2026-12-02.",
+          "short": "I found 41 of 93 projects (44%) with no ward in the City's adopted Capital Improvement Plan data, measured 2026-12-08.",
           "evidence": [
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/6tqj-4az3.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(ward%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_ward%2C%20sum(case(latitude%20IS%20NULL%20OR%20longitude%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_coord%2C%20sum(case(ward%20IS%20NULL%20AND%20(latitude%20IS%20NULL%20OR%20longitude%20IS%20NULL)%2C1%2Ctrue%2C0))%20AS%20neither%2C%20sum(case(location%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_loc%2C%20sum(case(ward%20IS%20NULL%20AND%20location%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_ward_no_loc%2C%20sum(case((latitude%20IS%20NULL%20OR%20longitude%20IS%20NULL)%20AND%20location%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_coord_no_loc%20WHERE%20project_id%20IS%20NOT%20NULL%20LIMIT%20100",
-              "read": "2026-12-02T08:09:01.036Z"
+              "read": "2026-12-08T22:01:04.471Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/6tqj-4az3.json",
-              "read": "2026-12-02T08:08:58.695Z"
+              "read": "2026-12-08T22:01:01.902Z"
             }
           ],
           "questions": [
@@ -1068,13 +1069,13 @@
               "qid": "q1",
               "text": "Which capital projects in the adopted plan are in my ward?",
               "blocks": "part",
-              "consequence": "With the City's adopted Capital Improvement Plan projects (6tqj-4az3) I can answer this only in part: I found 41 of 93 projects (44%) with no ward, measured 2026-12-02, so a search by ward can't find them, and I found the free-text location field filled on 41 of those 41, which I can read but can't search by ward."
+              "consequence": "With the City's adopted Capital Improvement Plan projects (6tqj-4az3) I can answer this only in part: I found 41 of 93 projects (44%) with no ward, measured 2026-12-08, so a search by ward can't find them, and I found the free-text location field filled on 41 of those 41, which I can read but can't search by ward."
             },
             {
               "qid": "q2",
               "text": "Which planned capital projects are near me?",
               "blocks": "part",
-              "consequence": "With the City's adopted Capital Improvement Plan projects (6tqj-4az3) I can answer this only in part: I found 39 of 93 projects (42%) with no latitude or longitude, measured 2026-12-02, so a search by distance can't find them, and I found the free-text location field filled on 39 of those 39, which I can read but can't search by distance."
+              "consequence": "With the City's adopted Capital Improvement Plan projects (6tqj-4az3) I can answer this only in part: I found 39 of 93 projects (42%) with no latitude or longitude, measured 2026-12-08, so a search by distance can't find them, and I found the free-text location field filled on 39 of those 39, which I can read but can't search by distance."
             }
           ],
           "actions": [
@@ -1102,7 +1103,7 @@
           "state": "proposed",
           "awaiting": "Jason’s approval of the entry",
           "if_approved": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "columns_absent": {
               "pattern": "/vendor|payee|supplier|contract|invoice|purchase|work_?order|(^|_)po(_|$)/i",
@@ -1137,72 +1138,72 @@
               }
             ]
           },
-          "short": "I found no column tying a spending line to a vendor, contract, purchase order or work order in any of the 8 budget datasets I read, measured 2026-12-02.",
+          "short": "I found no column tying a spending line to a vendor, contract, purchase order or work order in any of the 8 budget datasets I read, measured 2026-12-08.",
           "evidence": [
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/mdwe-dquf.json",
-              "read": "2026-12-02T08:08:57.940Z"
+              "read": "2026-12-08T22:01:00.967Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/id3i-2az4.json",
-              "read": "2026-12-02T08:08:58.462Z"
+              "read": "2026-12-08T22:01:01.655Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/7jsp-eyjg.json",
-              "read": "2026-12-02T08:08:58.568Z"
+              "read": "2026-12-08T22:01:01.762Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/6tqj-4az3.json",
-              "read": "2026-12-02T08:08:58.695Z"
+              "read": "2026-12-08T22:01:01.902Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/dpv9-3yq2.json",
-              "read": "2026-12-02T08:08:58.811Z"
+              "read": "2026-12-08T22:01:02.022Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/6njp-hen5.json",
-              "read": "2026-12-02T08:08:58.923Z"
+              "read": "2026-12-08T22:01:02.143Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/jbfz-2t3g.json",
-              "read": "2026-12-02T08:08:59.040Z"
+              "read": "2026-12-08T22:01:02.402Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/fumf-ph9r.json",
-              "read": "2026-12-02T08:08:59.167Z"
+              "read": "2026-12-08T22:01:02.531Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/mdwe-dquf.json?$query=SELECT%20count(*)%20AS%20whole%20WHERE%20unit_name%20%3D%20'Park%20and%20Forestry%20Operations'%20AND%20object_name%20%3D%20'Other%20Contractual%20Services'%20AND%20fiscal_year%20%3D%202026%20LIMIT%20100",
-              "read": "2026-12-02T08:08:59.283Z"
+              "read": "2026-12-08T22:01:02.664Z"
             },
             {
               "type": "catalog_search",
               "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=checkbook",
-              "read": "2026-12-02T08:08:59.362Z"
+              "read": "2026-12-08T22:01:02.785Z"
             },
             {
               "type": "catalog_search",
               "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=vendor",
-              "read": "2026-12-02T08:08:59.452Z"
+              "read": "2026-12-08T22:01:02.847Z"
             },
             {
               "type": "catalog_search",
               "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=contract",
-              "read": "2026-12-02T08:08:59.568Z"
+              "read": "2026-12-08T22:01:02.902Z"
             },
             {
               "type": "catalog_search",
               "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=purchase+order",
-              "read": "2026-12-02T08:08:59.650Z"
+              "read": "2026-12-08T22:01:02.962Z"
             }
           ],
           "questions": [
@@ -1210,7 +1211,7 @@
               "qid": "q1",
               "text": "Which contracts did the City pay from the Park and Forestry Operations contractual services line last year?",
               "blocks": "all",
-              "consequence": "I found no column naming a vendor, contract, invoice, purchase order or work order in any of the 8 budget datasets I read (mdwe-dquf, id3i-2az4, 7jsp-eyjg, 6tqj-4az3, dpv9-3yq2, 6njp-hen5, jbfz-2t3g, fumf-ph9r), measured 2026-12-02, so I can't answer this from them."
+              "consequence": "I found no column naming a vendor, contract, invoice, purchase order or work order in any of the 8 budget datasets I read (mdwe-dquf, id3i-2az4, 7jsp-eyjg, 6tqj-4az3, dpv9-3yq2, 6njp-hen5, jbfz-2t3g, fumf-ph9r), measured 2026-12-08, so I can't answer this from them."
             }
           ],
           "actions": [
@@ -1243,7 +1244,7 @@
           "state": "proposed",
           "awaiting": "Jason’s approval of the entry",
           "if_approved": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "columns_absent": {
               "pattern": "/activit|service|task|forest|tree/i",
@@ -1259,22 +1260,22 @@
               "matched": 0
             }
           },
-          "short": "I found “Forestry” in one unit name in the City's Annual Expenditures, “Park and Forestry Operations”, and no expense line under it naming trees, measured 2026-12-02.",
+          "short": "I found “Forestry” in one unit name in the City's Annual Expenditures, “Park and Forestry Operations”, and no expense line under it naming trees, measured 2026-12-08.",
           "evidence": [
             {
               "type": "values",
               "url": "https://data.norfolk.gov/resource/mdwe-dquf.json?$query=SELECT%20unit_name%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20upper(unit_name)%20like%20'%25FOREST%25'%20GROUP%20BY%20unit_name%20ORDER%20BY%20n%20DESC%2C%20unit_name%20LIMIT%20200",
-              "read": "2026-12-02T08:08:57.659Z"
+              "read": "2026-12-08T22:01:00.678Z"
             },
             {
               "type": "values",
               "url": "https://data.norfolk.gov/resource/mdwe-dquf.json?$query=SELECT%20object_name%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20upper(unit_name)%20like%20'%25FOREST%25'%20GROUP%20BY%20object_name%20ORDER%20BY%20n%20DESC%2C%20object_name%20LIMIT%20200",
-              "read": "2026-12-02T08:08:57.845Z"
+              "read": "2026-12-08T22:01:00.860Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/mdwe-dquf.json",
-              "read": "2026-12-02T08:08:57.940Z"
+              "read": "2026-12-08T22:01:00.967Z"
             }
           ],
           "questions": [
@@ -1282,7 +1283,7 @@
               "qid": "q1",
               "text": "How much does the City spend on street-tree work each year?",
               "blocks": "part",
-              "consequence": "With the City's Annual Expenditures records (mdwe-dquf) I can answer this only in part: I found “Forestry” in the name of one unit, “Park and Forestry Operations”, and none of its 40 expense line names mentions forestry, trees or pruning, measured 2026-12-02, so I can give that unit's spending but not the part spent on trees; Forestry work orders in the City's Work Orders records (qzfe-wj25) carry a total_cost column."
+              "consequence": "With the City's Annual Expenditures records (mdwe-dquf) I can answer this only in part: I found “Forestry” in the name of one unit, “Park and Forestry Operations”, and none of its 40 expense line names mentions forestry, trees or pruning, measured 2026-12-08, so I can give that unit's spending but not the part spent on trees; Forestry work orders in the City's Work Orders records (qzfe-wj25) carry a total_cost column."
             }
           ],
           "actions": [
@@ -1310,7 +1311,7 @@
           "state": "proposed",
           "awaiting": "Jason’s approval of the entry",
           "if_approved": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "columns_absent": {
               "pattern": "/adopt|original|amend|transfer|revis|prior|(^|_)date|modif|effective/i",
@@ -1327,47 +1328,47 @@
               "cleared": 3
             }
           },
-          "short": "I found no column for an adopted operating budget amount or an amendment date in any of the 8 budget datasets I read, measured 2026-12-02.",
+          "short": "I found no column for an adopted operating budget amount or an amendment date in any of the 8 budget datasets I read, measured 2026-12-08.",
           "evidence": [
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/mdwe-dquf.json",
-              "read": "2026-12-02T08:08:57.940Z"
+              "read": "2026-12-08T22:01:00.967Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/id3i-2az4.json",
-              "read": "2026-12-02T08:08:58.462Z"
+              "read": "2026-12-08T22:01:01.655Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/7jsp-eyjg.json",
-              "read": "2026-12-02T08:08:58.568Z"
+              "read": "2026-12-08T22:01:01.762Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/6tqj-4az3.json",
-              "read": "2026-12-02T08:08:58.695Z"
+              "read": "2026-12-08T22:01:01.902Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/dpv9-3yq2.json",
-              "read": "2026-12-02T08:08:58.811Z"
+              "read": "2026-12-08T22:01:02.022Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/6njp-hen5.json",
-              "read": "2026-12-02T08:08:58.923Z"
+              "read": "2026-12-08T22:01:02.143Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/jbfz-2t3g.json",
-              "read": "2026-12-02T08:08:59.040Z"
+              "read": "2026-12-08T22:01:02.402Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/fumf-ph9r.json",
-              "read": "2026-12-02T08:08:59.167Z"
+              "read": "2026-12-08T22:01:02.531Z"
             },
             {
               "type": "index",
@@ -1380,13 +1381,13 @@
               "qid": "q1",
               "text": "What operating budget did the City Council adopt for a department, before any amendments this year?",
               "blocks": "all",
-              "consequence": "I found no column for an adopted operating budget amount, an amendment or transfer, or a date it took effect in any of the 8 budget datasets I read (mdwe-dquf, id3i-2az4, 7jsp-eyjg, 6tqj-4az3, dpv9-3yq2, 6njp-hen5, jbfz-2t3g, fumf-ph9r), measured 2026-12-02, so I can't answer this from them."
+              "consequence": "I found no column for an adopted operating budget amount, an amendment or transfer, or a date it took effect in any of the 8 budget datasets I read (mdwe-dquf, id3i-2az4, 7jsp-eyjg, 6tqj-4az3, dpv9-3yq2, 6njp-hen5, jbfz-2t3g, fumf-ph9r), measured 2026-12-08, so I can't answer this from them."
             },
             {
               "qid": "q2",
               "text": "When during the year was a department's budget changed, and by how much?",
               "blocks": "part",
-              "consequence": "With Siren's agenda index (norfolk-legislation) I can answer this only in part: I found 235 agenda items with titles amending an annual appropriations ordinance or annual budget, at meetings 2023-07-11 through 2026-11-10, in the index built 2026-12-07, measured 2026-12-07, which gives each ordinance's meeting date, not each budget line's change, and I found no column for an amendment or its date among the 8 columns of the City's Annual Expenditures records (mdwe-dquf), measured 2026-12-02."
+              "consequence": "With Siren's agenda index (norfolk-legislation) I can answer this only in part: I found 235 agenda items with titles amending an annual appropriations ordinance or annual budget, at meetings 2023-07-11 through 2026-11-10, in the index built 2026-12-07, measured 2026-12-08, which gives each ordinance's meeting date, not each budget line's change, and I found no column for an amendment or its date among the 8 columns of the City's Annual Expenditures records (mdwe-dquf), measured 2026-12-08."
             }
           ],
           "actions": [
@@ -1414,12 +1415,12 @@
           "state": "proposed",
           "awaiting": "Jason’s approval of the entry",
           "if_approved": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "part": 0,
             "whole": 361,
             "share_pct": 0,
-            "read": "2026-12-02T08:08:59.834Z",
+            "read": "2026-12-08T22:01:03.145Z",
             "values": {
               "dataset": "7jsp-eyjg",
               "field": "measure_description",
@@ -1437,32 +1438,32 @@
               }
             ]
           },
-          "short": "Of 361 measures in the City's Performance Measures, I found none naming pruning or trimming, measured 2026-12-02.",
+          "short": "Of 361 measures in the City's Performance Measures, I found none naming pruning or trimming, measured 2026-12-08.",
           "evidence": [
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/7jsp-eyjg.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(upper(measure_description)%20like%20'%25PRUN%25'%2C1%2Ctrue%2C0))%20AS%20prune%2C%20sum(case(upper(measure_description)%20like%20'%25TRIM%25'%2C1%2Ctrue%2C0))%20AS%20trim%20WHERE%20measure_id%20IS%20NOT%20NULL%20LIMIT%20100",
-              "read": "2026-12-02T08:08:59.834Z"
+              "read": "2026-12-08T22:01:03.145Z"
             },
             {
               "type": "values",
               "url": "https://data.norfolk.gov/resource/7jsp-eyjg.json?$query=SELECT%20measure_description%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20program_name%20%3D%20'Park%20and%20Forestry%20Operations'%20GROUP%20BY%20measure_description%20ORDER%20BY%20n%20DESC%2C%20measure_description%20LIMIT%20200",
-              "read": "2026-12-02T08:09:00.047Z"
+              "read": "2026-12-08T22:01:03.256Z"
             },
             {
               "type": "catalog_search",
               "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=pruning",
-              "read": "2026-12-02T08:09:00.138Z"
+              "read": "2026-12-08T22:01:03.386Z"
             },
             {
               "type": "catalog_search",
               "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=performance",
-              "read": "2026-12-02T08:09:00.235Z"
+              "read": "2026-12-08T22:01:03.478Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20status_code%2C%20status_description%2C%20count(*)%20AS%20whole%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Pruning'%20GROUP%20BY%20status_code%2C%20status_description%20ORDER%20BY%20status_code%2C%20status_description%20LIMIT%20100",
-              "read": "2026-12-02T08:09:00.577Z"
+              "read": "2026-12-08T22:01:03.752Z"
             },
             {
               "type": "finding",
@@ -1475,7 +1476,7 @@
               "qid": "q1",
               "text": "What share of street-tree pruning requests does the City fulfill each year?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found the task “Pruning” on 3,356 Forestry work orders, 2,733 of them with status “Complete”, measured 2026-12-02, which counts work orders and their status as the City records it, not requests, and I found no pruning measure in the Performance Measures records."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found the task “Pruning” on 3,379 Forestry work orders, 2,758 of them with status “Complete”, measured 2026-12-08, which counts work orders and their status as the City records it, not requests, and I found no pruning measure in the Performance Measures records."
             }
           ],
           "actions": [
@@ -1503,39 +1504,39 @@
           "state": "proposed",
           "awaiting": "Jason’s approval of the entry",
           "if_approved": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "part": 1,
             "whole": 3,
             "share_pct": 33,
-            "read": "2026-12-02T08:09:01.515Z",
+            "read": "2026-12-08T22:01:04.874Z",
             "series": {
               "from": "2025",
               "through": "2027",
               "points": 3
             }
           },
-          "short": "Under Parks and Recreation, for FY2027, I found 1 of 3 revenue units with no spending unit of the same name in the City's budget records, measured 2026-12-02.",
+          "short": "Under Parks and Recreation, for FY2027, I found 1 of 3 revenue units with no spending unit of the same name in the City's budget records, measured 2026-12-08.",
           "evidence": [
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/mdwe-dquf.json?$query=SELECT%20department_name%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20department_name%20IS%20NOT%20NULL%20GROUP%20BY%20department_name%20ORDER%20BY%20n%20DESC%2C%20department_name%20LIMIT%20200",
-              "read": "2026-12-02T08:09:01.172Z"
+              "read": "2026-12-08T22:01:04.565Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/id3i-2az4.json?$query=SELECT%20department_name%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20department_name%20IS%20NOT%20NULL%20GROUP%20BY%20department_name%20ORDER%20BY%20n%20DESC%2C%20department_name%20LIMIT%20200",
-              "read": "2026-12-02T08:09:01.348Z"
+              "read": "2026-12-08T22:01:04.771Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/id3i-2az4.json?$query=SELECT%20fiscal_year%2C%20unit_name%2C%20count(*)%20AS%20whole%20WHERE%20department_name%20%3D%20'The%20Department%20of%20Parks%20%26%20Recreation%20(P%26R)'%20GROUP%20BY%20fiscal_year%2C%20unit_name%20ORDER%20BY%20fiscal_year%2C%20unit_name%20LIMIT%20100",
-              "read": "2026-12-02T08:09:01.515Z"
+              "read": "2026-12-08T22:01:04.874Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/mdwe-dquf.json?$query=SELECT%20fiscal_year%2C%20unit_name%2C%20count(*)%20AS%20whole%20WHERE%20department_name%20%3D%20'The%20Department%20of%20Parks%20%26%20Recreation%20(P%26R)'%20GROUP%20BY%20fiscal_year%2C%20unit_name%20ORDER%20BY%20fiscal_year%2C%20unit_name%20LIMIT%20100",
-              "read": "2026-12-02T08:09:01.650Z"
+              "read": "2026-12-08T22:01:05.038Z"
             }
           ],
           "questions": [
@@ -1543,7 +1544,7 @@
               "qid": "q1",
               "text": "How much of a Parks and Recreation program's cost do its own fees and charges cover?",
               "blocks": "part",
-              "consequence": "With the City's Annual Revenues records (id3i-2az4) I can answer this only in part: for FY2027, I found 1 of 3 Parks and Recreation revenue units, “Recreation Parks Open Space”, with no spending unit of the same name in Annual Expenditures, measured 2026-12-02, so I can't set that revenue against a cost."
+              "consequence": "With the City's Annual Revenues records (id3i-2az4) I can answer this only in part: for FY2027, I found 1 of 3 Parks and Recreation revenue units, “Recreation Parks Open Space”, with no spending unit of the same name in Annual Expenditures, measured 2026-12-08, so I can't set that revenue against a cost."
             }
           ],
           "actions": [
@@ -1571,12 +1572,12 @@
           "state": "proposed",
           "awaiting": "Jason’s approval of the entry",
           "if_approved": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "part": 7,
             "whole": 10,
             "share_pct": 70,
-            "read": "2026-12-02T08:08:58.334Z",
+            "read": "2026-12-08T22:01:01.516Z",
             "values": {
               "dataset": "mdwe-dquf",
               "field": "fiscal_year",
@@ -1590,32 +1591,32 @@
               }
             ]
           },
-          "short": "I found fiscal years FY2025 through FY2027 in the City's Annual Expenditures, and FY2025 through FY2027 in its Annual Revenues, measured 2026-12-02.",
+          "short": "I found fiscal years FY2025 through FY2027 in the City's Annual Expenditures, and FY2025 through FY2027 in its Annual Revenues, measured 2026-12-08.",
           "evidence": [
             {
               "type": "values",
               "url": "https://data.norfolk.gov/resource/mdwe-dquf.json?$query=SELECT%20fiscal_year%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20fiscal_year%20IS%20NOT%20NULL%20GROUP%20BY%20fiscal_year%20ORDER%20BY%20n%20DESC%2C%20fiscal_year%20LIMIT%20200",
-              "read": "2026-12-02T08:08:58.073Z"
+              "read": "2026-12-08T22:01:01.139Z"
             },
             {
               "type": "values",
               "url": "https://data.norfolk.gov/resource/id3i-2az4.json?$query=SELECT%20fiscal_year%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20fiscal_year%20IS%20NOT%20NULL%20GROUP%20BY%20fiscal_year%20ORDER%20BY%20n%20DESC%2C%20fiscal_year%20LIMIT%20200",
-              "read": "2026-12-02T08:08:58.334Z"
+              "read": "2026-12-08T22:01:01.516Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/mdwe-dquf.json",
-              "read": "2026-12-02T08:08:57.940Z"
+              "read": "2026-12-08T22:01:00.967Z"
             },
             {
               "type": "metadata",
               "url": "https://data.norfolk.gov/api/views/id3i-2az4.json",
-              "read": "2026-12-02T08:08:58.462Z"
+              "read": "2026-12-08T22:01:01.655Z"
             },
             {
               "type": "catalog_search",
               "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=budget",
-              "read": "2026-12-02T08:08:56.429Z"
+              "read": "2026-12-08T22:00:59.491Z"
             }
           ],
           "questions": [
@@ -1623,13 +1624,13 @@
               "qid": "q1",
               "text": "How has Parks and Recreation spending changed over the last ten years?",
               "blocks": "part",
-              "consequence": "With the City's Annual Expenditures records (mdwe-dquf) I can answer this only in part: I found 3 fiscal years in them, FY2025 through FY2027, measured 2026-12-02, so I can show those years only, with FY2027 spending to date."
+              "consequence": "With the City's Annual Expenditures records (mdwe-dquf) I can answer this only in part: I found 3 fiscal years in them, FY2025 through FY2027, measured 2026-12-08, so I can show those years only, with FY2027 spending to date."
             },
             {
               "qid": "q2",
               "text": "How has the City's revenue from fees and taxes changed over the last ten years?",
               "blocks": "part",
-              "consequence": "With the City's Annual Revenues records (id3i-2az4) I can answer this only in part: I found 3 fiscal years in them, FY2025 through FY2027, measured 2026-12-02, so I can show those years only, with FY2027 collections to date."
+              "consequence": "With the City's Annual Revenues records (id3i-2az4) I can answer this only in part: I found 3 fiscal years in them, FY2025 through FY2027, measured 2026-12-08, so I can show those years only, with FY2027 collections to date."
             }
           ],
           "actions": [
@@ -1657,29 +1658,29 @@
           "state": "proposed",
           "awaiting": "Jason’s approval of the entry",
           "if_approved": "open",
-          "measured": "2026-12-02",
+          "measured": "2026-12-08",
           "shape": {
             "part": 4,
             "whole": 4,
             "share_pct": 100,
-            "read": "2026-12-02T08:09:00.712Z"
+            "read": "2026-12-08T22:01:03.851Z"
           },
-          "short": "I found 4 of 4 year columns empty on the trees-planted measure in the City's Performance Measures, measured 2026-12-02.",
+          "short": "I found 4 of 4 year columns empty on the trees-planted measure in the City's Performance Measures, measured 2026-12-08.",
           "evidence": [
             {
               "type": "values",
               "url": "https://data.norfolk.gov/resource/7jsp-eyjg.json?$query=SELECT%20measure_description%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20program_name%20%3D%20'Park%20and%20Forestry%20Operations'%20GROUP%20BY%20measure_description%20ORDER%20BY%20n%20DESC%2C%20measure_description%20LIMIT%20200",
-              "read": "2026-12-02T08:09:00.047Z"
+              "read": "2026-12-08T22:01:03.256Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/7jsp-eyjg.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(fy_2022%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_fy_2022%2C%20sum(case(fy_2023%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_fy_2023%2C%20sum(case(fy_2024%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_fy_2024%2C%20sum(case(fy_2025%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_fy_2025%20WHERE%20program_name%20%3D%20'Park%20and%20Forestry%20Operations'%20AND%20measure_description%20%3D%20'Number%20of%20trees%20planted'%20LIMIT%20100",
-              "read": "2026-12-02T08:09:00.712Z"
+              "read": "2026-12-08T22:01:03.851Z"
             },
             {
               "type": "query",
               "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20primary_task_description%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20area%20%3D%20'Forestry'%20GROUP%20BY%20primary_task_description%20ORDER%20BY%20n%20DESC%2C%20primary_task_description%20LIMIT%20200",
-              "read": "2026-12-02T08:09:00.864Z"
+              "read": "2026-12-08T22:01:04.317Z"
             }
           ],
           "questions": [
@@ -1687,7 +1688,7 @@
               "qid": "q1",
               "text": "How many trees did the City plant in each of the last four fiscal years?",
               "blocks": "part",
-              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found the task “Plantings” on 561 Forestry work orders, measured 2026-12-02, which counts orders, not trees, and I found 4 of the 4 year columns for “Number of trees planted” empty in the Performance Measures records, measured 2026-12-02."
+              "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found the task “Plantings” on 561 Forestry work orders, measured 2026-12-08, which counts orders, not trees, and I found 4 of the 4 year columns for “Number of trees planted” empty in the Performance Measures records, measured 2026-12-08."
             }
           ],
           "actions": [
