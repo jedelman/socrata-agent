@@ -1,0 +1,582 @@
+{
+  "id": "norfolk-casino",
+  "title": "Where does Norfolk's casino at Harbor Park stand, what does the City get from it, and who decides?",
+  "summary": "As of December 10, 2026: Norfolk voters approved a casino in November 2020 (Virginia Business reported 65% yes on a partial count), as state law requires before any license. In 2024 Boyd Gaming took majority ownership of the Pamunkey Indian Tribe's development partner (WHRO); Council approved a new development agreement 7-1 on September 10, 2024 (Virginia Business), and the Planning Commission recommended the casino's Development Certificate 5-1. Site work began in February 2025, Virginia Business reported on October 29, 2025 that the Virginia Lottery Board had approved the operator's license, and a temporary Interim Gaming Hall opened November 7, 2025 (news reports). WTKR reported the permanent resort topped off on December 8, 2026, with opening slated for the last quarter of 2027 and no name announced yet. What's next before Council: a conditional use permit for signs larger than Downtown rules allow, recommended 6-0 by the Planning Commission on November 19, 2026. The City's share is set by state law (the equivalent of 6 percent of the first $200 million of a casino's adjusted gross receipts, more above), and the adopted FY 2027 budget counts $700,000 in gaming tax revenue; the budget also lists the casino's delay among pressures on the City's long-term forecast.",
+  "steward": "Jason Edelman (Siren operator)",
+  "license": "CC-BY-4.0",
+  "reviewed": "2026-12-10",
+  "findings": [
+    {
+      "id": "state-preferred-tribe",
+      "stance": "rules",
+      "claim": "State law gives the eligible host city described in subdivision A 4 (a city of more than 200,000 people with the tax-exempt property and population-loss tests the section sets) a duty to give substantial and preferred consideration to a Virginia Indian tribe recognized in House Joint Resolution No. 54 (1983) and federally acknowledged, proposing a casino.",
+      "source": {
+        "title": "Code of Virginia § 58.1-4107: Eligible host city; certification of preferred casino gaming operator",
+        "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter41/section58.1-4107/"
+      },
+      "quote": "The eligible host city described in subdivision A 4 shall provide substantial and preferred consideration to a proposer who is a Virginia Indian tribe",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiaswlk75vkp6pgkn53ca7strsb3svu4zjh3zzoe6b3s6ob5kqq3pu",
+        "bytes": 34160,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The eligible host city described in subdivision A 4 shall provide substantial and preferred consideration to a proposer who is a Virginia Indian tribe",
+        "prefix": "be at the city's sole discretion. D. ",
+        "suffix": " recognized in House Joint Resolution"
+      }
+    },
+    {
+      "id": "city-chooses-operator",
+      "stance": "who_decides",
+      "claim": "Under state law, choosing the preferred casino operator is the host city's decision, though the section lists factors the city must weigh and the tribal preference above; the state's role at that stage is a preliminary review before the referendum.",
+      "source": {
+        "title": "Code of Virginia § 58.1-4107",
+        "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter41/section58.1-4107/"
+      },
+      "quote": "selection of the preferred casino gaming operator shall be at the city's sole discretion",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiaswlk75vkp6pgkn53ca7strsb3svu4zjh3zzoe6b3s6ob5kqq3pu",
+        "bytes": 34160,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "selection of the preferred casino gaming operator shall be at the city's sole discretion",
+        "prefix": "to this section, provided that ",
+        "suffix": ". D. The eligible host city described"
+      }
+    },
+    {
+      "id": "referendum-required",
+      "stance": "who_decides",
+      "claim": "No casino license can be granted in a host city until the city's voters approve casino gaming in a referendum.",
+      "source": {
+        "title": "Code of Virginia § 58.1-4123: Local referendum required",
+        "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter41/section58.1-4123/"
+      },
+      "quote": "The Department shall not grant any initial license to operate a gaming operation in an eligible host city until a referendum on the question of whether casino gaming shall be permitted in such city is approved by the voters of such city.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihqjjat4ptlxxln5hptrqhl35qx7pxt6qkpr2ek2fr3zbk5dfbyxq",
+        "bytes": 32549,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The Department shall not grant any initial license to operate a gaming operation in an eligible host city until a referendum on the question of whether casino gaming shall be permitted in such city is approved by the voters of such city.",
+        "prefix": ". Local referendum required. A. ",
+        "suffix": " B. The governing body of any city"
+      }
+    },
+    {
+      "id": "referendum-2020",
+      "stance": "confirms",
+      "claim": "On election night in November 2020, Virginia Business reported Norfolk's casino referendum passing with 65% yes, with 46 of 49 in-person precincts reporting (a partial count).",
+      "source": {
+        "title": "Virginia Business, November 3, 2020: All four Va. casino referendums pass in landslide",
+        "url": "https://www.virginiabusiness.com/article/bristol-danville-casino-referendums-pass-in-landslide/"
+      },
+      "quote": "In Norfolk, with 46 of 49 in-person precincts reporting, 65% of voters voted yes",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihstd2arxl6rft6xlqdbgpbi3peayhzvtfpt7bw3fbnn3nyvucbyy",
+        "bytes": 296123,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "In Norfolk, with 46 of 49 in-person precincts reporting, 65% of voters voted yes",
+        "prefix": "at the former Bristol Mall property. ",
+        "suffix": ", and in Portsmouth, with all 32"
+      }
+    },
+    {
+      "id": "state-license",
+      "stance": "who_decides",
+      "claim": "Operating a casino requires an operator's license from the Department, and an applicant must invest at least $300 million and hold at least a 20 percent equity interest.",
+      "source": {
+        "title": "Code of Virginia § 58.1-4108: Operator's license required",
+        "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter41/section58.1-4108/"
+      },
+      "quote": "the applicant shall (i) make a capital investment of at least $300 million in a casino gaming establishment, including the value of the real property upon which such establishment is located and all furnishings, fixtures, and other improvements, and (ii) possess an equity interest equal to at least 20 percent of the casino gaming establishment.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifirg5pytvhyxxfd7hkocsssa3ju775esqspbcke6otbv67gicioe",
+        "bytes": 31463,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the applicant shall (i) make a capital investment of at least $300 million in a casino gaming establishment, including the value of the real property upon which such establishment is located and all furnishings, fixtures, and other improvements, and (ii) possess an equity interest equal to at least 20 percent of the casino gaming establishment.",
+        "prefix": "under the provisions of this chapter, ",
+        "suffix": " C. A license issued under the"
+      }
+    },
+    {
+      "id": "city-share-of-tax",
+      "stance": "rules",
+      "claim": "Of the state's tax on a casino's adjusted gross receipts, the host city receives the equivalent of a 6 percent tax on the first $200 million of adjusted gross receipts, rising to 7 and 8 percent on higher tiers, paid quarterly.",
+      "source": {
+        "title": "Code of Virginia § 58.1-4125: Gaming Proceeds Fund",
+        "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter41/section58.1-4125/"
+      },
+      "quote": "An amount equal to a six percent tax on the first $200 million of adjusted gross receipts;",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigpj7xbozvzcqgecmu2n7jggqxtwmsnbwd6wftakk6iyzor3plyoy",
+        "bytes": 32284,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "An amount equal to a six percent tax on the first $200 million of adjusted gross receipts;",
+        "prefix": "of Virginia on a quarterly basis: a. ",
+        "suffix": " b. An amount equal to a seven percent"
+      }
+    },
+    {
+      "id": "boyd-joins-2024",
+      "stance": "context",
+      "claim": "WHRO reported in September 2024 that, according to city documents, Boyd Gaming was set to become majority owner of the tribe's development partner, Golden Eagle Consulting, with the tribe taking at least a 20% stake.",
+      "source": {
+        "title": "WHRO, September 3, 2024: The Pamunkey Tribe will bring in one of the nation's largest casino operators for Norfolk project",
+        "url": "https://www.whro.org/business-growth/2024-09-03/the-pamunkey-tribe-will-bring-in-one-of-the-nations-largest-casino-operators-for-norfolk-project"
+      },
+      "quote": "Boyd will own the majority interest in Golden Eagle Consulting, the company created by gambling billionaire Jon Yarbrough to develop the casino with the Pamunkey, by the time it closes on the city-owned land next to Harbor Park.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiaj4nmesywbxggrrmcngu4sslijjlzrwxujbda22hqlhlk56klhpa",
+        "bytes": 159289,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Boyd will own the majority interest in Golden Eagle Consulting, the company created by gambling billionaire Jon Yarbrough to develop the casino with the Pamunkey, by the time it closes on the city-owned land next to Harbor Park.",
+        "prefix": "for its long-awaited Norfolk casino. ",
+        "suffix": " The tribe itself will also take an"
+      }
+    },
+    {
+      "id": "council-agreement-2024",
+      "stance": "who_decides",
+      "claim": "Virginia Business reported that City Council voted 7-1 on September 10, 2024 to approve a development agreement among the City, the Pamunkey Indian Tribe and Boyd Gaming.",
+      "source": {
+        "title": "Virginia Business, September 10, 2024: Norfolk Council moves delayed casino forward",
+        "url": "https://virginiabusiness.com/norfolk-council-moves-delayed-casino-forward/"
+      },
+      "quote": "City Council members and the mayor voted 7-1 Tuesday to approve a development agreement between the city, the Pamunkey Indian Tribe and Boyd Gaming",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicfibb4ivwd3hlzs77r4tdrh6dtv7injg7k6oimdcptnzfkikrwby",
+        "bytes": 297414,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "City Council members and the mayor voted 7-1 Tuesday to approve a development agreement between the city, the Pamunkey Indian Tribe and Boyd Gaming",
+        "prefix": "from Norfolk City Council on Tuesday. ",
+        "suffix": ", which replaces Tennessee investor Jon"
+      }
+    },
+    {
+      "id": "council-no-vote-2024",
+      "stance": "weakens",
+      "claim": "The one Council member voting no in 2024, as Virginia Business reported, said the casino had shrunk from the 2020 proposal and her concerns, including public safety costs, had not been addressed.",
+      "source": {
+        "title": "Virginia Business, September 10, 2024",
+        "url": "https://virginiabusiness.com/norfolk-council-moves-delayed-casino-forward/"
+      },
+      "quote": "She said that the larger casino proposed in 2020 was now smaller, and that some of her concerns, including public safety costs, had not yet been addressed.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicfibb4ivwd3hlzs77r4tdrh6dtv7injg7k6oimdcptnzfkikrwby",
+        "bytes": 297414,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "She said that the larger casino proposed in 2020 was now smaller, and that some of her concerns, including public safety costs, had not yet been addressed.",
+        "prefix": "was the sole no-voter Tuesday. ",
+        "suffix": " The temporary casino is expected to"
+      }
+    },
+    {
+      "id": "devcert-planning-2024",
+      "stance": "who_decides",
+      "claim": "The Planning Commission recommended the casino and hotel's Development Certificate (Ordinance No. 49757) 5 to 1 in September 2024; the Architectural Review Board recommended it 6 to 1.",
+      "source": {
+        "title": "City of Norfolk legislation: Ordinance No. 49757, Development Certificate for a resort and casino complex at 200 Park Avenue",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=4935"
+      },
+      "quote": "By a vote of 5 to 1 , City Planning Commission recommends approval of this application subject to the necessary waivers.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiaji7rdaqcyouwzsxrb3qqvmxxh2nml5kjyec5jbvazkwj5vnnkou",
+        "bytes": 63052,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "By a vote of 5 to 1 , City Planning Commission recommends approval of this application subject to the necessary waivers.",
+        "prefix": "Planning Commission Recommendation: ",
+        "suffix": " ·"
+      }
+    },
+    {
+      "id": "devcert-dissent",
+      "stance": "weakens",
+      "claim": "The commissioner voting against the Development Certificate cited the casino's operations and the smoking allowed under Virginia law.",
+      "source": {
+        "title": "City of Norfolk legislation: Ordinance No. 49757",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=4935"
+      },
+      "quote": "The one commissioner voting against noted concerns about the operations of the Casino and the Zoning Ordinance allowance of smoking in accordance with the Code of VA",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiaji7rdaqcyouwzsxrb3qqvmxxh2nml5kjyec5jbvazkwj5vnnkou",
+        "bytes": 63052,
+        "read": "2026-12-10",
+        "via": "live"
+      }
+    },
+    {
+      "id": "smaller-design",
+      "stance": "context",
+      "claim": "The City's transmittal letter shows the design shrinking: the hotel went from 300 rooms (April 2022 and January 2024) to 200 rooms.",
+      "source": {
+        "title": "City of Norfolk legislation: Ordinance No. 49757",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=4935"
+      },
+      "quote": "Hotel 300 rooms 300 rooms 200 rooms",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiaji7rdaqcyouwzsxrb3qqvmxxh2nml5kjyec5jbvazkwj5vnnkou",
+        "bytes": 63052,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Hotel 300 rooms 300 rooms 200 rooms",
+        "prefix": "Amtrak 1,700/103 1,370/103 1,300/103 ",
+        "suffix": " &#xa0; ii."
+      }
+    },
+    {
+      "id": "construction-2025",
+      "stance": "confirms",
+      "claim": "Virginia Business reported that site work on the $750 million resort began in February 2025, after a ceremonial groundbreaking in October 2024.",
+      "source": {
+        "title": "Virginia Business, February 17, 2025: Construction kicks off on $750M Norfolk casino",
+        "url": "https://virginiabusiness.com/construction-kicks-off-on-750m-norfolk-casino/"
+      },
+      "quote": "While a ceremonial groundbreaking ceremony was held in October 2024, actual site work didn't begin until last week.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihcvpeej5rkxx4vzekrm6sooi673f4khuczjj4kq37ke4ludzqc5i",
+        "bytes": 292875,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "While a ceremonial groundbreaking ceremony was held in October 2024, actual site work didn't begin until last week.",
+        "prefix": "kicked off Friday near Harbor Park. ",
+        "suffix": " The new resort will have a"
+      }
+    },
+    {
+      "id": "license-2025",
+      "stance": "confirms",
+      "claim": "Virginia Business reported on October 29, 2025 that the Virginia Lottery Board approved the casino operator's license for Golden Eagle Corporation II.",
+      "source": {
+        "title": "Virginia Business, October 29, 2025: Developers of $750M Norfolk casino secure license to operate",
+        "url": "https://virginiabusiness.com/750m-norfolk-casino-developers-license-operate"
+      },
+      "quote": "The casino gaming operator's license was approved for Golden Eagle Corporation II, a limited liability company for the developers and operators of the casino.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreie7oiy43h2shitb2qle2dzni2auaa5qd6bcivunzjaxjr4qln3apm",
+        "bytes": 294103,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The casino gaming operator's license was approved for Golden Eagle Corporation II, a limited liability company for the developers and operators of the casino.",
+        "prefix": "and gaming activities under state law. ",
+        "suffix": " The approval clears the way for the"
+      }
+    },
+    {
+      "id": "interim-opened",
+      "stance": "confirms",
+      "claim": "WTKR reported that Norfolk's first casino, the temporary Interim Gaming Hall off Park Avenue, opened on Friday, November 7, 2025.",
+      "source": {
+        "title": "WTKR, November 7, 2025: Norfolk's first casino opens, donates opening day proceeds to local food bank",
+        "url": "https://www.wtkr.com/news/in-the-community/norfolk/norfolks-first-casino-opens-donates-opening-day-proceeds-to-local-food-bank"
+      },
+      "quote": "Norfolk's first casino gaming hall opened Friday, marking a historic milestone for the city",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigltcxujwxhmfdxqf3ul4vqn5y2y3t7c4stave6hfwpluzqwoiigy",
+        "bytes": 106939,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Norfolk's first casino gaming hall opened Friday, marking a historic milestone for the city",
+        "prefix": "Google Preferred Source NORFOLK, Va. - ",
+        "suffix": " while supporting a vital community"
+      }
+    },
+    {
+      "id": "topped-off-2026",
+      "stance": "confirms",
+      "claim": "WTKR reported on December 8, 2026 that the last structural steel was placed atop the resort, starting the final phase of construction, with opening slated for the last quarter of 2027.",
+      "source": {
+        "title": "WTKR, December 8, 2026: Norfolk casino development topped off, opening slated for late 2027",
+        "url": "https://www.wtkr.com/news/in-the-community/norfolk/norfolk-casino-development-topped-off-opening-slated-for-late-2027"
+      },
+      "quote": "The Norfolk casino is slated to open in the last quarter of 2027",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiadblpt5kekleudpx44g5s5nygn7bq4yqaifchjlmlpa7at24bx5y",
+        "bytes": 109680,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The Norfolk casino is slated to open in the last quarter of 2027",
+        "prefix": "than 800 people to staff the casino. ",
+        "suffix": " and will be the second casino in"
+      }
+    },
+    {
+      "id": "name-not-announced",
+      "stance": "weakens",
+      "claim": "As of December 8, 2026, the permanent resort had no announced name; its general manager told WTKR he hoped to announce one in the next couple of months.",
+      "source": {
+        "title": "WTKR, December 8, 2026",
+        "url": "https://www.wtkr.com/news/in-the-community/norfolk/norfolk-casino-development-topped-off-opening-slated-for-late-2027"
+      },
+      "quote": "Boyd representatives say the final official name should be announced in the coming months.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiadblpt5kekleudpx44g5s5nygn7bq4yqaifchjlmlpa7at24bx5y",
+        "bytes": 109680,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Boyd representatives say the final official name should be announced in the coming months.",
+        "prefix": "Vegas-based Boyd Gaming came on board. ",
+        "suffix": " \"I'm still waiting to hear about that"
+      }
+    },
+    {
+      "id": "signage-cup-2026",
+      "stance": "who_decides",
+      "claim": "Staff found some of the casino's proposed signs don't comply with Downtown sign rules, so the applicant, Golden Eagle Consulting II, seeks a conditional use permit for alternative signage; the Planning Commission recommended it 6 to 0 on November 19, 2026, in a transmittal letter addressed to City Council.",
+      "source": {
+        "title": "City of Norfolk legislation: Conditional Use Permit for alternative signage for a casino at 200 Park Avenue",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=6052"
+      },
+      "quote": "In reviewing the signage package, it was determined that some of the proposed signage did not comply with Downtown signage requirements.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibd53vd3ikouf46aigbanzp3po723wqo76sn5jlz7lrwjnimvcstq",
+        "bytes": 50604,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "In reviewing the signage package, it was determined that some of the proposed signage did not comply with Downtown signage requirements.",
+        "prefix": "",
+        "suffix": " o &#xa0;&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;"
+      }
+    },
+    {
+      "id": "easement-2026",
+      "stance": "context",
+      "claim": "City Council unanimously approved a utility easement to Boyd Gaming over City property at 150 Park Avenue on October 27, 2026.",
+      "source": {
+        "title": "City of Norfolk legislation: Ordinance No. 50537, utility easement to Boyd Gaming Corporation",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=6047"
+      },
+      "quote": "An Ordinance Approving and Authorizing the City Manager to Execute an Easement Agreement Conveying a Utility Easement to Boyd Gaming Corporation Over the Property Located at 150 Park Avenue.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiacyxyugvamddb6owvn4m4zegh6xs7rakmht5xjrejop5fxodra5q",
+        "bytes": 31958,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "An Ordinance Approving and Authorizing the City Manager to Execute an Easement Agreement Conveying a Utility Easement to Boyd Gaming Corporation Over the Property Located at 150 Park Avenue.",
+        "prefix": "Ordinance No. 50537 ",
+        "suffix": " - City of Norfolk, VA &laquo;Back to"
+      }
+    },
+    {
+      "id": "gaming-tax-budget",
+      "stance": "context",
+      "claim": "The City's adopted FY 2027 budget counts $700,000 in gaming tax revenue, after $0 in FY 2025 actuals, $0 in the FY 2026 adopted budget and a $100,000 FY 2026 year-end projection.",
+      "source": {
+        "title": "City of Norfolk, Adopted FY 2027 Budget Document: General Fund Revenues",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/114008/04-General-Fund-Revenues"
+      },
+      "quote": "Taxes - Gaming 0 0 100,000 700,000",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreify3rq7i3rebr5grwumuzyaawspcdl3vcesswaervxuvbncafnku4",
+        "bytes": 163473,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Taxes - Gaming 0 0 100,000 700,000",
+        "prefix": "Taxes - Mobile Home Title 0 0 0 0 ",
+        "suffix": " Rental of Passenger Cars 8,373,576"
+      }
+    },
+    {
+      "id": "delay-budget-impact",
+      "stance": "weakens",
+      "claim": "The City's FY 2027 budget says its internal long-term forecast highlighted the fiscal impact of the casino's delay in coming online, among other cost pressures.",
+      "source": {
+        "title": "City of Norfolk, Adopted FY 2027 Budget Document: Budget Overview",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/114007/03-Budget-Overview"
+      },
+      "quote": "the internal long-term forecast highlighted the projected fiscal impact from the Norfolk casino delay in coming online",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihzbzmecm2s2xdnykmcogk44yznflzdnzc3vvl72xuc6r7sxy3eji",
+        "bytes": 1426939,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the internal long-term forecast highlighted the projected fiscal impact from the Norfolk casino delay in coming online",
+        "prefix": "at the fall financial update, ",
+        "suffix": ", compensation and benefit cost"
+      }
+    },
+    {
+      "id": "schools-share",
+      "stance": "rules",
+      "claim": "Under a policy Council adopted May 10, 2022, the City may dedicate a portion of future gaming tax revenue, and of other revenue from the casino footprint, to Norfolk Public Schools at the 29.55% revenue-sharing rate, in addition to the existing revenue-sharing formula, under its school construction plan.",
+      "source": {
+        "title": "City of Norfolk, Adopted FY 2027 Budget Document: Capital Improvement Plan",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/113999/14-Capital-Improvement-Plan"
+      },
+      "quote": "dedicate a portion of future Gaming Tax Revenue and a portion of any non-dedicated revenue generated from within the casino footprint at the established revenue sharing agreement policy of 29.55%",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-10",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreialxouolmwymuywmjn72rp3cbjr5cxsdzmrv34zrwnks3gzc4a5ya",
+        "bytes": 987745,
+        "read": "2026-12-10",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "dedicate a portion of future Gaming Tax Revenue and a portion of any non-dedicated revenue generated from within the casino footprint at the established revenue sharing agreement policy of 29.55%",
+        "prefix": "for debt service payments to NPS and ",
+        "suffix": ". The dedicated revenue from the gaming"
+      }
+    }
+  ],
+  "what_would_help": [
+    {
+      "text": "Watch City Council's agendas for the casino signage conditional use permit (recommended 6-0 by the Planning Commission on November 19, 2026): Council holds the public hearing and makes the decision.",
+      "finding": "signage-cup-2026"
+    },
+    {
+      "text": "Ask the City's Budget and Strategic Planning office how much gaming tax the City has received each quarter since the Interim Gaming Hall opened, against the $700,000 in the FY 2027 budget.",
+      "finding": "gaming-tax-budget"
+    },
+    {
+      "text": "Ask how much of the gaming tax so far has gone to Norfolk Public Schools under the 2022 school construction policy.",
+      "finding": "schools-share"
+    }
+  ],
+  "records_to_request": [
+    "The development agreement among the City of Norfolk, the Pamunkey Indian Tribe (or its gaming authority) and Boyd Gaming / Golden Eagle approved by City Council on September 10, 2024, with all amendments.",
+    "The City's quarterly gaming tax receipts from the Commonwealth under Code of Virginia § 58.1-4125 since November 2025.",
+    "The Budget and Strategic Planning office's long-term forecast analysis of the Norfolk casino delay referenced in the FY 2027 Adopted Budget.",
+    "Any public safety cost estimates (police, fire-rescue, traffic) the City prepared for the casino resort and the Interim Gaming Hall.",
+    "The staff report to the Planning Commission dated November 19, 2026 on the casino's alternative signage permit, with exhibits."
+  ],
+  "pending": [
+    "The casino signage conditional use permit (legislative file 6052) awaits City Council; the December 15, 2026 formal agenda was not yet posted when this file was reviewed.",
+    "The 2024 development agreement itself, and Council's own record of the September 10, 2024 vote, have not been read; the vote is from Virginia Business.",
+    "The certified 2020 referendum result (the State Board of Elections' page could not be opened); the 65% figure is an election-night partial count.",
+    "The signage permit's transmittal letter says the casino received its Development Certificate in September 2025, while the legislation index lists Ordinance No. 49757 at Council on October 8, 2024; which approval the letter means is unclear.",
+    "The Virginia Lottery's own record of the October 2025 license vote has not been read; the finding rests on Virginia Business."
+  ]
+}
