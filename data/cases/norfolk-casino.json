@@ -1,7 +1,7 @@
 {
   "id": "norfolk-casino",
   "title": "Where does Norfolk's casino at Harbor Park stand, what does the City get from it, and who decides?",
-  "summary": "As of December 10, 2026: Norfolk voters approved a casino in November 2020 (Virginia Business reported 65% yes on a partial count), as state law requires before any license. The Pamunkey Indian Tribe's partner changed in 2024, when Boyd Gaming took the lead; Council approved a new development agreement 7-1 on September 10, 2024 (Virginia Business), and the Planning Commission recommended the casino's Development Certificate 5-1. Site work began in February 2025, the Virginia Lottery Board licensed the operator on October 29, 2025, and a temporary Interim Gaming Hall opened November 7, 2025 (news reports). WTKR reported the permanent resort topped off on December 8, 2026, with opening slated for the last quarter of 2027 and no name announced yet. What's next before Council: a conditional use permit for signs larger than Downtown rules allow, recommended 6-0 by the Planning Commission on November 19, 2026. The City's share is set by state law (6 percent of the first $200 million of gross gaming receipts a year, more above), and the adopted FY 2027 budget counts $700,000 in gaming tax revenue; the budget also says the casino's delay weighed on the City's long-term forecast.",
+  "summary": "As of December 10, 2026: Norfolk voters approved a casino in November 2020 (Virginia Business reported 65% yes on a partial count), as state law requires before any license. In 2024 Boyd Gaming took majority ownership of the Pamunkey Indian Tribe's development partner (WHRO); Council approved a new development agreement 7-1 on September 10, 2024 (Virginia Business), and the Planning Commission recommended the casino's Development Certificate 5-1. Site work began in February 2025, Virginia Business reported on October 29, 2025 that the Virginia Lottery Board had approved the operator's license, and a temporary Interim Gaming Hall opened November 7, 2025 (news reports). WTKR reported the permanent resort topped off on December 8, 2026, with opening slated for the last quarter of 2027 and no name announced yet. What's next before Council: a conditional use permit for signs larger than Downtown rules allow, recommended 6-0 by the Planning Commission on November 19, 2026. The City's share is set by state law (the equivalent of 6 percent of the first $200 million of a casino's adjusted gross receipts, more above), and the adopted FY 2027 budget counts $700,000 in gaming tax revenue; the budget also lists the casino's delay among pressures on the City's long-term forecast.",
   "steward": "Jason Edelman (Siren operator)",
   "license": "CC-BY-4.0",
   "reviewed": "2026-12-10",
@@ -9,7 +9,7 @@
     {
       "id": "state-preferred-tribe",
       "stance": "rules",
-      "claim": "State law gives the eligible host city described in subdivision A 4 (a city of more than 200,000 people with the tax-exempt property and population-loss tests the section sets) a duty to give substantial and preferred consideration to a federally acknowledged Virginia Indian tribe proposing a casino.",
+      "claim": "State law gives the eligible host city described in subdivision A 4 (a city of more than 200,000 people with the tax-exempt property and population-loss tests the section sets) a duty to give substantial and preferred consideration to a Virginia Indian tribe recognized in House Joint Resolution No. 54 (1983) and federally acknowledged, proposing a casino.",
       "source": {
         "title": "Code of Virginia § 58.1-4107: Eligible host city; certification of preferred casino gaming operator",
         "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter41/section58.1-4107/"
@@ -19,8 +19,8 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreifwsetn2mkgtltdj72gma7pc5hj6vp3mk6cihqkbwz3szzgl45sru",
-        "bytes": 36238,
+        "cid": "bafkreiaswlk75vkp6pgkn53ca7strsb3svu4zjh3zzoe6b3s6ob5kqq3pu",
+        "bytes": 34160,
         "read": "2026-12-10",
         "via": "live"
       },
@@ -34,7 +34,7 @@
     {
       "id": "city-chooses-operator",
       "stance": "who_decides",
-      "claim": "Under state law, choosing the preferred casino operator is the host city's decision alone; the state's role at that stage is a preliminary review before the referendum.",
+      "claim": "Under state law, choosing the preferred casino operator is the host city's decision, though the section lists factors the city must weigh and the tribal preference above; the state's role at that stage is a preliminary review before the referendum.",
       "source": {
         "title": "Code of Virginia § 58.1-4107",
         "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter41/section58.1-4107/"
@@ -44,8 +44,8 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreifwsetn2mkgtltdj72gma7pc5hj6vp3mk6cihqkbwz3szzgl45sru",
-        "bytes": 36238,
+        "cid": "bafkreiaswlk75vkp6pgkn53ca7strsb3svu4zjh3zzoe6b3s6ob5kqq3pu",
+        "bytes": 34160,
         "read": "2026-12-10",
         "via": "live"
       },
@@ -86,7 +86,7 @@
       "stance": "confirms",
       "claim": "On election night in November 2020, Virginia Business reported Norfolk's casino referendum passing with 65% yes, with 46 of 49 in-person precincts reporting (a partial count).",
       "source": {
-        "title": "Virginia Business, November 3, 2020: Bristol, Danville casino referendums pass in landslide",
+        "title": "Virginia Business, November 3, 2020: All four Va. casino referendums pass in landslide",
         "url": "https://www.virginiabusiness.com/article/bristol-danville-casino-referendums-pass-in-landslide/"
       },
       "quote": "In Norfolk, with 46 of 49 in-person precincts reporting, 65% of voters voted yes",
@@ -94,7 +94,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreid3l5j4jtpgdi5lzihujvnlri7zqj65oe4nmyp4xqgi76transqqi",
+        "cid": "bafkreihstd2arxl6rft6xlqdbgpbi3peayhzvtfpt7bw3fbnn3nyvucbyy",
         "bytes": 296123,
         "read": "2026-12-10",
         "via": "live"
@@ -109,7 +109,7 @@
     {
       "id": "state-license",
       "stance": "who_decides",
-      "claim": "Operating a casino requires an operator's license from the Department (the Virginia Lottery), and an applicant must invest at least $300 million and hold at least a 20 percent equity interest.",
+      "claim": "Operating a casino requires an operator's license from the Department, and an applicant must invest at least $300 million and hold at least a 20 percent equity interest.",
       "source": {
         "title": "Code of Virginia § 58.1-4108: Operator's license required",
         "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter41/section58.1-4108/"
@@ -134,7 +134,7 @@
     {
       "id": "city-share-of-tax",
       "stance": "rules",
-      "claim": "Of the state's tax on a casino's adjusted gross receipts, the host city receives the equivalent of a 6 percent tax on the first $200 million a year, rising to 7 and 8 percent on higher tiers, paid quarterly.",
+      "claim": "Of the state's tax on a casino's adjusted gross receipts, the host city receives the equivalent of a 6 percent tax on the first $200 million of adjusted gross receipts, rising to 7 and 8 percent on higher tiers, paid quarterly.",
       "source": {
         "title": "Code of Virginia § 58.1-4125: Gaming Proceeds Fund",
         "url": "https://law.lis.virginia.gov/vacode/title58.1/chapter41/section58.1-4125/"
@@ -144,8 +144,8 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreigxkf3nrnwkbggbmyztsw6tklk36rktefawmco7pi332gd54mnduu",
-        "bytes": 32328,
+        "cid": "bafkreigpj7xbozvzcqgecmu2n7jggqxtwmsnbwd6wftakk6iyzor3plyoy",
+        "bytes": 32284,
         "read": "2026-12-10",
         "via": "live"
       },
@@ -169,7 +169,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreiht56jant54idticfceimmnyy5aatck2uafbhdtencr6vcgeep3bu",
+        "cid": "bafkreiaj4nmesywbxggrrmcngu4sslijjlzrwxujbda22hqlhlk56klhpa",
         "bytes": 159289,
         "read": "2026-12-10",
         "via": "live"
@@ -194,7 +194,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreievlnviyqjsfqnksj7tl6gkuyfpzev3kbdu4egibl42yel275u7yi",
+        "cid": "bafkreicfibb4ivwd3hlzs77r4tdrh6dtv7injg7k6oimdcptnzfkikrwby",
         "bytes": 297414,
         "read": "2026-12-10",
         "via": "live"
@@ -219,7 +219,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreievlnviyqjsfqnksj7tl6gkuyfpzev3kbdu4egibl42yel275u7yi",
+        "cid": "bafkreicfibb4ivwd3hlzs77r4tdrh6dtv7injg7k6oimdcptnzfkikrwby",
         "bytes": 297414,
         "read": "2026-12-10",
         "via": "live"
@@ -244,7 +244,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreiha4wwlqc2q7d3niihfbx24ub43tbytjqzxrbba4oaqxcdv5jvdx4",
+        "cid": "bafkreiaji7rdaqcyouwzsxrb3qqvmxxh2nml5kjyec5jbvazkwj5vnnkou",
         "bytes": 63052,
         "read": "2026-12-10",
         "via": "live"
@@ -269,7 +269,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreiha4wwlqc2q7d3niihfbx24ub43tbytjqzxrbba4oaqxcdv5jvdx4",
+        "cid": "bafkreiaji7rdaqcyouwzsxrb3qqvmxxh2nml5kjyec5jbvazkwj5vnnkou",
         "bytes": 63052,
         "read": "2026-12-10",
         "via": "live"
@@ -288,7 +288,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreiha4wwlqc2q7d3niihfbx24ub43tbytjqzxrbba4oaqxcdv5jvdx4",
+        "cid": "bafkreiaji7rdaqcyouwzsxrb3qqvmxxh2nml5kjyec5jbvazkwj5vnnkou",
         "bytes": 63052,
         "read": "2026-12-10",
         "via": "live"
@@ -313,7 +313,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreifs6jhnadz5j26a6jk4kdldrkwi7tdarp27dzcvqz5v3gzlkg2ecm",
+        "cid": "bafkreihcvpeej5rkxx4vzekrm6sooi673f4khuczjj4kq37ke4ludzqc5i",
         "bytes": 292875,
         "read": "2026-12-10",
         "via": "live"
@@ -330,7 +330,7 @@
       "stance": "confirms",
       "claim": "Virginia Business reported on October 29, 2025 that the Virginia Lottery Board approved the casino operator's license for Golden Eagle Corporation II.",
       "source": {
-        "title": "Virginia Business, October 29, 2025: Virginia Lottery Board approves license for $750M Norfolk casino developers",
+        "title": "Virginia Business, October 29, 2025: Developers of $750M Norfolk casino secure license to operate",
         "url": "https://virginiabusiness.com/750m-norfolk-casino-developers-license-operate"
       },
       "quote": "The casino gaming operator's license was approved for Golden Eagle Corporation II, a limited liability company for the developers and operators of the casino.",
@@ -338,7 +338,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreigshr5fl57tafdi6x366ij5tvsnga5c74l6p33kdtd62vbedu6d6i",
+        "cid": "bafkreie7oiy43h2shitb2qle2dzni2auaa5qd6bcivunzjaxjr4qln3apm",
         "bytes": 294103,
         "read": "2026-12-10",
         "via": "live"
@@ -363,7 +363,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreicjyvvgnoyhxxqlbcwspdrqxjqsnwlypchldt33m7eue5y4w6jcka",
+        "cid": "bafkreigltcxujwxhmfdxqf3ul4vqn5y2y3t7c4stave6hfwpluzqwoiigy",
         "bytes": 106939,
         "read": "2026-12-10",
         "via": "live"
@@ -388,8 +388,8 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreics4mrispiqwr7z7ipqjx4vjl6faljqqc2k5m2qkn5qkiupoe66nq",
-        "bytes": 109679,
+        "cid": "bafkreiadblpt5kekleudpx44g5s5nygn7bq4yqaifchjlmlpa7at24bx5y",
+        "bytes": 109680,
         "read": "2026-12-10",
         "via": "live"
       },
@@ -413,8 +413,8 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreics4mrispiqwr7z7ipqjx4vjl6faljqqc2k5m2qkn5qkiupoe66nq",
-        "bytes": 109679,
+        "cid": "bafkreiadblpt5kekleudpx44g5s5nygn7bq4yqaifchjlmlpa7at24bx5y",
+        "bytes": 109680,
         "read": "2026-12-10",
         "via": "live"
       },
@@ -428,7 +428,7 @@
     {
       "id": "signage-cup-2026",
       "stance": "who_decides",
-      "claim": "Staff found some of the casino's proposed signs don't comply with Downtown sign rules, so its operator seeks a conditional use permit for alternative signage; the Planning Commission recommended it 6 to 0 on November 19, 2026, in a transmittal letter addressed to City Council.",
+      "claim": "Staff found some of the casino's proposed signs don't comply with Downtown sign rules, so the applicant, Golden Eagle Consulting II, seeks a conditional use permit for alternative signage; the Planning Commission recommended it 6 to 0 on November 19, 2026, in a transmittal letter addressed to City Council.",
       "source": {
         "title": "City of Norfolk legislation: Conditional Use Permit for alternative signage for a casino at 200 Park Avenue",
         "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=6052"
@@ -438,7 +438,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreicqfxuqr6zlv2oplzonhvhazoe4w2qtzrgbwhkfc64sg7rgf7y4uu",
+        "cid": "bafkreibd53vd3ikouf46aigbanzp3po723wqo76sn5jlz7lrwjnimvcstq",
         "bytes": 50604,
         "read": "2026-12-10",
         "via": "live"
@@ -463,7 +463,7 @@
       "checked": "2026-12-10",
       "checked_via": "live",
       "evidence": {
-        "cid": "bafkreicmctea6gcyfrdco5popkug47sgzxbiwbiqt5fvgu2p6mpseo2n3e",
+        "cid": "bafkreiacyxyugvamddb6owvn4m4zegh6xs7rakmht5xjrejop5fxodra5q",
         "bytes": 31958,
         "read": "2026-12-10",
         "via": "live"
@@ -503,7 +503,7 @@
     {
       "id": "delay-budget-impact",
       "stance": "weakens",
-      "claim": "The City's FY 2027 budget says its internal long-term forecast highlighted the fiscal impact of the casino's delay in coming online.",
+      "claim": "The City's FY 2027 budget says its internal long-term forecast highlighted the fiscal impact of the casino's delay in coming online, among other cost pressures.",
       "source": {
         "title": "City of Norfolk, Adopted FY 2027 Budget Document: Budget Overview",
         "url": "https://www.norfolk.gov/DocumentCenter/View/114007/03-Budget-Overview"
@@ -528,7 +528,7 @@
     {
       "id": "schools-share",
       "stance": "rules",
-      "claim": "Under a policy Council adopted May 10, 2022, the City may dedicate a portion of future gaming tax revenue, and of other revenue from the casino footprint, to Norfolk Public Schools' construction debt at the 29.55% revenue-sharing rate.",
+      "claim": "Under a policy Council adopted May 10, 2022, the City may dedicate a portion of future gaming tax revenue, and of other revenue from the casino footprint, to Norfolk Public Schools at the 29.55% revenue-sharing rate, in addition to the existing revenue-sharing formula, under its school construction plan.",
       "source": {
         "title": "City of Norfolk, Adopted FY 2027 Budget Document: Capital Improvement Plan",
         "url": "https://www.norfolk.gov/DocumentCenter/View/113999/14-Capital-Improvement-Plan"
