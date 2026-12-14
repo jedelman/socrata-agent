@@ -1,0 +1,705 @@
+{
+  "id": "norfolk-marijuana-zoning",
+  "title": "Where could a marijuana store open in Norfolk, and who decides?",
+  "summary": "As of December 14, 2026: Virginia's 2026 state budget opened a retail marijuana market (per the City's staff report), with sales reported set to start July 1, 2027 and the Cannabis Control Authority (CCA) reported as possibly beginning to take applications February 1, 2027. State law keeps local zoning power but bars a city from otherwise prohibiting marijuana sales, lets it set sale hours, lets it object within 30 days when the CCA notifies it of a proposed location after preliminary approval, and requires it to levy a 1% to 3.5% local tax. Norfolk's Zoning Ordinance today has a 'cannabis dispensing facility' use and a cultivation or manufacturing use, but no retail marijuana store use. A City Planning Commission text amendment, recommended 4 to 0 on October 22, 2026, would add retail marijuana stores, testing facilities, microbusinesses and transporters, all only by Conditional Use Permit: stores in the C-C and C-R districts, 1,000 feet from hospitals, schools and child day programs and from each other, open 10 a.m. to 10 p.m. (6 p.m. Sundays). City Council is scheduled to hold the public hearing on December 15, 2026 (docket item PH-3) and may vote then; if adopted, each location would need its own Conditional Use Permit: a Planning Commission hearing, then City Council's final decision. The outcome of that vote, the CCA's own distance rules and Norfolk's local tax ordinance are not yet in this file.",
+  "steward": "Jason Edelman (Siren operator)",
+  "license": "CC-BY-4.0",
+  "reviewed": "2026-12-14",
+  "findings": [
+    {
+      "id": "council-hearing-dec-15",
+      "stance": "who_decides",
+      "claim": "City Council's docket for Tuesday, December 15, 2026 lists a public hearing (PH-3) on the Planning Commission's zoning text amendment for marijuana businesses.",
+      "source": {
+        "title": "Norfolk City Council agenda and docket, Tuesday, December 15, 2026 (City of Norfolk Agenda Center)",
+        "url": "https://www.norfolk.gov/AgendaCenter/ViewFile/Agenda/_12152026-1336"
+      },
+      "quote": "on the application of the CITY PLANNING COMMISSION, for a Zoning Ordinance Text Amendment to establish and modify use categories and performance standards for marijuana businesses in compliance with State Code provisions.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicwqugnrz2idio6qsmbu5ysm2chx562zou4x5px2let5ak32k2lfu",
+        "bytes": 1260788,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "on the application of the CITY PLANNING COMMISSION, for a Zoning Ordinance Text Amendment to establish and modify use categories and performance standards for marijuana businesses in compliance with State Code provisions.",
+        "prefix": "this day, pursuant to State Law, ",
+        "suffix": " An Ordinance to Amend Tables 3.3.9 and"
+      }
+    },
+    {
+      "id": "text-amendment-council-decides",
+      "stance": "who_decides",
+      "claim": "Whether to change the Zoning Ordinance's text is City Council's legislative decision (Zoning Ordinance §2.4.2).",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "Whether to amend the text of this Ordinance is a matter committed to the legislative discretion of the City Council and is not controlled by any one factor.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Whether to amend the text of this Ordinance is a matter committed to the legislative discretion of the City Council and is not controlled by any one factor.",
+        "prefix": "TEXT AMENDMENT REVIEW STANDAR DS ",
+        "suffix": " In determining whether to adopt or"
+      }
+    },
+    {
+      "id": "planning-commission-recommended",
+      "stance": "confirms",
+      "claim": "The Planning Commission recommended approval of the amendment 4 to 0, at its October 22, 2026 public hearing (the record's Council Transmittal Letter).",
+      "source": {
+        "title": "Norfolk City Council legislation record: Ordinance to amend Tables 3.3.9 and 3.5.7 and Sections 4.2.3.F, 4.2.3.G and 8.3.2 of the Zoning Ordinance for cannabis dispensing facilities and marijuana uses (Planning Commission, October 22, 2026)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=6011"
+      },
+      "quote": "By a vote of 4 to 0, the Planning Commission recommended approval of the application.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidy5cz6swch2inlux3dqoooxtzfsbhbhemaondlrmiuvbe7nm3vwa",
+        "bytes": 54996,
+        "read": "2026-12-14",
+        "via": "live"
+      }
+    },
+    {
+      "id": "all-uses-need-cup",
+      "stance": "confirms",
+      "claim": "City planning staff recommended that every marijuana-related use need a Conditional Use Permit.",
+      "source": {
+        "title": "City Planning Commission staff report, Item No. 3, October 22, 2026: zoning text amendment for marijuana businesses (printout of the legislation record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=58823"
+      },
+      "quote": "Staff is recommending that all marijuana related uses require a Conditional Use Permit as the marijuana market is established and the specific operations and impacts of marijuana businesses are better understood.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifknig24udlozexj22k2vxq5ukds4dodnhjbx2ik5lrcebivlaa2u",
+        "bytes": 390718,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Staff is recommending that all marijuana related uses require a Conditional Use Permit as the marijuana market is established and the specific operations and impacts of marijuana businesses are better understood.",
+        "prefix": "Beverage Control Authority. • ",
+        "suffix": " • The proposed zoning amendment would:"
+      }
+    },
+    {
+      "id": "cup-commission-hearing",
+      "stance": "who_decides",
+      "claim": "A Conditional Use Permit application goes through the Planning Commission public hearing procedure (Zoning Ordinance §2.4.8, referring to §2.3.2).",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "conditional use permit applications shall be reviewed using the procedures outlined in Section 2.3.2: Planning Commission Public Hearing Procedure.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "conditional use permit applications shall be reviewed using the procedures outlined in Section 2.3.2: Planning Commission Public Hearing Procedure.",
+        "prefix": "provided under subsection (2), below, ",
+        "suffix": " The expedited process for review of a"
+      }
+    },
+    {
+      "id": "cup-council-decides",
+      "stance": "who_decides",
+      "claim": "Under that procedure the Planning Commission holds the hearing and makes a recommendation, which goes to City Council for the final decision (§2.3.2).",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "to City Council, where a final decision will be made.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "to City Council, where a final decision will be made.",
+        "prefix": "2.4, Application-Specific Procedures, ",
+        "suffix": " Timing The Commission shall take"
+      }
+    },
+    {
+      "id": "retail-store-cc-cr",
+      "stance": "rules",
+      "claim": "Under the proposal, a retail marijuana store (a new use; \"It\" in the quote, which follows the staff report's definition of the use) would be allowed by Conditional Use Permit in the Community Commercial (C-C) and Regional Commercial (C-R) districts, subject to performance standards.",
+      "source": {
+        "title": "City Planning Commission staff report, Item No. 3, October 22, 2026: zoning text amendment for marijuana businesses (printout of the legislation record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=58823"
+      },
+      "quote": "It would be allowed by CUP in the C-C and C-R zoning districts and subject to the following performance standards",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifknig24udlozexj22k2vxq5ukds4dodnhjbx2ik5lrcebivlaa2u",
+        "bytes": 390718,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "It would be allowed by CUP in the C-C and C-R zoning districts and subject to the following performance standards",
+        "prefix": "plants or seeds to consumers. ▪ ",
+        "suffix": ": • Retail sales hours shall be limited"
+      }
+    },
+    {
+      "id": "retail-1000-feet-sensitive",
+      "stance": "rules",
+      "claim": "The proposed standard would keep a retail marijuana store at least 1,000 feet from any hospital, school or college, or child day program.",
+      "source": {
+        "title": "Exhibit C to the proposed ordinance: Zoning Ordinance Section 4.2.3.F(6) performance standards (the City labels it 4.2.3F(6)(g)) (City of Norfolk, attached to legislation record 6011)",
+        "url": "https://NorfolkCityVA.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=26131"
+      },
+      "quote": "No retail marijuana store shall be located within 1,000 feet of any hospital; public, private, or parochial school or institution of higher education; or child day program.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihnmff5csu7bblfq7tp5spuh6sm4xsj4vykyxo5zj57rpm2jbydrm",
+        "bytes": 493801,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "No retail marijuana store shall be located within 1,000 feet of any hospital; public, private, or parochial school or institution of higher education; or child day program.",
+        "prefix": "10:00 a.m. until 6:00 p.m. on Sunday. ",
+        "suffix": " No retail marijuana store shall be"
+      }
+    },
+    {
+      "id": "retail-1000-feet-spacing",
+      "stance": "rules",
+      "claim": "The proposed standard would also keep retail marijuana stores at least 1,000 feet from each other and from cannabis dispensing facilities.",
+      "source": {
+        "title": "Exhibit C to the proposed ordinance: Zoning Ordinance Section 4.2.3.F(6) performance standards (the City labels it 4.2.3F(6)(g)) (City of Norfolk, attached to legislation record 6011)",
+        "url": "https://NorfolkCityVA.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=26131"
+      },
+      "quote": "No retail marijuana store shall be located within 1,000 feet of any retail marijuana store or cannabis dispensing facility.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihnmff5csu7bblfq7tp5spuh6sm4xsj4vykyxo5zj57rpm2jbydrm",
+        "bytes": 493801,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "No retail marijuana store shall be located within 1,000 feet of any retail marijuana store or cannabis dispensing facility.",
+        "prefix": "education; or child day program. ",
+        "suffix": " All signage shall comply with"
+      }
+    },
+    {
+      "id": "retail-hours",
+      "stance": "rules",
+      "claim": "The proposed hours for a retail marijuana store are 10 a.m. to 10 p.m. Monday through Saturday and 10 a.m. to 6 p.m. Sunday.",
+      "source": {
+        "title": "Exhibit C to the proposed ordinance: Zoning Ordinance Section 4.2.3.F(6) performance standards (the City labels it 4.2.3F(6)(g)) (City of Norfolk, attached to legislation record 6011)",
+        "url": "https://NorfolkCityVA.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=26131"
+      },
+      "quote": "or marijuana seeds to consumers. Hours of operation shall be limited to 10:00 a.m. until 10:00 p.m. Monday through Saturday, and 10:00 a.m. until 6:00 p.m. on Sunday.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihnmff5csu7bblfq7tp5spuh6sm4xsj4vykyxo5zj57rpm2jbydrm",
+        "bytes": 493801,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "or marijuana seeds to consumers. Hours of operation shall be limited to 10:00 a.m. until 10:00 p.m. Monday through Saturday, and 10:00 a.m. until 6:00 p.m. on Sunday.",
+        "prefix": "products, immature marijuana plants, ",
+        "suffix": " No retail marijuana store shall be"
+      }
+    },
+    {
+      "id": "dispensing-facility-narrowed",
+      "stance": "rules",
+      "claim": "The amendment would narrow \"cannabis dispensing facility\" to facilities with both medical and retail sales, allowed by Conditional Use Permit in C-C and C-R; the proposed text requires a licensed pharmacist on site whenever it is open.",
+      "source": {
+        "title": "City Planning Commission staff report, Item No. 3, October 22, 2026: zoning text amendment for marijuana businesses (printout of the legislation record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=58823"
+      },
+      "quote": "Change the definition of \"Cannabis dispensing facility\" to restrict the term to only facilities with both medical and retail sales.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifknig24udlozexj22k2vxq5ukds4dodnhjbx2ik5lrcebivlaa2u",
+        "bytes": 390718,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Change the definition of \"Cannabis dispensing facility\" to restrict the term to only facilities with both medical and retail sales.",
+        "prefix": "the updated terms in the state code. o ",
+        "suffix": " ▪ Allowable by CUP in the Community"
+      }
+    },
+    {
+      "id": "testing-facility-districts",
+      "stance": "rules",
+      "claim": "A marijuana testing facility (a new use) would be allowed by Conditional Use Permit in seven districts: I-G, I-L, C-C, C-R, O, BC-O and BC-I.",
+      "source": {
+        "title": "City Planning Commission staff report, Item No. 3, October 22, 2026: zoning text amendment for marijuana businesses (printout of the legislation record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=58823"
+      },
+      "quote": "This use would be permitted by CUP in I-G, I-L (Industrial – Light), C-C, C-R, O (Office), BC-O (Business and Commerce Park – Office), and BC-I (Business and Commerce Park – Industrial).",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifknig24udlozexj22k2vxq5ukds4dodnhjbx2ik5lrcebivlaa2u",
+        "bytes": 390718,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "This use would be permitted by CUP in I-G, I-L (Industrial – Light), C-C, C-R, O (Office), BC-O (Business and Commerce Park – Office), and BC-I (Business and Commerce Park – Industrial).",
+        "prefix": "Ordinance classifies as Office. • ",
+        "suffix": " ▪ Marijuana microbusiness is a"
+      }
+    },
+    {
+      "id": "microbusiness-spacing",
+      "stance": "rules",
+      "claim": "A marijuana microbusiness (cultivation, processing, manufacturing and/or retail sales, allowed by Conditional Use Permit in I-L per the staff report) would have to be at least 1,000 feet from retail marijuana stores, cannabis dispensing facilities and marijuana cultivation, manufacturing or processing facilities.",
+      "source": {
+        "title": "Exhibit D to the proposed ordinance: Zoning Ordinance Section 4.2.3.G(2) industrial use standards (City of Norfolk, attached to legislation record 6011)",
+        "url": "https://NorfolkCityVA.iqm2.com/Citizens/FileOpen.aspx?Type=4&ID=26115"
+      },
+      "quote": "No marijuana microbusiness shall be located within 1,000 feet of any retail marijuana store, cannabis dispensing facility, or marijuana cultivation, manufacturing, or processing facility.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidyb46svhej7x5dxppeb45xvzl6q2vinrqebfzif42w6hicou3wdu",
+        "bytes": 302562,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "No marijuana microbusiness shall be located within 1,000 feet of any retail marijuana store, cannabis dispensing facility, or marijuana cultivation, manufacturing, or processing facility.",
+        "prefix": "education; or child day program. ",
+        "suffix": " The use shall not generate perceptible"
+      }
+    },
+    {
+      "id": "current-dispensing-rule",
+      "stance": "context",
+      "claim": "Today's Zoning Ordinance (updated October 2026) defines a \"cannabis dispensing facility\" as one licensed by the Board of Pharmacy or another state regulator, open no earlier than 7 a.m. and no later than 10 p.m. (it also has a cannabis cultivation or manufacturing facility use, and no retail marijuana store use).",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "A facility that has obtained a permit or license from the Virginia Board of Pharmacy or other state regulatory entity to dispense and sell cannabis products. The facility shall not operate outside the hours of 7:00 a.m. until 10:00 p.m. on any day.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A facility that has obtained a permit or license from the Virginia Board of Pharmacy or other state regulatory entity to dispense and sell cannabis products. The facility shall not operate outside the hours of 7:00 a.m. until 10:00 p.m. on any day.",
+        "prefix": "outages. Cannabis dispensing facility ",
+        "suffix": " No facility shall be located within"
+      }
+    },
+    {
+      "id": "why-now",
+      "stance": "context",
+      "claim": "Staff's stated reason: to have these uses under local land use rules before the state Cannabis Control Authority starts taking license applications.",
+      "source": {
+        "title": "City Planning Commission staff report, Item No. 3, October 22, 2026: zoning text amendment for marijuana businesses (printout of the legislation record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=58823"
+      },
+      "quote": "Staff recommends approval to ensure these uses are subject to local land use authority before the Virginia Cannabis Control Authority begins accepting applications for marijuana businesses.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifknig24udlozexj22k2vxq5ukds4dodnhjbx2ik5lrcebivlaa2u",
+        "bytes": 390718,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Staff recommends approval to ensure these uses are subject to local land use authority before the Virginia Cannabis Control Authority begins accepting applications for marijuana businesses.",
+        "prefix": "that will be permitted by the state. • ",
+        "suffix": " B. Plan Consistency NFK2050 does not"
+      }
+    },
+    {
+      "id": "state-keeps-local-zoning",
+      "stance": "rules",
+      "claim": "State law leaves localities their zoning and land use powers over licensed marijuana businesses, except as § 4.1-629 itself provides.",
+      "source": {
+        "title": "Code of Virginia § 4.1-629. Local ordinances or resolutions regulating marijuana or marijuana products",
+        "url": "https://law.lis.virginia.gov/vacode/title4.1/chapter6/section4.1-629/"
+      },
+      "quote": "Except as provided in this section, nothing in this subtitle shall be construed to supersede or limit the authority of a locality to adopt and enforce local ordinances to regulate businesses licensed pursuant to this subtitle, including local zoning and land use requirements and business license requirements.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibkmktjuhgysc5iiw4mmky7q2j6fss5tvjvr5jcbfo6oujahd2rea",
+        "bytes": 31412,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Except as provided in this section, nothing in this subtitle shall be construed to supersede or limit the authority of a locality to adopt and enforce local ordinances to regulate businesses licensed pursuant to this subtitle, including local zoning and land use requirements and business license requirements.",
+        "prefix": "education; or child day program. C. ",
+        "suffix": " D. Except as provided in this section,"
+      }
+    },
+    {
+      "id": "state-no-local-prohibition",
+      "stance": "rules",
+      "claim": "Outside zoning and the exceptions it lists, a city may not adopt an ordinance that regulates or prohibits the sale of marijuana (§ 4.1-629 A).",
+      "source": {
+        "title": "Code of Virginia § 4.1-629. Local ordinances or resolutions regulating marijuana or marijuana products",
+        "url": "https://law.lis.virginia.gov/vacode/title4.1/chapter6/section4.1-629/"
+      },
+      "quote": "No county, city, or town shall, except as provided in § 4.1-630 , adopt any ordinance or resolution that regulates or prohibits the cultivation, processing, possession, sale, distribution, handling, transportation, consumption, use, advertising, or dispensing of marijuana or marijuana products in the Commonwealth.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibkmktjuhgysc5iiw4mmky7q2j6fss5tvjvr5jcbfo6oujahd2rea",
+        "bytes": 31412,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "No county, city, or town shall, except as provided in § 4.1-630 , adopt any ordinance or resolution that regulates or prohibits the cultivation, processing, possession, sale, distribution, handling, transportation, consumption, use, advertising, or dispensing of marijuana or marijuana products in the Commonwealth.",
+        "prefix": "marijuana or marijuana products. A. ",
+        "suffix": " B. 1. Notwithstanding subsection A,"
+      }
+    },
+    {
+      "id": "state-distance-decrease-only",
+      "stance": "context",
+      "claim": "The statute lets a locality decrease the minimum distances set in the state Board's regulations, between stores and microbusinesses and from hospitals, schools and child day programs; it does not say a locality may increase them. How that bears on Norfolk's proposed 1,000-foot rules depends on the Board's regulations, which this case file hasn't read.",
+      "source": {
+        "title": "Code of Virginia § 4.1-629. Local ordinances or resolutions regulating marijuana or marijuana products",
+        "url": "https://law.lis.virginia.gov/vacode/title4.1/chapter6/section4.1-629/"
+      },
+      "quote": "the governing body of any county, city, or town may adopt an ordinance that decreases the minimum distance requirements as promulgated in Board regulations (i) between retail marijuana stores and microbusinesses or (ii) between a retail marijuana store or microbusiness and any hospital; public, private, or parochial school or institution of higher education; or child day program.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibkmktjuhgysc5iiw4mmky7q2j6fss5tvjvr5jcbfo6oujahd2rea",
+        "bytes": 31412,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the governing body of any county, city, or town may adopt an ordinance that decreases the minimum distance requirements as promulgated in Board regulations (i) between retail marijuana stores and microbusinesses or (ii) between a retail marijuana store or microbusiness and any hospital; public, private, or parochial school or institution of higher education; or child day program.",
+        "prefix": "2. Notwithstanding subsection A, ",
+        "suffix": " C. Except as provided in this section,"
+      }
+    },
+    {
+      "id": "state-local-hours",
+      "stance": "rules",
+      "claim": "A city may set by ordinance the hours when marijuana may be sold (§ 4.1-630).",
+      "source": {
+        "title": "Code of Virginia § 4.1-630. Local ordinances regulating time of sale of marijuana or marijuana products",
+        "url": "https://law.lis.virginia.gov/vacode/title4.1/chapter6/section4.1-630/"
+      },
+      "quote": "the governing body of each city and town may adopt ordinances effective in such city or town, fixing hours during which marijuana and marijuana products may be sold.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreieyfltevpajqyzwftf3zyl3asbytiermubfxgugn7e2fevsksf42m",
+        "bytes": 30378,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the governing body of each city and town may adopt ordinances effective in such city or town, fixing hours during which marijuana and marijuana products may be sold.",
+        "prefix": "limits of any incorporated town, and ",
+        "suffix": " Such governing bodies shall provide"
+      }
+    },
+    {
+      "id": "city-may-object-30-days",
+      "stance": "who_decides",
+      "claim": "Once an applicant with preliminary approval names its location, the Authority notifies the city (through the City Manager), and the City has 30 days to object to the license.",
+      "source": {
+        "title": "Code of Virginia § 4.1-1000. Applications for licenses; procedures; notice to localities; fees; permits",
+        "url": "https://law.lis.virginia.gov/vacode/title4.1/chapter10/section4.1-1000/"
+      },
+      "quote": "Local governing bodies notified pursuant to clause (i) shall submit any objections to the granting of a license within 30 days of the Authority's notification",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwbomjtf2zjuu2ckrurjm3zz4beh7dhdjwrqmuk7wq66gxvvitcq",
+        "bytes": 42920,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Local governing bodies notified pursuant to clause (i) shall submit any objections to the granting of a license within 30 days of the Authority's notification",
+        "prefix": "established pursuant to § 4.1-1002 . ",
+        "suffix": "; H. The Authority may deny final"
+      }
+    },
+    {
+      "id": "license-denied-if-zoning-unmet",
+      "stance": "who_decides",
+      "claim": "The Cannabis Control Authority may refuse a final license if the location doesn't meet local zoning and land use laws.",
+      "source": {
+        "title": "Code of Virginia § 4.1-1000. Applications for licenses; procedures; notice to localities; fees; permits",
+        "url": "https://law.lis.virginia.gov/vacode/title4.1/chapter10/section4.1-1000/"
+      },
+      "quote": "The Authority confirms that the marijuana establishment for which the Authority granted preliminary license approval does not meet local zoning and land use laws",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwbomjtf2zjuu2ckrurjm3zz4beh7dhdjwrqmuk7wq66gxvvitcq",
+        "bytes": 42920,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The Authority confirms that the marijuana establishment for which the Authority granted preliminary license approval does not meet local zoning and land use laws",
+        "prefix": "provide any required information; 3. ",
+        "suffix": "; 4. The applicant fails to pay the"
+      }
+    },
+    {
+      "id": "statewide-store-cap",
+      "stance": "context",
+      "claim": "State law caps retail marijuana store licenses at 350 statewide.",
+      "source": {
+        "title": "Code of Virginia § 4.1-606. Regulations of the Board",
+        "url": "https://law.lis.virginia.gov/vacode/title4.1/chapter6/section4.1-606/"
+      },
+      "quote": "The Board shall not issue more than 350 retail marijuana store licenses.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiaqtroxdemiedmab5q52s6zgyyzhml46ltf7clsad455nzvqwghra",
+        "bytes": 44002,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The Board shall not issue more than 350 retail marijuana store licenses.",
+        "prefix": "available to all other applicants. ",
+        "suffix": " The Board may issue as many licenses"
+      }
+    },
+    {
+      "id": "local-tax-required",
+      "stance": "rules",
+      "claim": "State law requires every locality to levy, by ordinance, a local marijuana sales tax of 1% to 3.5%, on top of the state tax (6% before July 1, 2029).",
+      "source": {
+        "title": "Code of Virginia § 4.1-1004. Marijuana taxes; exceptions",
+        "url": "https://law.lis.virginia.gov/vacode/title4.1/chapter10/section4.1-1004/"
+      },
+      "quote": "Each locality shall by ordinance levy an additional local tax on any sale taxable under subsection A at a rate not less than one percent but not greater than three and one-half percent.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiabgpn5t2gy5o75xrgzrieguq4yclhzh2vnrf7ohrxczyl7bh3sde",
+        "bytes": 32168,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Each locality shall by ordinance levy an additional local tax on any sale taxable under subsection A at a rate not less than one percent but not greater than three and one-half percent.",
+        "prefix": "Title 3.2. 4. Of a hemp product. B. 1. ",
+        "suffix": " Other than the tax authorized and"
+      }
+    },
+    {
+      "id": "sales-start-july-2027",
+      "stance": "context",
+      "claim": "Virginia Mercury reported on December 7, 2026 that retail sales are set to begin July 1, 2027.",
+      "source": {
+        "title": "Virginia Mercury, December 7, 2026: \"Virginia is sticking with July 1 for marijuana sales. Who will be ready?\"",
+        "url": "https://virginiamercury.com/2026/12/07/virginia-is-sticking-with-july-1-for-marijuana-sales-who-will-be-ready/"
+      },
+      "quote": "Virginia is sticking with July 1, 2027 as the start date for legal recreational marijuana sales",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiflh55wqkgd6uksoldwa67zmgungltchmcrdkogniqtn5artam4cm",
+        "bytes": 229540,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Virginia is sticking with July 1, 2027 as the start date for legal recreational marijuana sales",
+        "prefix": "(Photo by Uriel Sinai/Getty Images) ",
+        "suffix": " despite calls from advocates and"
+      }
+    },
+    {
+      "id": "applications-feb-1-may",
+      "stance": "weakens",
+      "claim": "The licensing timeline is a schedule, not a fixed date: Virginia Mercury reported (December 7, 2026) that under a CCA-commissioned study's schedule the agency may begin accepting general applications February 1 and issuing licenses May 1.",
+      "source": {
+        "title": "Virginia Mercury, December 7, 2026: \"Virginia is sticking with July 1 for marijuana sales. Who will be ready?\"",
+        "url": "https://virginiamercury.com/2026/12/07/virginia-is-sticking-with-july-1-for-marijuana-sales-who-will-be-ready/"
+      },
+      "quote": "Under the schedule outlined in an October study commissioned by the CCA, the agency may begin accepting general applications Feb. 1 and issuing licenses May 1.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiflh55wqkgd6uksoldwa67zmgungltchmcrdkogniqtn5artam4cm",
+        "bytes": 229540,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Under the schedule outlined in an October study commissioned by the CCA, the agency may begin accepting general applications Feb. 1 and issuing licenses May 1.",
+        "prefix": "operators could get a head start ",
+        "suffix": " That would give a grower licensed in"
+      }
+    },
+    {
+      "id": "cup-history-2022",
+      "stance": "context",
+      "claim": "Requiring a Conditional Use Permit is not new: WTKR reported on October 10, 2022 that Norfolk planners then proposed one for cannabis dispensaries, quoting the City's assistant planning director that it would mean Council's permission for each one.",
+      "source": {
+        "title": "WTKR News 3, October 10, 2022: \"Norfolk city leaders to discuss pot sales plan for dispensaries at Tuesday council meeting\"",
+        "url": "https://www.wtkr.com/news/norfolk-city-leaders-to-discuss-pot-sales-plan-for-dispensaries-at-tuesday-council-meeting"
+      },
+      "quote": "\"We want to establish it as a use in the zoning ordinance,\" Shea said. \"Nobody can come in without permission from city council this way.\"",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicnmwl5ml3lhqvqh4kj5k5jvhpjurixxdh3xvaprqozgiu2ztthym",
+        "bytes": 97876,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "\"We want to establish it as a use in the zoning ordinance,\" Shea said. \"Nobody can come in without permission from city council this way.\"",
+        "prefix": "as a CUP, or conditional use permit. ",
+        "suffix": " City leaders are also proposing to"
+      }
+    },
+    {
+      "id": "civic-leagues-at-cup-stage",
+      "stance": "context",
+      "claim": "The staff report lists no civic league outreach for the text amendment itself (only legal notices); it says leagues will be contacted when specific Conditional Use Permit applications come in.",
+      "source": {
+        "title": "City Planning Commission staff report, Item No. 3, October 22, 2026: zoning text amendment for marijuana businesses (printout of the legislation record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=58823"
+      },
+      "quote": "Civic leagues will be contacted as a part of the CUP process when specific applications are being considered.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-14",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifknig24udlozexj22k2vxq5ukds4dodnhjbx2ik5lrcebivlaa2u",
+        "bytes": 390718,
+        "read": "2026-12-14",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Civic leagues will be contacted as a part of the CUP process when specific applications are being considered.",
+        "prefix": "Virginian-Pilot on October 8 and 15. • ",
+        "suffix": " E. Recommendation Staff recommends"
+      }
+    }
+  ],
+  "what_would_help": [
+    {
+      "text": "To speak at the December 15, 2026 public hearing (PH-3), register with the City Clerk by 3 p.m. that day: (757) 664-4253 or ccouncil@norfolk.gov (from the docket).",
+      "finding": "council-hearing-dec-15"
+    },
+    {
+      "text": "If the amendment passes, every proposed marijuana store needs its own Conditional Use Permit: a Planning Commission hearing, then a City Council vote. Watch Planning Commission agendas for marijuana applications in your area.",
+      "finding": "cup-council-decides"
+    },
+    {
+      "text": "The City may object to a state license within 30 days of the CCA's notice; ask your Council member how the City will decide whether to object.",
+      "finding": "city-may-object-30-days"
+    }
+  ],
+  "records_to_request": [
+    "The ordinance as adopted by City Council on or after December 15, 2026 for the marijuana zoning text amendment (legislation record 6011), with the vote (City Clerk).",
+    "Any draft or adopted ordinance levying Norfolk's local marijuana tax under Virginia Code § 4.1-1004(B), and any staff estimate of its revenue (City Clerk; Department of Finance).",
+    "Any analysis or map by the Department of City Planning of where in the C-C and C-R districts a retail marijuana store could meet the 1,000-foot distance rules.The City's procedure, if any, for deciding whether to object to a Cannabis Control Authority license under Virginia Code § 4.1-1000(G), and any notices received from the Authority (City Manager's Office)."
+  ],
+  "pending": [
+    "City Council's vote on the amendment at its December 15, 2026 meeting (PH-3): not yet held when this file was reviewed. Check the meeting's results and the adopted ordinance number.",
+    "The Cannabis Control Authority's regulations, including any minimum distances: Virginia Code § 4.1-629(B)(2) lets a locality decrease the Board's distances and does not say it may increase them; what the Board's distances are, and how Norfolk's 1,000-foot rules compare, is unread here.",
+    "Norfolk's local marijuana tax ordinance under § 4.1-1004(B): no legislation found in the City's index as of December 7, 2026.",
+    "The CCA's announcement of a licensing period (§ 4.1-1000(A)) with the actual application dates; Feb. 1, 2027 is reported as a schedule, not announced here.",
+    "Whether the proposed ordinance allows marijuana uses in downtown, special purpose or overlay districts: the staff report names only C-C, C-R, I-G, I-L, O, BC-O and BC-I, and the exhibits' tables (Exhibits A and B) can't be quoted cell by cell."
+  ]
+}
