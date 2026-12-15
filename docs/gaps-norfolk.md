@@ -12,16 +12,16 @@ Topic-wide checks read cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9. The catalog s
 
 ## MyNorfolk 311 requests: out of Siren’s reach by rule
 
-`norfolk.311.restricted` · Out of Siren's reach by rule · state: open · measured 2026-12-08
+`norfolk.311.restricted` · Out of Siren's reach by rule · state: open · measured 2026-12-15
 
-I don't query MyNorfolk 311 requests (nbyu-xjez) for open-ended questions. Siren's rule, read from its city profile on 2026-12-08, in its words: “MyNorfolk 311 requests are not available to open-ended queries: some request types point at a single household.”
+I don't query MyNorfolk 311 requests (nbyu-xjez) for open-ended questions. Siren's rule, read from its city profile on 2026-12-15, in its words: “MyNorfolk 311 requests are not available to open-ended queries: some request types point at a single household.”
 
 **Where:** MyNorfolk 311 requests; MyNorfolk 311 requests (nbyu-xjez); citywide.
 
 **Questions these records can’t answer, or answer only in part**
 
 - How many tree requests reached MyNorfolk 311 in my ward last year? (can’t answer)  
-  I can't answer this: I don't query MyNorfolk 311 requests for open-ended questions, by Siren's rule as read on 2026-12-08.
+  I can't answer this: I don't query MyNorfolk 311 requests for open-ended questions, by Siren's rule as read on 2026-12-15.
 
 **What would close it**
 
@@ -29,16 +29,16 @@ I don't query MyNorfolk 311 requests (nbyu-xjez) for open-ended questions. Siren
 
 ## Agenda items with no street address in their titles
 
-`norfolk.legislation.no-address` · Partial coverage (in the records I read) · state: open · measured 2026-12-08
+`norfolk.legislation.no-address` · Partial coverage (in the records I read) · state: open · measured 2026-12-15
 
-I found no street address in the titles of 709 of 1,489 agenda items (48%) in Siren's agenda index (built 2026-12-07, meetings 2023-07-11 through 2026-11-19), so I can't match them to a block.
+I found no street address in the titles of 709 of 1,489 agenda items (48%) in Siren's agenda index (built 2026-12-15, meetings 2023-07-11 through 2026-11-19), so I can't match them to a block.
 
 **Where:** agenda items in public meetings; Siren's agenda index; citywide; meetings.date 2023-07-11 through 2026-11-19.
 
 **Questions these records can’t answer, or answer only in part**
 
 - Did the Council act on anything that affects my block? (only in part)  
-  With Siren's agenda index (norfolk-legislation) I can answer this only in part: I found no street address in the titles of 709 of 1,489 agenda items (48%) in the index built 2026-12-07, measured 2026-12-08, so I can't match them to a block.
+  With Siren's agenda index (norfolk-legislation) I can answer this only in part: I found no street address in the titles of 709 of 1,489 agenda items (48%) in the index built 2026-12-15, measured 2026-12-15, so I can't match them to a block.
 
 **What would close it**
 
@@ -93,42 +93,6 @@ I found 6,904 of 94,009 city trees (7%) with neither a trunk-size range nor a tr
 
 </details>
 
-## Survey date stated by the City Tree Inventory
-
-`norfolk.tree-inventory.survey-date` · Survey date stated by the source · state: open · measured 2026-12-08
-
-The City Tree Inventory's own description (cmvv-agyb), as I read it on 2026-12-08, says: “The original inventory of these trees was conducted in the late 1990s/early 2000s by the Norfolk Master Gardeners. No official re-inventory has been conducted since then by City officials or ISA Certified Arborists, however, tree records in this dataset have been and are being updated over time by City Staff.” I found no column dating when each tree's record was surveyed or updated among its 13 data columns, as I read them on 2026-12-08.
-
-**Where:** city-managed trees; City Tree Inventory (cmvv-agyb); citywide.
-
-**Questions these records can’t answer, or answer only in part**
-
-- How many street trees does Norfolk have now? (only in part)  
-  With the City Tree Inventory (cmvv-agyb) I can answer this only in part: I found no column dating when each tree's record was surveyed or updated among its 13 data columns, measured 2026-12-08, so I can count its records but not date them.
-- How current is the City's record of the trees on my block? (only in part)  
-  With the City Tree Inventory (cmvv-agyb) I can answer this only in part: I found no column dating when each tree's record was surveyed or updated among its 13 data columns, measured 2026-12-08, so I can count its records but not date them.
-
-**What would close it**
-
-- meeting question: Does the City plan a re-inventory of its street trees?
-
-## Utility line clearance in the sources checked
-
-`norfolk.utility.line-clearance` · I found no records (sources checked) · state: open · measured 2026-12-08
-
-I found 0 datasets in Norfolk's open data catalog for the search “line clearance”, and 4 for “Dominion”, all open to Siren: Streetlights and Outages Reports, Municipal Building Energy Use, Address Information, Street Light Outages (searched 2026-12-08). I found 18 problem descriptions on Forestry work orders in the City's Work Orders records (qzfe-wj25), none matching “utility”, “power line”, “line clearance” or “Dominion”, as I read them on 2026-12-08. Dominion Energy's page says: “Nearly all of our neighborhood power lines are cleared on a four year cycle” (quote checked 2026-11-09).
-
-**Where:** tree work near utility lines; data.norfolk.gov, Work Orders (qzfe-wj25); citywide.
-
-**Questions these records can’t answer, or answer only in part**
-
-- Which tree work near me was utility line clearance? (can’t answer)  
-  I found no column for utility line clearance in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-08, so I can't answer this from them.
-
-**What would close it**
-
-- meeting question: Does the City keep a record of utility line-clearance tree work on City streets, and where can residents read it? (City only)
-
 ## Removal orders created on or after their end date
 
 `norfolk.work-orders.created-on-or-after-end` · Created on or after its end date · state: open · measured 2026-12-08
@@ -171,32 +135,6 @@ I found no column naming a requester or approver of a work order among the 32 co
 
 - meeting question: Which City office approves street-tree removals, and on what criteria?
 - foia draft: Records-request draft: waits for a records_to_request entry for removal policy, criteria, the approving position and counts by request source with names left out, added to data/cases/norfolk-trees.json by case-file PR.
-
-## No field linking a work order to a contract
-
-`norfolk.work-orders.no-contract-link` · Absent or empty field (in the records I read) · state: open · measured 2026-12-08
-
-I found no column linking a work order to a contract or invoice among the 32 columns of the City's Work Orders records (qzfe-wj25), as I read them on 2026-12-08. I found a contractor cost above zero on 580 of 2,428 of its Forestry removal work orders with status “Complete” (24%), as I read them on 2026-12-08. The City's FY2024 adopted budget says: “Technical adjustment to support a $250,000 contractual increase in expenses and increased utilization of the city's tree care maintenance contract. The contract is used to remove decaying or diseased trees throughout the city.” (quote checked 2026-11-09).
-
-**Where:** Forestry removal work orders; Work Orders (qzfe-wj25); status as recorded: Complete; citywide.
-
-**Questions these records can’t answer, or answer only in part**
-
-- Does every contracted tree removal have a work order in these records? (can’t answer)  
-  I found no column linking a work order to a contract or invoice in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-08, so I can't answer this from them.
-- How many trees did City contractors remove last year? (only in part)  
-  With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found a contractor cost above zero on 580 of 2,428 Forestry removal work orders with status “Complete” (24%), measured 2026-12-08, which counts orders, not trees.
-
-**What would close it**
-
-- foia draft: All tree-care contracts and invoices from FY2020 to now, with trees pruned, removed and stump-ground per invoice.
-- dataset proposal: Mark on each work order whether a City crew or a contractor did the work.
-
-<details><summary>How this was measured</summary>
-
-- `SELECT status_code, status_description, count(*) AS whole, sum(case(street IS NULL,1,true,0)) AS no_street, sum(case(contractor_cost > 0,1,true,0)) AS cc, sum(case(end_date IS NOT NULL,1,true,0)) AS has_end WHERE area = 'Forestry' AND primary_task_description = 'Removal' GROUP BY status_code, status_description ORDER BY status_code, status_description LIMIT 100` on qzfe-wj25, read 2026-12-08T22:00:50.911Z ([run it yourself](https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20status_code%2C%20status_description%2C%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_street%2C%20sum(case(contractor_cost%20%3E%200%2C1%2Ctrue%2C0))%20AS%20cc%2C%20sum(case(end_date%20IS%20NOT%20NULL%2C1%2Ctrue%2C0))%20AS%20has_end%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20GROUP%20BY%20status_code%2C%20status_description%20ORDER%20BY%20status_code%2C%20status_description%20LIMIT%20100))
-
-</details>
 
 ## No field for notice to residents
 
@@ -299,6 +237,12 @@ I found 587 of 2,428 Forestry removal work orders with status “Complete” (24
 - `SELECT count(*) AS whole, sum(case(street IS NULL,1,true,0)) AS part, sum(case(street IS NULL AND ward IS NULL AND civic_league IS NULL,1,true,0)) AS no_loc WHERE area = 'Forestry' AND primary_task_description = 'Removal' AND status_code = 999 AND created_datetime >= '2025-12-08T00:00:00' LIMIT 100` on qzfe-wj25, read 2026-12-08T22:00:51.385Z ([run it yourself](https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20part%2C%20sum(case(street%20IS%20NULL%20AND%20ward%20IS%20NULL%20AND%20civic_league%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_loc%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20AND%20status_code%20%3D%20999%20AND%20created_datetime%20%3E%3D%20'2025-12-08T00%3A00%3A00'%20LIMIT%20100))
 
 </details>
+
+## Off the board today
+
+- `norfolk.tree-inventory.survey-date` (evidence_unverified): Finding norfolk-trees#no-citywide-assessment was last checked 2026-11-09, more than 30 days ago.
+- `norfolk.utility.line-clearance` (evidence_unverified): Finding norfolk-trees#dominion was last checked 2026-11-09, more than 30 days ago.
+- `norfolk.work-orders.no-contract-link` (evidence_unverified): Finding norfolk-trees#contract-removal was last checked 2026-11-09, more than 30 days ago.
 
 ## Retired ids
 

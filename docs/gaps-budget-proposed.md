@@ -186,48 +186,7 @@ The line “Other Contractual Services” records an amount and a budget for a u
 
 ## Street-tree pruning in the performance measures checked
 
-`norfolk.budget.no-pruning-measure` · proposed · kind `no_records` (I found no records (sources checked)) · topic: budget · state if approved: open · measured 2026-12-08
-
-**Statement**
-
-Of 361 measures in the City's Performance Measures records (7jsp-eyjg), I found none with a description naming pruning or trimming, as I read them on 2026-12-08. Under the program “Park and Forestry Operations” I found 2 measures, “Number of Park Ranger incident responses” and “Number of trees planted”, as I read them on 2026-12-08. I found 1 dataset in Norfolk's open data catalog for the search “pruning”, open to Siren: Work Orders, and 9 datasets for “performance”, 7 open to Siren: Performance Measures, Plan Reviews, Inspections, Permits - Right of Way, Work Orders, Storm Water Asset Inspections, Better Buildings Challenge Properties (searched 2026-12-08). The City's FY2024 adopted budget says: “Percent of street tree pruning requests fulfilled” (quote checked 2026-11-09). I found the task “Pruning” on 3,379 Forestry work orders in the City's Work Orders records (qzfe-wj25), 2,758 of them with status “Complete”, as I read them on 2026-12-08.
-
-**Short:** Of 361 measures in the City's Performance Measures, I found none naming pruning or trimming, measured 2026-12-08.
-
-**Shape**
-
-- where: performance measures; Performance Measures (7jsp-eyjg), Work Orders (qzfe-wj25), data.norfolk.gov; citywide
-- part 0 of 361 (0%), read 2026-12-08T22:01:03.145Z
-- values of 7jsp-eyjg.measure_description: 2; none matched, read 2026-12-08T22:01:03.256Z
-- catalog search “pruning”: 1 (Work Orders, qzfe-wj25), read 2026-12-08T22:01:03.386Z
-- catalog search “performance”: 9 (Performance Measures, 7jsp-eyjg; Plan Reviews, dhk3-hr4y; Inspections, ihzr-5x5n; Permits - Right of Way, mi4h-8pn3; Work Orders, qzfe-wj25; Storm Water Asset Inspections, uvc6-r75u; Better Buildings Challenge Properties, ykcq-76im), read 2026-12-08T22:01:03.478Z
-
-**Questions it leaves unanswered, with consequence lines**
-
-- What share of street-tree pruning requests does the City fulfill each year? (only in part; half-answered by qzfe-wj25.primary_task_description, qzfe-wj25.status_description)  
-  With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found the task “Pruning” on 3,379 Forestry work orders, 2,758 of them with status “Complete”, measured 2026-12-08, which counts work orders and their status as the City records it, not requests, and I found no pruning measure in the Performance Measures records.
-
-**Proposed actions**
-
-- `a-budget-proposal-pruning-measure` dataset proposal: Add street-tree pruning requests received and fulfilled to the Performance Measures dataset, with a value for each year.
-- `a-budget-meeting-pruning-measure` meeting question: Does the City track the share of street-tree pruning requests it fulfills each year, and where can residents read it? (ask: City Clerk (to speak at Council))
-
-**Why it is a gap, not a finding or a complaint**
-
-The City’s FY2024 adopted budget names a measure for street-tree pruning requests fulfilled, by the quote the case file checked. I found no pruning or trimming measure in the open Performance Measures records, and the catalog searches I ran name no other measures dataset, so the question stays open in these records. The entry reports what the dataset holds, and claims nothing about the City’s pruning work or about why a measure is published or left out.
-
-**Reviewer context (not evidence on the board):** The request cited the FY2024 book’s pruning percentages and target from the case file. That finding’s checked quote holds only the measure’s name, “Percent of street tree pruning requests fulfilled”, so only the name enters this entry, and the percentages and the target stay out. The case file’s measure-dropped finding is unverified, so it is not cited. The trees-planted measure, with its empty year columns, is its own proposed entry.
-
-<details><summary>Evidence</summary>
-
-- query on 7jsp-eyjg, read 2026-12-08T22:01:03.145Z (trace step 32): `SELECT count(*) AS whole, sum(case(upper(measure_description) like '%PRUN%',1,true,0)) AS prune, sum(case(upper(measure_description) like '%TRIM%',1,true,0)) AS trim WHERE measure_id IS NOT NULL LIMIT 100` → `[{"whole":"361","prune":"0","trim":"0"}]` ([run it](https://data.norfolk.gov/resource/7jsp-eyjg.json?$query=SELECT%20count(*)%20AS%20whole%2C%20sum(case(upper(measure_description)%20like%20'%25PRUN%25'%2C1%2Ctrue%2C0))%20AS%20prune%2C%20sum(case(upper(measure_description)%20like%20'%25TRIM%25'%2C1%2Ctrue%2C0))%20AS%20trim%20WHERE%20measure_id%20IS%20NOT%20NULL%20LIMIT%20100))
-- values of 7jsp-eyjg.measure_description, read 2026-12-08T22:01:03.256Z (trace step 33), pattern /prun|trim/i: “Number of Park Ranger incident responses”, “Number of trees planted”; matched none
-- catalog search “pruning”, read 2026-12-08T22:01:03.386Z (trace step 34): 1 (0 excluded), open to Siren: Work Orders (qzfe-wj25)
-- catalog search “performance”, read 2026-12-08T22:01:03.478Z (trace step 35): 9 (0 excluded), open to Siren: Performance Measures (7jsp-eyjg), Plan Reviews (dhk3-hr4y), Inspections (ihzr-5x5n), Permits - Right of Way (mi4h-8pn3), Work Orders (qzfe-wj25), Storm Water Asset Inspections (uvc6-r75u), Better Buildings Challenge Properties (ykcq-76im)
-- query on qzfe-wj25, read 2026-12-08T22:01:03.752Z (trace step 37): `SELECT status_code, status_description, count(*) AS whole WHERE area = 'Forestry' AND primary_task_description = 'Pruning' GROUP BY status_code, status_description ORDER BY status_code, status_description LIMIT 100` → `[{"status_code":"2","status_description":"New Work Order","whole":"561"},{"status_code":"4","status_description":"On-Going","whole":"15"},{"status_code":"940","status_description":"Delete WO","whole":"9"},{"status_code":"951","status_description":"WO Cancelled","whole":"10"},{"status_code":"953","status_description":"No Problem Found","whole":"1"},{"status_code":"956","status_description":"Non-Asset Work Complete","whole":"11"},{"status_code":"957","status_description":"Duplicate Work Order","whole":"14"},{"status_code":"999","status_description":"Complete","whole":"2758"}]` ([run it](https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20status_code%2C%20status_description%2C%20count(*)%20AS%20whole%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Pruning'%20GROUP%20BY%20status_code%2C%20status_description%20ORDER%20BY%20status_code%2C%20status_description%20LIMIT%20100))
-- finding norfolk-trees#pruning-requests-fulfilled, quote “Percent of street tree pruning requests fulfilled”, checked 2026-11-09 ([source](https://www.norfolk.gov/DocumentCenter/View/78214/10-Department-Budgets))
-
-</details>
+`norfolk.budget.no-pruning-measure` · proposed · not measured today (evidence_unverified): Finding norfolk-trees#pruning-requests-fulfilled was last checked 2026-11-09, more than 30 days ago.
 
 ## Trees-planted measure with empty year columns (Performance Measures)
 
@@ -355,7 +314,7 @@ Setting a program’s revenue against its cost from these records takes the same
 
 **Statement**
 
-The Annual Expenditures description (mdwe-dquf), as I read it on 2026-12-08, says: “The data also contains current budget information. Current budget reflects budget transfers and amendments during the fiscal year that have transpired since City Council adopted the budget prior to the beginning of the current fiscal year.” Its description of current_expense_budget, in its words: “Total annual budgeted expenditures for this department/fund/unit/object line”. I found no column for an adopted operating budget amount, an amendment or transfer, or a date it took effect in any of the 8 budget datasets I read (mdwe-dquf, id3i-2az4, 7jsp-eyjg, 6tqj-4az3, dpv9-3yq2, 6njp-hen5, jbfz-2t3g, fumf-ph9r), as I read them on 2026-12-08. I found 3 more columns matching it that a reviewer cleared as holding something else (7jsp-eyjg fy_2027_adopted, 6njp-hen5 adopted_amount_fy_25, 6njp-hen5 adopted_amount_fy_25_fy_29), each with its reason in the record, as I read them on 2026-12-08. I found 235 of 1,489 agenda items in Siren's agenda index (built 2026-12-07) with titles amending an annual appropriations ordinance or annual budget, at meetings 2023-07-11 through 2026-11-10, counted 2026-12-08.
+The Annual Expenditures description (mdwe-dquf), as I read it on 2026-12-08, says: “The data also contains current budget information. Current budget reflects budget transfers and amendments during the fiscal year that have transpired since City Council adopted the budget prior to the beginning of the current fiscal year.” Its description of current_expense_budget, in its words: “Total annual budgeted expenditures for this department/fund/unit/object line”. I found no column for an adopted operating budget amount, an amendment or transfer, or a date it took effect in any of the 8 budget datasets I read (mdwe-dquf, id3i-2az4, 7jsp-eyjg, 6tqj-4az3, dpv9-3yq2, 6njp-hen5, jbfz-2t3g, fumf-ph9r), as I read them on 2026-12-08. I found 3 more columns matching it that a reviewer cleared as holding something else (7jsp-eyjg fy_2027_adopted, 6njp-hen5 adopted_amount_fy_25, 6njp-hen5 adopted_amount_fy_25_fy_29), each with its reason in the record, as I read them on 2026-12-08. I found 235 of 1,489 agenda items in Siren's agenda index (built 2026-12-15) with titles amending an annual appropriations ordinance or annual budget, at meetings 2023-07-11 through 2026-11-10, counted 2026-12-15.
 
 **Short:** I found no column for an adopted operating budget amount or an amendment date in any of the 8 budget datasets I read, measured 2026-12-08.
 
@@ -371,7 +330,7 @@ The Annual Expenditures description (mdwe-dquf), as I read it on 2026-12-08, say
 - What operating budget did the City Council adopt for a department, before any amendments this year? (can’t answer)  
   I found no column for an adopted operating budget amount, an amendment or transfer, or a date it took effect in any of the 8 budget datasets I read (mdwe-dquf, id3i-2az4, 7jsp-eyjg, 6tqj-4az3, dpv9-3yq2, 6njp-hen5, jbfz-2t3g, fumf-ph9r), measured 2026-12-08, so I can't answer this from them.
 - When during the year was a department's budget changed, and by how much? (only in part; half-answered by norfolk-legislation.text)  
-  With Siren's agenda index (norfolk-legislation) I can answer this only in part: I found 235 agenda items with titles amending an annual appropriations ordinance or annual budget, at meetings 2023-07-11 through 2026-11-10, in the index built 2026-12-07, measured 2026-12-08, which gives each ordinance's meeting date, not each budget line's change, and I found no column for an amendment or its date among the 8 columns of the City's Annual Expenditures records (mdwe-dquf), measured 2026-12-08.
+  With Siren's agenda index (norfolk-legislation) I can answer this only in part: I found 235 agenda items with titles amending an annual appropriations ordinance or annual budget, at meetings 2023-07-11 through 2026-11-10, in the index built 2026-12-15, measured 2026-12-15, which gives each ordinance's meeting date, not each budget line's change, and I found no column for an amendment or its date among the 8 columns of the City's Annual Expenditures records (mdwe-dquf), measured 2026-12-08.
 
 **Proposed actions**
 
@@ -396,9 +355,13 @@ The dataset’s own description says its budget figure reflects transfers and am
 - metadata of 6njp-hen5, read 2026-12-08T22:01:02.143Z (trace step 24): 11 columns
 - metadata of jbfz-2t3g, read 2026-12-08T22:01:02.402Z (trace step 25): 11 columns
 - metadata of fumf-ph9r, read 2026-12-08T22:01:02.531Z (trace step 26): 13 columns
-- count over data/norfolk-legislation.json, built 2026-12-07T22:53:34.012Z: 235 of 1,489 items
+- count over data/norfolk-legislation.json, built 2026-12-15T06:36:00.615Z: 235 of 1,489 items
 
 </details>
+
+## Not measured today
+
+- `norfolk.budget.no-pruning-measure` (evidence_unverified): Finding norfolk-trees#pruning-requests-fulfilled was last checked 2026-11-09, more than 30 days ago.
 
 ## Upcoming meetings, for the meeting questions
 
