@@ -293,14 +293,14 @@ test('case_file serves a record with no address, including the rules', async () 
 
 import { judge, STALE_DAYS } from '../scripts/verify-cases.js';
 
-test('the case verifier fails on a missing quote, and on a source unreachable too long', () => {
+test('the case verifier fails on a missing quote; a source unreachable too long is stale, not a failure', () => {
   const now = Date.parse('2026-11-04T12:00:00Z');
   assert.equal(judge({ found: true }), 'ok');
   assert.equal(judge({ found: false }), 'fail');
   assert.equal(judge({ found: true, absentOk: false }), 'fail');
   assert.equal(judge({ unreachable: true, checked: '2026-11-01', now }), 'warn', 'blocked from here, verified recently');
-  assert.equal(judge({ unreachable: true, checked: '2026-09-01', now }), 'fail', `over ${STALE_DAYS} days`);
-  assert.equal(judge({ unreachable: true, now }), 'fail', 'never verified');
+  assert.equal(judge({ unreachable: true, checked: '2026-09-01', now }), 'stale', `over ${STALE_DAYS} days: reported, not failing the run`);
+  assert.equal(judge({ unreachable: true, now }), 'fail', 'never verified: a new finding can\'t ship unproven');
 });
 
 // Fakes shaped like the live identify answers on 2026-11-07 (1300 Colley Ave).
