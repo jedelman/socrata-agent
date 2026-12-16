@@ -12,7 +12,11 @@ import { fakeD1 } from './fake-d1.js';
 export const ORIGIN = 'https://ask-siren.jason-edelman.org';
 export const NOW = Date.parse('2026-11-10T15:00:00Z');
 export const INVITE_HASH = 'a'.repeat(64);
-export const INVITE_COOKIE = `__Host-siren_invite=${await signSession(SECRET, INVITE_HASH, NOW)}`;
+// Signed at the real time, not NOW: the Worker checks a cookie's 30-day expiry
+// against the real clock (currentInvite), so a cookie signed at the world's
+// fixed NOW stopped working on 2026-12-10 and every public-ask test got the
+// invite gate's 401. The rest of the world keeps NOW.
+export const INVITE_COOKIE = `__Host-siren_invite=${await signSession(SECRET, INVITE_HASH, Date.now())}`;
 export const OTHER = 'did:plc:cccccccccccccccccccccccc';
 
 export function world({ env: over = {}, now = NOW } = {}) {
