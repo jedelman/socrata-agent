@@ -303,7 +303,11 @@ test('budget_for: a department miss also offers units, and the guidance names co
   assert.match(siren.prompt, /compare departments/);
 });
 
-test('budget_for whole City: where the gap sits, matching budgets, and the fiscal-year naming rule', async () => {
+test('budget_for whole City: where the gap sits, matching budgets, and the fiscal-year naming rule', async (t) => {
+  // budget_for reads today to know which fiscal year is in progress; the
+  // fixtures hold FY2025 to FY2027, so the test runs in FY2027 (from July
+  // 2027 the real date would make FY2027 a closed year and fail it).
+  t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2026-11-20T12:00:00Z') });
   const { result } = await run(budgetFor, {});
   const notes = result.about_the_data.join('\n');
   assert.match(notes, /Citywide, FY2025 budgeted spending exceeds actual spending by \$502\.3M, net\. By department, Norfolk Public Schools \(1 line\) is \$271\.1M below its budget \(54% of the net gap\)\. The dataset doesn't explain the gap\./);
