@@ -28,8 +28,16 @@
 //   warn  the live page changed or vanished but the snapshot holds the quote
 //         (served as "as archived"); or unreachable with no snapshot, verified
 //         within STALE_DAYS
-//   fail  the quote is gone everywhere we can see, or it's been unreachable and
-//         unproven for longer than STALE_DAYS
+//   stale unreachable from here (blocked, timed out, a server error) with no
+//         snapshot, last verified more than STALE_DAYS ago. Reported (and, on
+//         GitHub's runners, annotated as a warning), but it doesn't fail the run:
+//         the page turned this runner away, which doesn't show the quote is
+//         gone, and one such source shouldn't stop every other check (Jason,
+//         2026-12-16, after a blocked PDF failed the 2026-12-10 run). Siren
+//         keeps serving the finding with the date it was last checked.
+//   fail  the quote is gone everywhere we can see (missing from a page that
+//         loaded, or the page is gone with no snapshot), or an unreachable
+//         source was never verified at all
 // A finding that says something is absent (`absent`) is only checked live: an
 // old snapshot can't show that a thing is still missing.
 //
@@ -111,11 +119,11 @@ export function quoteSelector(text, quote, context = 40) {
 export class Unreachable extends Error {}
 export class Gone extends Error {}
 
-/** What to do with one finding's check: 'ok', 'warn' or 'fail'. */
+/** What to do with one finding's check: 'ok', 'warn', 'stale' or 'fail'. */
 export function judge({ found, absentOk = true, unreachable = false, checked, now = Date.now() }) {
   if (unreachable) {
-    const age = checked ? (now - Date.parse(checked)) / 864e5 : Infinity;
-    return age <= STALE_DAYS ? 'warn' : 'fail';
+    if (!checked) return 'fail';
+    return (now - Date.parse(checked)) / 864e5 <= STALE_DAYS ? 'warn' : 'stale';
   }
   return found && absentOk ? 'ok' : 'fail';
 }
@@ -244,8 +252,12 @@ export async function checkFinding(f, { net, workDir, today, archiveMode = false
       notes,
     };
   }
-  if (liveError instanceof Unreachable && judge({ unreachable: true, checked: f.checked, now }) === 'warn') {
+  const verdict = liveError instanceof Unreachable ? judge({ unreachable: true, checked: f.checked, now }) : 'fail';
+  if (verdict === 'warn') {
     return { outcome: 'warn', via: 'none', message: `unreachable from here (${liveError.message}); last verified ${f.checked}, within ${STALE_DAYS} days`, patch: null, notes };
+  }
+  if (verdict === 'stale') {
+    return { outcome: 'stale', via: 'none', message: `unreachable from here (${liveError.message}) and no snapshot holds the quote; last verified ${f.checked}, over ${STALE_DAYS} days ago. Served with that date; archive it or find another copy`, patch: null, notes };
   }
   return {
     outcome: 'fail', via: 'none',
@@ -341,6 +353,7 @@ if (main) {
   const net = { live, archive: { lookup: guard(wayback.lookup), raw: guard(wayback.raw), ...(noSave ? {} : { save: saveGuarded }) } };
   let failed = 0;
   let warned = 0;
+  const stale = [];
   let archived = 0;
   for (const file of readdirSync(dir).filter((x) => x.endsWith('.json'))) {
     const path = new URL(file, dir);
@@ -352,11 +365,12 @@ if (main) {
         continue;
       }
       const r = await checkFinding(f, { net, workDir, today, archiveMode });
-      const mark = { ok: 'ok', warn: '??', fail: 'XX' }[r.outcome];
+      const mark = { ok: 'ok', warn: '??', stale: '!!', fail: 'XX' }[r.outcome];
       console.log(`  ${mark} ${f.id}${r.message === 'ok' ? '' : `: ${r.message}`}${r.via === 'archive' && r.outcome === 'ok' ? ' [via archive]' : ''}${r.notes.length ? `  (${[...new Set(r.notes)].join('; ')})` : ''}`);
       if (r.patch?.source?.archive || r.via === 'archive') archived++;
       if (r.outcome === 'fail') failed++;
       if (r.outcome === 'warn') warned++;
+      if (r.outcome === 'stale') stale.push(`${doc.id}#${f.id}: ${r.message}`);
       if (write && r.patch) Object.assign(f, r.patch);
     }
     if (write) writeFileSync(path, `${JSON.stringify(doc, null, 2)}\n`);
@@ -366,5 +380,10 @@ if (main) {
   if (archiveDown) console.log(`\nThe Wayback Machine was unreachable from here (${archiveDown}). Archive steps were skipped; nothing failed because of it.`);
   const note = warned ? ` ${warned} finding(s) need a look (see ??).` : '';
   console.log(failed ? `\n${failed} finding(s) failed.${note}` : `\nAll quotes found.${note}`);
+  // Unreachable and past the 30 days: said loudly, never failing the run.
+  if (stale.length) {
+    console.log(`\n${stale.length} finding(s) couldn't be re-checked from here and are over ${STALE_DAYS} days old (see !!). They don't fail the run; Siren serves them with their last-checked date.`);
+    if (process.env.GITHUB_ACTIONS) for (const s of stale) console.log(`::warning title=Case source unreachable::${s.replace(/\r?\n/g, ' ')}`);
+  }
   process.exit(failed ? 1 : 0);
 }

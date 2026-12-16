@@ -88,12 +88,19 @@ test('the source is gone but a snapshot holds the quote: warn; with no snapshot:
   assert.equal(lost.outcome, 'fail');
 });
 
-test('no archive from here: the 30-day rule still applies, and a down archive is noted, not fatal', async () => {
+test('no archive from here: past 30 days an unreachable source is stale (reported, not fatal), and a down archive is noted', async () => {
   const recent = await checkFinding(finding(), { net: fakeNet({ live: new Unreachable('fetch failed'), archiveDown: true }), workDir: '/tmp', today, now });
   assert.equal(recent.outcome, 'warn');
   assert.ok(recent.notes.some((n) => /archive/.test(n)));
   const old = await checkFinding(finding({ checked: '2026-08-01' }), { net: fakeNet({ live: new Unreachable('fetch failed'), archiveDown: true }), workDir: '/tmp', today, now });
-  assert.equal(old.outcome, 'fail');
+  assert.equal(old.outcome, 'stale');
+  assert.match(old.message, /last verified 2026-08-01, over 30 days ago/);
+  assert.equal(old.patch, null, 'its checked date is not renewed');
+  // A page that's gone, or a quote missing from a page that loaded, still fails.
+  const gone = await checkFinding(finding({ checked: '2026-08-01' }), { net: fakeNet({ live: new Gone('HTTP 404'), archiveDown: true }), workDir: '/tmp', today, now });
+  assert.equal(gone.outcome, 'fail');
+  const never = await checkFinding(finding({ checked: undefined }), { net: fakeNet({ live: new Unreachable('fetch failed'), archiveDown: true }), workDir: '/tmp', today, now });
+  assert.equal(never.outcome, 'fail', 'never verified');
 });
 
 test('a finding about something absent is never proven from an old snapshot', async () => {
