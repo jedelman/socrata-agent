@@ -1,0 +1,694 @@
+{
+  "id": "norfolk-housing-authority-troubled",
+  "title": "Why did HUD label Norfolk's housing authority (NRHA) \"troubled\", what happens next, and who decides?",
+  "summary": "As of December 17, 2026: HUD labeled the Norfolk Redevelopment and Housing Authority (NRHA) a \"troubled\" public housing agency in November 2026 (WHRO), after a Public Housing Assessment System (PHAS) score of 57 out of 100 for the fiscal year ending June 2024 (below 60 is troubled under HUD's rule; NRHA's 2023 score was 73). WHRO reports the cause as mainly low occupancy (90.5% in the assessed year, 87% as of November 2026), with 8 of 25 for management operations and barely passing marks in physical condition and the capital fund; more than 200 of Young Terrace's 746 units are vacant. On December 10, 2026 NRHA's board approved a recovery plan (vacancies, leasing, modernization, repositioning), which its interim director said would restore standard status within two years; NRHA says it lacks the money to renovate all vacant units. HUD's rules require a binding agreement with HUD, half the needed improvement by the assessment a year on and a score of at least 60 by the one two years on; otherwise HUD must declare substantial default and seek a receiver or take possession. Who decides: HUD sets and enforces the recovery terms; NRHA's Board of Commissioners runs the authority; Norfolk City Council appoints the commissioners and may remove one for cause after charges and a hearing (Code of Virginia §§ 36-11, 36-17). NRHA's FY2025 audit drew a qualified opinion and reported a material weakness in financial reporting and significant deficiencies in tenant eligibility files and procurement. Reported but not yet on a Council agenda: a Council briefing by NRHA (WHRO, Dec. 16) and City guiding principles for Council and NRHA's board in January (WHRO, Dec. 2). Redevelopment of Young Terrace and Calvert Square is its own question.",
+  "steward": "Jason Edelman (Siren operator)",
+  "license": "CC-BY-4.0",
+  "reviewed": "2026-12-17",
+  "findings": [
+    {
+      "id": "hud-troubled-november",
+      "stance": "confirms",
+      "claim": "WHRO reported (December 16, 2026) that HUD labeled NRHA \"troubled\" in November 2026, largely because of its poor occupancy rate.",
+      "source": {
+        "title": "WHRO, Dec. 16, 2026: Norfolk council members want to look at housing authority's board, finances as problems pile up",
+        "url": "https://www.whro.org/local-government/2026-12-16/norfolk-council-members-want-to-look-at-housing-authoritys-board-finances-as-problems-pile-up"
+      },
+      "quote": "labeling the authority as \"troubled\" in November, largely because of its poor occupancy rate",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidafok5srn65y6ejtioqr5g7qingte6avxsc5opsegmxjuohdsm3e",
+        "bytes": 184227,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "labeling the authority as \"troubled\" in November, largely because of its poor occupancy rate",
+        "prefix": "of Housing and Urban Development ",
+        "suffix": ". HUD made its assessment after"
+      }
+    },
+    {
+      "id": "phas-score-57",
+      "stance": "confirms",
+      "claim": "WHRO reported (December 10, 2026) that NRHA's PHAS score was 57, largely because of poor occupancy, with barely passing marks in physical condition and the capital fund.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "NRHA scored 57, largely because of its poor occupancy rate, although it also scored barely passing marks in physical condition and its capital fund.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "NRHA scored 57, largely because of its poor occupancy rate, although it also scored barely passing marks in physical condition and its capital fund.",
+        "prefix": "A score below 60 is labeled troubled. ",
+        "suffix": " HUD made its assessment reviewing the"
+      }
+    },
+    {
+      "id": "management-score-8",
+      "stance": "confirms",
+      "claim": "WHRO reported that NRHA scored 8 of 25 for management operations, where 15 passes.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "In the HUD assessment, NRHA scored 8 out of a possible 25 for management operations. A passing score in that category is 15.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "In the HUD assessment, NRHA scored 8 out of a possible 25 for management operations. A passing score in that category is 15.",
+        "prefix": "rates and capital fund utilization. ",
+        "suffix": " For physical condition of its housing,"
+      }
+    },
+    {
+      "id": "assessed-year-2024",
+      "stance": "context",
+      "claim": "WHRO reported that HUD's assessment covered the fiscal year ending June 2024, when occupancy was 90.5%, and that occupancy has declined since.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "HUD made its assessment reviewing the fiscal year ending June 2024 when the occupancy rate of NRHA housing was 90.5%, and it’s only declined since then.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "HUD made its assessment reviewing the fiscal year ending June 2024 when the occupancy rate of NRHA housing was 90.5%, and it’s only declined since then.",
+        "prefix": "condition and its capital fund. ",
+        "suffix": " HUD has a target vacancy rate of 96%,"
+      }
+    },
+    {
+      "id": "occupancy-87-percent",
+      "stance": "confirms",
+      "claim": "WHRO reported NRHA's overall occupancy at 87% as of November 2026.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "at 87% as of last month",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "at 87% as of last month",
+        "prefix": "occupancy rate is far below that, ",
+        "suffix": ". The rate has been falling since"
+      }
+    },
+    {
+      "id": "score-drop-from-2023",
+      "stance": "context",
+      "claim": "WHRO reported NRHA's previous HUD score, in 2023, was 73, so the score fell 16 points.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "The authority's previous score by HUD in 2023 was a total of 73, a 16-point drop.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The authority's previous score by HUD in 2023 was a total of 73, a 16-point drop.",
+        "prefix": "25 out of 40, one point above passing. ",
+        "suffix": " Via HUD A screenshot of HUD's"
+      }
+    },
+    {
+      "id": "young-terrace-vacant-units",
+      "stance": "confirms",
+      "claim": "WHRO reported that more than 200 of Young Terrace's 746 units are vacant.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "More than 200 of the 746 barracks-like brick units in Young Terrace, which date to 1953, are vacant.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "More than 200 of the 746 barracks-like brick units in Young Terrace, which date to 1953, are vacant.",
+        "prefix": "and have prompted tenant lawsuits. ",
+        "suffix": " NRHA is in a bind, claiming it doesn't"
+      }
+    },
+    {
+      "id": "plan-focus",
+      "stance": "who_decides",
+      "claim": "WHRO reported that NRHA's interim executive director told the board the plan addresses vacancies, leasing, modernization and repositioning of physically obsolete properties.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "The plan focuses on addressing unit vacancies, leasing, the need for modernization and repositioning options for properties deemed physically obsolete, where rehabilitation is no longer cost-effective using just capital funds",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The plan focuses on addressing unit vacancies, leasing, the need for modernization and repositioning options for properties deemed physically obsolete, where rehabilitation is no longer cost-effective using just capital funds",
+        "prefix": "performer status within two years. \"",
+        "suffix": ",\" he said. The plan includes new"
+      }
+    },
+    {
+      "id": "plan-two-year-goal",
+      "stance": "context",
+      "claim": "WHRO reported that NRHA's interim executive director told the board the plan would return NRHA to standard performer status within two years.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "the plan would return NRHA to standard performer status within two years",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the plan would return NRHA to standard performer status within two years",
+        "prefix": "executive director, told the board ",
+        "suffix": ". \"The plan focuses on addressing unit"
+      }
+    },
+    {
+      "id": "board-approved-plan",
+      "stance": "confirms",
+      "claim": "WHRO reported on December 10, 2026 that NRHA's board approved the recovery plan.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "The board approved the plan without comment.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The board approved the plan without comment.",
+        "prefix": "but we owe it to our residents.\" ",
+        "suffix": " The vast majority of the roughly 255"
+      }
+    },
+    {
+      "id": "funding-shortfall",
+      "stance": "weakens",
+      "claim": "WHRO reported that NRHA says it lacks the funding to renovate all its vacant units, which leaves part of the recovery uncertain.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "NRHA is in a bind, claiming it doesn’t have the funding to renovate all its vacant units.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "NRHA is in a bind, claiming it doesn’t have the funding to renovate all its vacant units.",
+        "prefix": "which date to 1953, are vacant. ",
+        "suffix": " NRHA officials have said repairing"
+      }
+    },
+    {
+      "id": "takeover-possible",
+      "stance": "context",
+      "claim": "WHRO reported that if the plan fails, HUD could potentially take over the authority.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "If the plan fails to get NRHA back on track and shed its “troubled” status, HUD could potentially take over the authority",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "If the plan fails to get NRHA back on track and shed its “troubled” status, HUD could potentially take over the authority",
+        "prefix": "compliance with federal standards. ",
+        "suffix": " . The beleaguered authority reported"
+      }
+    },
+    {
+      "id": "rule-troubled-threshold",
+      "stance": "rules",
+      "claim": "Under HUD's rule, a housing authority scoring under 60 percent overall on PHAS is designated a troubled performer.",
+      "source": {
+        "title": "24 CFR § 902.11 PHAS performance designation (Public Housing Assessment System), via Cornell LII",
+        "url": "https://www.law.cornell.edu/cfr/text/24/902.11"
+      },
+      "quote": "A PHA that achieves an overall PHAS score of less than 60 percent shall be designated as a troubled performer",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreieiomrummb65d4kkb5ctsmd5qgmucg3lfllgvpb3fytjpuntfemtq",
+        "bytes": 33409,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A PHA that achieves an overall PHAS score of less than 60 percent shall be designated as a troubled performer",
+        "prefix": "Plan . (d) Troubled performer . (1) ",
+        "suffix": " . (2) In accordance with section"
+      }
+    },
+    {
+      "id": "rule-binding-moa",
+      "stance": "rules",
+      "claim": "A troubled performer must enter a memorandum of agreement with HUD, a binding contract with performance targets.",
+      "source": {
+        "title": "24 CFR § 902.75 Troubled performers (Public Housing Assessment System), via Cornell LII",
+        "url": "https://www.law.cornell.edu/cfr/text/24/902.75"
+      },
+      "quote": "The final MOA is a binding contractual agreement between HUD and a PHA",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiakkkwuz674y2mcvoqte22zqe5go7x4qnrfefa3unu5cpapla3eqa",
+        "bytes": 43838,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The final MOA is a binding contractual agreement between HUD and a PHA",
+        "prefix": "is required for a troubled performer . ",
+        "suffix": " . The scope of the MOA may vary"
+      }
+    },
+    {
+      "id": "rule-two-year-recovery",
+      "stance": "rules",
+      "claim": "By the next PHAS assessment at least 24 months after the troubled notice, the authority must reach an overall PHAS score of at least 60 percent (with at least half that improvement by the assessment at least 12 months after it).",
+      "source": {
+        "title": "24 CFR § 902.75 Troubled performers (Public Housing Assessment System), via Cornell LII",
+        "url": "https://www.law.cornell.edu/cfr/text/24/902.75"
+      },
+      "quote": "improve its performance and achieve an overall PHAS score of at least 60 percent of the total points available",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiakkkwuz674y2mcvoqte22zqe5go7x4qnrfefa3unu5cpapla3eqa",
+        "bytes": 43838,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "improve its performance and achieve an overall PHAS score of at least 60 percent of the total points available",
+        "prefix": "of the troubled performer designation, ",
+        "suffix": ". (e) Parties to the MOA . An MOA shall"
+      }
+    },
+    {
+      "id": "rule-receivership",
+      "stance": "rules",
+      "claim": "If a troubled authority fails to make the required improvement, HUD's rule says HUD shall declare substantial default and petition for a receiver (for an authority with 1,250 or more units), or, for a smaller authority, either petition for a receiver or take possession and appoint an administrative receiver. WHRO reports this as a possible federal takeover (finding takeover-possible).",
+      "source": {
+        "title": "24 CFR § 902.83 Sanctions for troubled performer PHAs (Public Housing Assessment System), via Cornell LII",
+        "url": "https://www.law.cornell.edu/cfr/text/24/902.83"
+      },
+      "quote": "declare substantial default in accordance with § 907.3(b)(3) of this chapter and petition for the appointment of a receiver",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicv7yhoicv63iai2zgfcue4sh73qxmncnb3ipmhpxcgiaxiypeb2i",
+        "bytes": 31971,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "declare substantial default in accordance with § 907.3(b)(3) of this chapter and petition for the appointment of a receiver",
+        "prefix": "PHA with 1,250 or more units, ",
+        "suffix": " pursuant to section 6(j)(3)(A)(ii) of"
+      }
+    },
+    {
+      "id": "rule-services-continue",
+      "stance": "rules",
+      "claim": "HUD's rule says that, as far as feasible, services to residents continue uninterrupted while an authority is troubled.",
+      "source": {
+        "title": "24 CFR § 902.75 Troubled performers (Public Housing Assessment System), via Cornell LII",
+        "url": "https://www.law.cornell.edu/cfr/text/24/902.75"
+      },
+      "quote": "To the extent feasible, while a PHA is in a troubled performer status, all services to residents will continue uninterrupted.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiakkkwuz674y2mcvoqte22zqe5go7x4qnrfefa3unu5cpapla3eqa",
+        "bytes": 43838,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "To the extent feasible, while a PHA is in a troubled performer status, all services to residents will continue uninterrupted.",
+        "prefix": "Continuation of services to residents. ",
+        "suffix": " CFR Toolbox Law about... Articles from"
+      }
+    },
+    {
+      "id": "council-appoints-commissioners",
+      "stance": "who_decides",
+      "claim": "Under Virginia law the city's governing body (Norfolk City Council) appoints the housing authority's commissioners, five to nine of them, for four-year terms.",
+      "source": {
+        "title": "Code of Virginia § 36-11. Appointment and tenure of commissioners; compensation",
+        "url": "https://law.lis.virginia.gov/vacode/title36/chapter1/section36-11/"
+      },
+      "quote": "the governing body of the city or county shall appoint not more than nine or less than five persons as commissioners of the authority created for such city or county",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidv3q33rru4pzywwmbpl747wnlhalulhokihdpkcmj4qnslge5hfa",
+        "bytes": 32998,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the governing body of the city or county shall appoint not more than nine or less than five persons as commissioners of the authority created for such city or county",
+        "prefix": "in the manner prescribed by law, ",
+        "suffix": ". The governing body of the city or"
+      }
+    },
+    {
+      "id": "council-may-remove-commissioners",
+      "stance": "who_decides",
+      "claim": "Council may remove a commissioner for inefficiency, neglect of duty or misconduct in office, but only after the commissioner has been given a copy of the charges at least ten days before a hearing and a chance to be heard in person or by counsel.",
+      "source": {
+        "title": "Code of Virginia § 36-17. Removal of commissioners",
+        "url": "https://law.lis.virginia.gov/vacode/title36/chapter1/section36-17/"
+      },
+      "quote": "For inefficiency or neglect of duty or misconduct in office, a commissioner of an authority of any city or county may be removed by the governing body of such city or county",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihlx3iz3lpdwd7vmuszofoetvrnulgml7hi4mmczofmswzpmhdf3i",
+        "bytes": 29669,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "For inefficiency or neglect of duty or misconduct in office, a commissioner of an authority of any city or county may be removed by the governing body of such city or county",
+        "prefix": "§ 36-17 . Removal of commissioners. ",
+        "suffix": "; but a commissioner may be removed"
+      }
+    },
+    {
+      "id": "council-members-seek-briefing",
+      "stance": "context",
+      "claim": "WHRO reported on December 16, 2026 that two Council members who represent wards with public housing want NRHA's leaders to brief Council, possibly next month.",
+      "source": {
+        "title": "WHRO, Dec. 16, 2026: Norfolk council members want to look at housing authority's board, finances as problems pile up",
+        "url": "https://www.whro.org/local-government/2026-12-16/norfolk-council-members-want-to-look-at-housing-authoritys-board-finances-as-problems-pile-up"
+      },
+      "quote": "said they want a briefing to the council by leaders of the Norfolk Redevelopment and Housing Authority, possibly next month",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidafok5srn65y6ejtioqr5g7qingte6avxsc5opsegmxjuohdsm3e",
+        "bytes": 184227,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "said they want a briefing to the council by leaders of the Norfolk Redevelopment and Housing Authority, possibly next month",
+        "prefix": "wards with public housing communities, ",
+        "suffix": ". Clanton said that while NRHA operates"
+      }
+    },
+    {
+      "id": "city-guiding-principles-january",
+      "stance": "context",
+      "claim": "A City spokesperson wrote to WHRO (reported December 2, 2026) that the City will ask Council and NRHA's board to adopt draft guiding principles in January, starting with People First services for any planned redevelopment.",
+      "source": {
+        "title": "WHRO, Dec. 2, 2026: NRHA spent millions on a contract to help residents facing displacement. The mismatched effort collapsed.",
+        "url": "https://www.whro.org/local-government/2026-12-02/nrha-spent-millions-on-a-contract-to-help-residents-facing-displacement-the-mismatched-effort-collapsed"
+      },
+      "quote": "The city has draft guiding principles that we will be asking Council and NRHA’s board to adopt in January",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidtenvvtqptgpm3plz5g4yz2mj2uuhygrnftvmn5ekd3cr74jxwfi",
+        "bytes": 182670,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The city has draft guiding principles that we will be asking Council and NRHA’s board to adopt in January",
+        "prefix": "Terrace and Calvert Square residents. \"",
+        "suffix": ", which starts with providing People"
+      }
+    },
+    {
+      "id": "city-services-depend-on-funding",
+      "stance": "weakens",
+      "claim": "The City spokesperson added that the services would be procured as funding is allocated, so they are not yet funded in the records read.",
+      "source": {
+        "title": "WHRO, Dec. 2, 2026: NRHA spent millions on a contract to help residents facing displacement. The mismatched effort collapsed.",
+        "url": "https://www.whro.org/local-government/2026-12-02/nrha-spent-millions-on-a-contract-to-help-residents-facing-displacement-the-mismatched-effort-collapsed"
+      },
+      "quote": "These services will be procured as funding is allocated.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidtenvvtqptgpm3plz5g4yz2mj2uuhygrnftvmn5ekd3cr74jxwfi",
+        "bytes": 182670,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "These services will be procured as funding is allocated.",
+        "prefix": "she wrote in an email. \"",
+        "suffix": "\" The United Way contract, also"
+      }
+    },
+    {
+      "id": "audit-qualified-opinion",
+      "stance": "confirms",
+      "claim": "NRHA's audit for the year ended June 30, 2025 gave a qualified opinion on its business-type activities because supporting documentation was not readily available.",
+      "source": {
+        "title": "Norfolk Redevelopment and Housing Authority, Basic Financial Statements and Single Audit, June 30, 2025 (filed with the Virginia Auditor of Public Accounts)",
+        "url": "https://dlasprodpublic.blob.core.windows.net/apa/3AABCA9B-C00E-4532-99D3-4F95F84BF620.pdf"
+      },
+      "quote": "Supporting documentation was not readily available for notes receivable, notes payable, other government grant revenue and receivables",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicqjii7c4jvm35445vxbqtxjzatksxpd5vyz6jwtkrkjtlogacenu",
+        "bytes": 3655088,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Supporting documentation was not readily available for notes receivable, notes payable, other government grant revenue and receivables",
+        "prefix": "a delay in our audit procedures. ",
+        "suffix": ", current year fixed asset additions,"
+      }
+    },
+    {
+      "id": "audit-eligibility-public-housing",
+      "stance": "confirms",
+      "claim": "The FY2025 audit reported, as a significant deficiency, missing or incomplete documentation in a sample of five low-rent public housing tenant files, and found NRHA out of compliance with HUD eligibility requirements.",
+      "source": {
+        "title": "Norfolk Redevelopment and Housing Authority, Basic Financial Statements and Single Audit, June 30, 2025 (filed with the Virginia Auditor of Public Accounts)",
+        "url": "https://dlasprodpublic.blob.core.windows.net/apa/3AABCA9B-C00E-4532-99D3-4F95F84BF620.pdf"
+      },
+      "quote": "The Authority is not in compliance with HUD requirements regarding eligibility which could result in the incorrect amount of rental assistance provided.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicqjii7c4jvm35445vxbqtxjzatksxpd5vyz6jwtkrkjtlogacenu",
+        "bytes": 3655088,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The Authority is not in compliance with HUD requirements regarding eligibility which could result in the incorrect amount of rental assistance provided.",
+        "prefix": "tenant files during the year. Effect: ",
+        "suffix": " Questioned Costs: $123,118, during the"
+      }
+    },
+    {
+      "id": "audit-sole-source",
+      "stance": "confirms",
+      "claim": "The same audit reported, as a significant deficiency in the voucher program, one sole-source contract (of five tested, out of about 55) without the required justification, with $300,000 in questioned costs.",
+      "source": {
+        "title": "Norfolk Redevelopment and Housing Authority, Basic Financial Statements and Single Audit, June 30, 2025 (filed with the Virginia Auditor of Public Accounts)",
+        "url": "https://dlasprodpublic.blob.core.windows.net/apa/3AABCA9B-C00E-4532-99D3-4F95F84BF620.pdf"
+      },
+      "quote": "one contract that was procured via sole source methods did not have the documentation necessary to justify the sole source method before the issuance of the contract",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicqjii7c4jvm35445vxbqtxjzatksxpd5vyz6jwtkrkjtlogacenu",
+        "bytes": 3655088,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "one contract that was procured via sole source methods did not have the documentation necessary to justify the sole source method before the issuance of the contract",
+        "prefix": "tested and of the selected contracts, ",
+        "suffix": ". Context: The auditor haphazardly"
+      }
+    },
+    {
+      "id": "troubled-is-rare",
+      "stance": "context",
+      "claim": "WHRO reported that, according to HUD, 178 of more than 3,600 public housing authorities carry the troubled designation.",
+      "source": {
+        "title": "WHRO, Dec. 10, 2026: HUD labels Norfolk housing authority 'troubled,' requiring recovery plan to prevent federal takeover",
+        "url": "https://www.whro.org/local-government/2026-12-10/hud-labels-norfolk-housing-authority-troubled-citing-vacancies-housing-conditions-and-management"
+      },
+      "quote": "Only 178 of the more than 3,600 public housing authorities nationwide currently have that designation, according to HUD.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-17",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih6gxqcbtr6otdsxxviugmpp5s6noxsanwgrxxd35ljrdquji3xeu",
+        "bytes": 161070,
+        "read": "2026-12-17",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Only 178 of the more than 3,600 public housing authorities nationwide currently have that designation, according to HUD.",
+        "prefix": "today. Being labeled troubled is rare. ",
+        "suffix": " HUD grades housing authorities using"
+      }
+    }
+  ],
+  "what_would_help": [
+    {
+      "text": "To follow the recovery, read NRHA's monthly Board of Commissioners packets (nrha.us, About, Board of Commissioners, Meetings); WHRO reports the plan and its progress go to the board.",
+      "finding": "board-approved-plan"
+    },
+    {
+      "text": "To raise concerns about the authority's governance, contact City Council: it appoints NRHA's commissioners and can remove one for inefficiency, neglect of duty or misconduct in office, after giving the commissioner the charges at least ten days before a hearing.",
+      "finding": "council-may-remove-commissioners"
+    },
+    {
+      "text": "HUD's rule asks troubled authorities to involve resident leaders in the agreement with HUD; residents can ask NRHA and their resident council how they are included.",
+      "finding": "rule-binding-moa"
+    },
+    {
+      "text": "Watch Council's January 2027 agendas for an NRHA briefing or the City's guiding principles; neither is on an agenda as of December 17, 2026.",
+      "finding": "city-guiding-principles-january"
+    }
+  ],
+  "records_to_request": [
+    "From NRHA (a public body under the Virginia FOIA): HUD's November 17, 2026 letter designating NRHA troubled, with its PHAS score report.",
+    "From NRHA: the recovery plan as submitted to HUD's Richmond field office, the signed board resolution, and any memorandum of agreement (MOA) with HUD once drafted or executed.",
+    "From NRHA: the monthly PHAS recovery dashboards and implementation reports given to the board since December 2026.",
+    "From NRHA: attendance records for Board of Commissioners meetings in 2026, and the minutes of the December 10, 2026 meeting.",
+    "From NRHA: the corrective action plan for the FY2025 audit findings and any later internal or external audit reports on finances and procurement.",
+    "From the Norfolk City Clerk: the current list of NRHA commissioners with their appointment dates and term ends, and Council's appointment records."
+  ],
+  "pending": [
+    "NRHA's own December 10, 2026 board packet (https://nrha.us/document-public/247-20261204202354-4534014-1) was read for this file on 2026-12-17 but its host serves a captcha to the quote verifier, so its figures are not findings: HUD's designation letter dated November 17, 2026; a composite score of 57.49 with management operations (8.00/25) the sole failing indicator and physical (25/40), financial (19.49/25) and capital fund (5/10) passing; occupancy of 88.97% as of June 30, 2026; Young Terrace vacancies of 115 (June 2024) and 186 (June 2026); the board resolution's internal targets of 96% adjusted occupancy and a score of 70 within 12 months; an October 2026 table of 1,728 occupied of 2,002 public housing units (above the 1,250-unit line in 24 CFR § 902.83); and a January 2027 six-month notice of intent to seek Section 18 demolition and disposition of Young Terrace. A copy the verifier can read (an archived snapshot, or the same document on another official host) would let these become findings.",
+    "HUD's designation letter and any HUD-executed memorandum of agreement are not public.",
+    "NRHA's packet cites 24 CFR § 902.73 for the recovery agreement, calls it a \"substandard designation\" as well as \"Troubled\", and gives the 12-month milestone as \"at least 59\" in the staff report and 58.50 in the resolution; the memorandum of agreement for troubled performers is in § 902.75. HUD's letter would settle these.",
+    "The board's December 10, 2026 vote is reported by WHRO; NRHA's minutes of that meeting are not yet published.",
+    "A Council briefing by NRHA, reported as wanted by two Council members (WHRO, Dec. 16, 2026), and the City's guiding principles for Council and NRHA's board in January (WHRO, Dec. 2, 2026): not yet on a Council agenda.",
+    "The search for a permanent executive director (WHRO, Dec. 16, 2026) and the results of the investigation into contracts under the former director: not yet in an official record read for this file."
+  ]
+}
