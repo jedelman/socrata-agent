@@ -1,6 +1,7 @@
 {
   "city": "norfolk",
   "built": "2026-12-08",
+  "rebuilt": "2026-12-21",
   "note": "Built by scripts/build-gaps.js. Every number comes from a dated query, metadata or a bundled file; the requests are in the trace file beside this one.",
   "gaps": [
     {
@@ -38,15 +39,15 @@
           "line": 38
         }
       ],
-      "statement": "I don't query MyNorfolk 311 requests (nbyu-xjez) for open-ended questions. Siren's rule, read from its city profile on 2026-12-08, in its words: “MyNorfolk 311 requests are not available to open-ended queries: some request types point at a single household.”",
-      "short": "I don't query MyNorfolk 311 requests for open-ended questions, by Siren's rule as read on 2026-12-08.",
+      "statement": "I don't query MyNorfolk 311 requests (nbyu-xjez) for open-ended questions. Siren's rule, read from its city profile on 2026-12-21, in its words: “MyNorfolk 311 requests are not available to open-ended queries: some request types point at a single household.”",
+      "short": "I don't query MyNorfolk 311 requests for open-ended questions, by Siren's rule as read on 2026-12-21.",
       "questions": [
         {
           "qid": "q1",
           "public_id": "7f0de0bc0086",
           "text": "How many tree requests reached MyNorfolk 311 in my ward last year?",
           "blocks": "all",
-          "consequence": "I can't answer this: I don't query MyNorfolk 311 requests for open-ended questions, by Siren's rule as read on 2026-12-08."
+          "consequence": "I can't answer this: I don't query MyNorfolk 311 requests for open-ended questions, by Siren's rule as read on 2026-12-21."
         }
       ],
       "actions": [
@@ -66,7 +67,7 @@
         "finding": true
       },
       "state": "open",
-      "measured": "2026-12-08",
+      "measured": "2026-12-21",
       "hand_off": []
     },
     {
@@ -88,27 +89,27 @@
         "span": {
           "field": "meetings.date",
           "from": "2023-07-11",
-          "through": "2026-11-19"
+          "through": "2026-12-17"
         }
       },
       "topic": null,
       "checked_live": "2026-11-06",
       "how_much": {
-        "part": 709,
-        "whole": 1489,
-        "read": "2026-12-07T22:53:34.012Z"
+        "part": 719,
+        "whole": 1514,
+        "read": "2026-12-21T18:55:35.495Z"
       },
       "evidence": [
         {
           "type": "index",
           "file": "data/norfolk-legislation.json",
-          "built": "2026-12-07T22:53:34.012Z",
-          "counted": 709,
-          "of": 1489
+          "built": "2026-12-21T18:55:35.495Z",
+          "counted": 719,
+          "of": 1514
         }
       ],
-      "statement": "I found no street address in the titles of 709 of 1,489 agenda items (48%) in Siren's agenda index (built 2026-12-07, meetings 2023-07-11 through 2026-11-19), so I can't match them to a block.",
-      "short": "I found no street address in the titles of 709 of 1,489 agenda items (48%) in Siren's agenda index, built 2026-12-07.",
+      "statement": "I found no street address in the titles of 719 of 1,514 agenda items (47%) in Siren's agenda index (built 2026-12-21, meetings 2023-07-11 through 2026-12-17), so I can't match them to a block.",
+      "short": "I found no street address in the titles of 719 of 1,514 agenda items (47%) in Siren's agenda index, built 2026-12-21.",
       "questions": [
         {
           "qid": "q1",
@@ -121,7 +122,7 @@
               "field": "addresses"
             }
           ],
-          "consequence": "With Siren's agenda index (norfolk-legislation) I can answer this only in part: I found no street address in the titles of 709 of 1,489 agenda items (48%) in the index built 2026-12-07, measured 2026-12-08, so I can't match them to a block."
+          "consequence": "With Siren's agenda index (norfolk-legislation) I can answer this only in part: I found no street address in the titles of 719 of 1,514 agenda items (47%) in the index built 2026-12-21, measured 2026-12-21, so I can't match them to a block."
         }
       ],
       "actions": [
@@ -148,7 +149,7 @@
         "over": "whole"
       },
       "state": "open",
-      "measured": "2026-12-08",
+      "measured": "2026-12-21",
       "hand_off": []
     },
     {
@@ -612,419 +613,6 @@
       ]
     },
     {
-      "id": "norfolk.tree-inventory.survey-date",
-      "public_id": "c5f7ae92ee1e",
-      "kind": "stale",
-      "label": "Survey date stated by the source",
-      "title": "Survey date stated by the City Tree Inventory",
-      "where": {
-        "sources": [
-          {
-            "type": "dataset",
-            "id": "cmvv-agyb",
-            "name": "City Tree Inventory"
-          }
-        ],
-        "scope": "city-managed trees",
-        "area": "citywide"
-      },
-      "topic": {
-        "name": "trees",
-        "datasets": [
-          "cmvv-agyb",
-          "qzfe-wj25",
-          "jz6u-9g3c",
-          "u85v-sad9"
-        ],
-        "search": "tree",
-        "not_in_topic": [
-          {
-            "id": "mrv3-rcpc",
-            "name": "STORM | System to Track, Organize, Record, and Map",
-            "quote": "STORM, an acronym for System to Track, Organize, Record and Map, captures data collected by residents and city staff during and after inclement weather events. The app captures incidents such as flooded streets, damaged trees, disabled vehicles, downed cable lines, etc.",
-            "reason": "STORM records incidents reported during and after weather events, damaged trees among them. Those reports are not the City Tree Inventory’s records or Forestry work orders, so the topic-wide column checks leave STORM out.",
-            "placed": "Placed outside the tree topic in the Inc 4 catalog PR; Jason approved the catalog, entries and placements, on 2026-11-06 (A16).",
-            "read": "2026-12-08T22:00:50.454Z",
-            "trace_n": 7
-          }
-        ],
-        "checked_live": "2026-11-06"
-      },
-      "checked_live": "2026-11-06",
-      "how_much": {
-        "quote": {
-          "dataset": "cmvv-agyb",
-          "text": "The original inventory of these trees was conducted in the late 1990s/early 2000s by the Norfolk Master Gardeners. No official re-inventory has been conducted since then by City officials or ISA Certified Arborists, however, tree records in this dataset have been and are being updated over time by City Staff.",
-          "read": "2026-12-08T22:00:51.953Z"
-        },
-        "published": {
-          "rows_updated": "2026-12-08T12:34:17.000Z",
-          "read": "2026-12-08T22:00:51.953Z"
-        },
-        "columns_absent": {
-          "pattern": "/(^|_)(date|survey\\w*|updated|modified|inspect\\w*|year)(_|$)/i",
-          "datasets": {
-            "cmvv-agyb": 13
-          },
-          "siblings_cleared": [],
-          "siblings": [],
-          "read": "2026-12-08T22:00:51.953Z"
-        }
-      },
-      "evidence": [
-        {
-          "type": "metadata",
-          "dataset": "cmvv-agyb",
-          "quote": "The original inventory of these trees was conducted in the late 1990s/early 2000s by the Norfolk Master Gardeners. No official re-inventory has been conducted since then by City officials or ISA Certified Arborists, however, tree records in this dataset have been and are being updated over time by City Staff.",
-          "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-          "read": "2026-12-08T22:00:51.953Z",
-          "trace_n": 15
-        },
-        {
-          "type": "metadata",
-          "dataset": "cmvv-agyb",
-          "columns": 13,
-          "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-          "read": "2026-12-08T22:00:51.953Z",
-          "trace_n": 15
-        },
-        {
-          "type": "finding",
-          "case": "norfolk-trees",
-          "id": "no-citywide-assessment",
-          "url": "https://gicinc.org/wp-content/uploads/Norfolk_VA_TSW_Report.pdf",
-          "quote": "the city lacks the resource allocation to conduct a city-wide assessment",
-          "selector": {
-            "type": "TextQuoteSelector",
-            "exact": "the city lacks the resource allocation to conduct a city-wide assessment",
-            "prefix": "in select neighborhoods. However, ",
-            "suffix": " prioritized by those areas most at"
-          },
-          "checked": "2026-11-09",
-          "reverified": null
-        }
-      ],
-      "statement": "The City Tree Inventory's own description (cmvv-agyb), as I read it on 2026-12-08, says: “The original inventory of these trees was conducted in the late 1990s/early 2000s by the Norfolk Master Gardeners. No official re-inventory has been conducted since then by City officials or ISA Certified Arborists, however, tree records in this dataset have been and are being updated over time by City Staff.” I found no column dating when each tree's record was surveyed or updated among its 13 data columns, as I read them on 2026-12-08.",
-      "short": "The City Tree Inventory's own description says its original inventory was conducted in the “late 1990s/early 2000s”, as I read it on 2026-12-08.",
-      "questions": [
-        {
-          "qid": "q1",
-          "public_id": "c533abb99b31",
-          "text": "How many street trees does Norfolk have now?",
-          "blocks": "part",
-          "answered_in_part_by": [
-            {
-              "dataset": "cmvv-agyb",
-              "column": "tree_id"
-            }
-          ],
-          "consequence": "With the City Tree Inventory (cmvv-agyb) I can answer this only in part: I found no column dating when each tree's record was surveyed or updated among its 13 data columns, measured 2026-12-08, so I can count its records but not date them."
-        },
-        {
-          "qid": "q2",
-          "public_id": "b9651f85886f",
-          "text": "How current is the City's record of the trees on my block?",
-          "blocks": "part",
-          "answered_in_part_by": [
-            {
-              "dataset": "cmvv-agyb",
-              "metadata": "rowsUpdatedAt"
-            }
-          ],
-          "consequence": "With the City Tree Inventory (cmvv-agyb) I can answer this only in part: I found no column dating when each tree's record was surveyed or updated among its 13 data columns, measured 2026-12-08, so I can count its records but not date them."
-        }
-      ],
-      "actions": [
-        "a-meeting-reinventory"
-      ],
-      "touches": [
-        {
-          "dataset": "cmvv-agyb"
-        },
-        {
-          "tool": "trees_on_my_block"
-        },
-        {
-          "case": "norfolk-trees"
-        }
-      ],
-      "bites_when": [
-        {
-          "tool": "trees_on_my_block",
-          "field": "near_you",
-          "ok": true
-        }
-      ],
-      "closed_when": {
-        "finding": true
-      },
-      "state": "open",
-      "measured": "2026-12-08",
-      "hand_off": [
-        {
-          "id": "cmvv-agyb",
-          "name": "City Tree Inventory",
-          "page": "https://data.norfolk.gov/d/cmvv-agyb",
-          "docs": "https://dev.socrata.com/foundry/data.norfolk.gov/cmvv-agyb"
-        }
-      ]
-    },
-    {
-      "id": "norfolk.utility.line-clearance",
-      "public_id": "9c14616f705c",
-      "kind": "no_records",
-      "label": "I found no records (sources checked)",
-      "title": "Utility line clearance in the sources checked",
-      "where": {
-        "sources": [
-          {
-            "type": "catalog",
-            "id": "data.norfolk.gov"
-          },
-          {
-            "type": "dataset",
-            "id": "qzfe-wj25",
-            "name": "Work Orders"
-          }
-        ],
-        "scope": "tree work near utility lines",
-        "area": "citywide"
-      },
-      "topic": {
-        "name": "trees",
-        "datasets": [
-          "cmvv-agyb",
-          "qzfe-wj25",
-          "jz6u-9g3c",
-          "u85v-sad9"
-        ],
-        "search": "tree",
-        "not_in_topic": [
-          {
-            "id": "mrv3-rcpc",
-            "name": "STORM | System to Track, Organize, Record, and Map",
-            "quote": "STORM, an acronym for System to Track, Organize, Record and Map, captures data collected by residents and city staff during and after inclement weather events. The app captures incidents such as flooded streets, damaged trees, disabled vehicles, downed cable lines, etc.",
-            "reason": "STORM records incidents reported during and after weather events, damaged trees among them. Those reports are not the City Tree Inventory’s records or Forestry work orders, so the topic-wide column checks leave STORM out.",
-            "placed": "Placed outside the tree topic in the Inc 4 catalog PR; Jason approved the catalog, entries and placements, on 2026-11-06 (A16).",
-            "read": "2026-12-08T22:00:50.454Z",
-            "trace_n": 7
-          }
-        ],
-        "checked_live": "2026-11-06"
-      },
-      "checked_live": "2026-11-06",
-      "how_much": {
-        "columns_absent": {
-          "pattern": "/(^|_)(utilit\\w*|power_?lines?|clearance|dominion)(_|$)/i",
-          "datasets": {
-            "cmvv-agyb": 13,
-            "qzfe-wj25": 32,
-            "jz6u-9g3c": 13,
-            "u85v-sad9": 12
-          },
-          "siblings_cleared": [],
-          "siblings": [],
-          "read": "2026-12-08T22:00:52.222Z"
-        },
-        "catalog": [
-          {
-            "q": "line clearance",
-            "result_set_size": 0,
-            "open_to_siren": [],
-            "read": "2026-12-08T22:00:53.329Z"
-          },
-          {
-            "q": "Dominion",
-            "result_set_size": 4,
-            "open_to_siren": [
-              {
-                "id": "5qpt-tdve",
-                "name": "Streetlights and Outages Reports"
-              },
-              {
-                "id": "9v4p-ntch",
-                "name": "Municipal Building Energy Use"
-              },
-              {
-                "id": "ere7-kake",
-                "name": "Address Information"
-              },
-              {
-                "id": "kdpy-v28a",
-                "name": "Street Light Outages"
-              }
-            ],
-            "read": "2026-12-08T22:00:53.404Z"
-          }
-        ],
-        "values": {
-          "dataset": "qzfe-wj25",
-          "field": "problem_description",
-          "count": 18,
-          "matched": [],
-          "read": "2026-12-08T22:00:52.969Z"
-        }
-      },
-      "evidence": [
-        {
-          "type": "catalog_search",
-          "q": "line clearance",
-          "result_set_size": 0,
-          "excluded": 0,
-          "open_to_siren": [],
-          "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=line+clearance",
-          "read": "2026-12-08T22:00:53.329Z",
-          "trace_n": 24
-        },
-        {
-          "type": "catalog_search",
-          "q": "Dominion",
-          "result_set_size": 4,
-          "excluded": 0,
-          "open_to_siren": [
-            {
-              "id": "5qpt-tdve",
-              "name": "Streetlights and Outages Reports"
-            },
-            {
-              "id": "9v4p-ntch",
-              "name": "Municipal Building Energy Use"
-            },
-            {
-              "id": "ere7-kake",
-              "name": "Address Information"
-            },
-            {
-              "id": "kdpy-v28a",
-              "name": "Street Light Outages"
-            }
-          ],
-          "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.norfolk.gov&only=dataset&limit=20&q=Dominion",
-          "read": "2026-12-08T22:00:53.404Z",
-          "trace_n": 25
-        },
-        {
-          "type": "values",
-          "dataset": "qzfe-wj25",
-          "field": "problem_description",
-          "values": [
-            "General Maintenance",
-            "Stump",
-            "Limb / Tree Down",
-            "Dead Tree",
-            "Blocking Street",
-            "Routine Maintenance",
-            "Broken Hanging Limb",
-            "Damaged Tree",
-            "Diseased",
-            "Damaging Curb/Sidewalk",
-            "Raised",
-            "Storm Damage",
-            "Cracked",
-            "Trash & Debris",
-            "Buckle",
-            "Damaged Equipment",
-            "Down Trees",
-            "Preventative Maintenance"
-          ],
-          "pattern": "/utilit|power ?line|line clearance|dominion/i",
-          "matched": [],
-          "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20problem_description%20AS%20v%2C%20count(*)%20AS%20n%20WHERE%20area%20%3D%20'Forestry'%20GROUP%20BY%20problem_description%20ORDER%20BY%20n%20DESC%2C%20problem_description%20LIMIT%20200",
-          "read": "2026-12-08T22:00:52.969Z",
-          "trace_n": 22
-        },
-        {
-          "type": "metadata",
-          "dataset": "cmvv-agyb",
-          "columns": 13,
-          "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-          "read": "2026-12-08T22:00:51.953Z",
-          "trace_n": 15
-        },
-        {
-          "type": "metadata",
-          "dataset": "qzfe-wj25",
-          "columns": 32,
-          "url": "https://data.norfolk.gov/api/views/qzfe-wj25.json",
-          "read": "2026-12-08T22:00:52.040Z",
-          "trace_n": 16
-        },
-        {
-          "type": "metadata",
-          "dataset": "jz6u-9g3c",
-          "columns": 13,
-          "url": "https://data.norfolk.gov/api/views/jz6u-9g3c.json",
-          "read": "2026-12-08T22:00:52.120Z",
-          "trace_n": 17
-        },
-        {
-          "type": "metadata",
-          "dataset": "u85v-sad9",
-          "columns": 12,
-          "url": "https://data.norfolk.gov/api/views/u85v-sad9.json",
-          "read": "2026-12-08T22:00:52.222Z",
-          "trace_n": 18
-        },
-        {
-          "type": "finding",
-          "case": "norfolk-trees",
-          "id": "dominion",
-          "url": "https://www.dominionenergy.com/safety/electric-safety/tree-trimming-and-powerlines/va-tree-trimming-and-powerlines",
-          "quote": "Nearly all of our neighborhood power lines are cleared on a four year cycle",
-          "selector": {
-            "type": "TextQuoteSelector",
-            "exact": "Nearly all of our neighborhood power lines are cleared on a four year cycle",
-            "prefix": "in decay. How often do you trim? ",
-            "suffix": ". Unusual circumstances, such as storms"
-          },
-          "checked": "2026-11-09",
-          "reverified": null
-        }
-      ],
-      "statement": "I found 0 datasets in Norfolk's open data catalog for the search “line clearance”, and 4 for “Dominion”, all open to Siren: Streetlights and Outages Reports, Municipal Building Energy Use, Address Information, Street Light Outages (searched 2026-12-08). I found 18 problem descriptions on Forestry work orders in the City's Work Orders records (qzfe-wj25), none matching “utility”, “power line”, “line clearance” or “Dominion”, as I read them on 2026-12-08. Dominion Energy's page says: “Nearly all of our neighborhood power lines are cleared on a four year cycle” (quote checked 2026-11-09).",
-      "short": "I found no dataset in Norfolk's catalog for the search “line clearance” and no Forestry problem code naming utility lines, searched 2026-12-08.",
-      "questions": [
-        {
-          "qid": "q1",
-          "public_id": "17e866b64501",
-          "text": "Which tree work near me was utility line clearance?",
-          "blocks": "all",
-          "consequence": "I found no column for utility line clearance in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-08, so I can't answer this from them."
-        }
-      ],
-      "actions": [
-        "a-meeting-line"
-      ],
-      "touches": [
-        {
-          "dataset": "qzfe-wj25",
-          "where_includes": [
-            "area = 'Forestry'"
-          ]
-        },
-        {
-          "tool": "trees_on_my_block"
-        },
-        {
-          "case": "norfolk-trees"
-        }
-      ],
-      "bites_when": [],
-      "closed_when": {
-        "finding": true
-      },
-      "state": "open",
-      "measured": "2026-12-08",
-      "hand_off": [
-        {
-          "id": "qzfe-wj25",
-          "name": "Work Orders",
-          "page": "https://data.norfolk.gov/d/qzfe-wj25",
-          "docs": "https://dev.socrata.com/foundry/data.norfolk.gov/qzfe-wj25"
-        }
-      ]
-    },
-    {
       "id": "norfolk.work-orders.created-on-or-after-end",
       "public_id": "863c53e4b748",
       "kind": "created_on_or_after_end",
@@ -1294,269 +882,6 @@
       "bites_when": [],
       "closed_when": {
         "column_present": "/(^|_)(requestw*|approvw*|authoriw*|decidw*|decision)(_|$)/",
-        "null_share_at_most": 0.05
-      },
-      "state": "open",
-      "measured": "2026-12-08",
-      "hand_off": [
-        {
-          "id": "qzfe-wj25",
-          "name": "Work Orders",
-          "page": "https://data.norfolk.gov/d/qzfe-wj25",
-          "docs": "https://dev.socrata.com/foundry/data.norfolk.gov/qzfe-wj25"
-        }
-      ]
-    },
-    {
-      "id": "norfolk.work-orders.no-contract-link",
-      "public_id": "28312fab4337",
-      "kind": "missing_field",
-      "label": "Absent or empty field (in the records I read)",
-      "title": "No field linking a work order to a contract",
-      "where": {
-        "sources": [
-          {
-            "type": "dataset",
-            "id": "qzfe-wj25",
-            "name": "Work Orders"
-          }
-        ],
-        "scope": "Forestry removal work orders",
-        "status": {
-          "field": "status_code",
-          "values": [
-            999
-          ],
-          "as_recorded": [
-            "Complete"
-          ]
-        },
-        "area": "citywide"
-      },
-      "topic": {
-        "name": "trees",
-        "datasets": [
-          "cmvv-agyb",
-          "qzfe-wj25",
-          "jz6u-9g3c",
-          "u85v-sad9"
-        ],
-        "search": "tree",
-        "not_in_topic": [
-          {
-            "id": "mrv3-rcpc",
-            "name": "STORM | System to Track, Organize, Record, and Map",
-            "quote": "STORM, an acronym for System to Track, Organize, Record and Map, captures data collected by residents and city staff during and after inclement weather events. The app captures incidents such as flooded streets, damaged trees, disabled vehicles, downed cable lines, etc.",
-            "reason": "STORM records incidents reported during and after weather events, damaged trees among them. Those reports are not the City Tree Inventory’s records or Forestry work orders, so the topic-wide column checks leave STORM out.",
-            "placed": "Placed outside the tree topic in the Inc 4 catalog PR; Jason approved the catalog, entries and placements, on 2026-11-06 (A16).",
-            "read": "2026-12-08T22:00:50.454Z",
-            "trace_n": 7
-          }
-        ],
-        "checked_live": "2026-11-06"
-      },
-      "checked_live": "2026-11-06",
-      "how_much": {
-        "columns_absent": {
-          "pattern": "/contract|invoice/i",
-          "datasets": {
-            "cmvv-agyb": 13,
-            "qzfe-wj25": 32,
-            "jz6u-9g3c": 13,
-            "u85v-sad9": 12
-          },
-          "siblings_cleared": [
-            {
-              "dataset": "qzfe-wj25",
-              "column": "contractor_cost",
-              "reason": "A cost, not a link to a contract or invoice. Its description, in its words: “Cost of contractor labor and materials in completing the work order.”",
-              "by": "Jason, approving the catalog",
-              "date": "2026-11-06"
-            }
-          ],
-          "siblings": [],
-          "read": "2026-12-08T22:00:52.222Z"
-        },
-        "part": 580,
-        "whole": 2428,
-        "read": "2026-12-08T22:00:50.911Z"
-      },
-      "evidence": [
-        {
-          "type": "metadata",
-          "dataset": "cmvv-agyb",
-          "columns": 13,
-          "url": "https://data.norfolk.gov/api/views/cmvv-agyb.json",
-          "read": "2026-12-08T22:00:51.953Z",
-          "trace_n": 15
-        },
-        {
-          "type": "metadata",
-          "dataset": "qzfe-wj25",
-          "columns": 32,
-          "url": "https://data.norfolk.gov/api/views/qzfe-wj25.json",
-          "read": "2026-12-08T22:00:52.040Z",
-          "trace_n": 16
-        },
-        {
-          "type": "metadata",
-          "dataset": "jz6u-9g3c",
-          "columns": 13,
-          "url": "https://data.norfolk.gov/api/views/jz6u-9g3c.json",
-          "read": "2026-12-08T22:00:52.120Z",
-          "trace_n": 17
-        },
-        {
-          "type": "metadata",
-          "dataset": "u85v-sad9",
-          "columns": 12,
-          "url": "https://data.norfolk.gov/api/views/u85v-sad9.json",
-          "read": "2026-12-08T22:00:52.222Z",
-          "trace_n": 18
-        },
-        {
-          "type": "query",
-          "dataset": "qzfe-wj25",
-          "soql": "SELECT status_code, status_description, count(*) AS whole, sum(case(street IS NULL,1,true,0)) AS no_street, sum(case(contractor_cost > 0,1,true,0)) AS cc, sum(case(end_date IS NOT NULL,1,true,0)) AS has_end WHERE area = 'Forestry' AND primary_task_description = 'Removal' GROUP BY status_code, status_description ORDER BY status_code, status_description LIMIT 100",
-          "url": "https://data.norfolk.gov/resource/qzfe-wj25.json?$query=SELECT%20status_code%2C%20status_description%2C%20count(*)%20AS%20whole%2C%20sum(case(street%20IS%20NULL%2C1%2Ctrue%2C0))%20AS%20no_street%2C%20sum(case(contractor_cost%20%3E%200%2C1%2Ctrue%2C0))%20AS%20cc%2C%20sum(case(end_date%20IS%20NOT%20NULL%2C1%2Ctrue%2C0))%20AS%20has_end%20WHERE%20area%20%3D%20'Forestry'%20AND%20primary_task_description%20%3D%20'Removal'%20GROUP%20BY%20status_code%2C%20status_description%20ORDER%20BY%20status_code%2C%20status_description%20LIMIT%20100",
-          "result": [
-            {
-              "status_code": "2",
-              "status_description": "New Work Order",
-              "whole": "332",
-              "no_street": "75",
-              "cc": "12",
-              "has_end": "40"
-            },
-            {
-              "status_code": "4",
-              "status_description": "On-Going",
-              "whole": "16",
-              "no_street": "6",
-              "cc": "4",
-              "has_end": "9"
-            },
-            {
-              "status_code": "940",
-              "status_description": "Delete WO",
-              "whole": "8",
-              "no_street": "6",
-              "cc": "0",
-              "has_end": "1"
-            },
-            {
-              "status_code": "947",
-              "status_description": "Transferred to Another Department",
-              "whole": "4",
-              "no_street": "2",
-              "cc": "0",
-              "has_end": "4"
-            },
-            {
-              "status_code": "951",
-              "status_description": "WO Cancelled",
-              "whole": "5",
-              "no_street": "0",
-              "cc": "0",
-              "has_end": "3"
-            },
-            {
-              "status_code": "953",
-              "status_description": "No Problem Found",
-              "whole": "1",
-              "no_street": "0",
-              "cc": "0",
-              "has_end": "1"
-            },
-            {
-              "status_code": "956",
-              "status_description": "Non-Asset Work Complete",
-              "whole": "1",
-              "no_street": "1",
-              "cc": "0",
-              "has_end": "1"
-            },
-            {
-              "status_code": "957",
-              "status_description": "Duplicate Work Order",
-              "whole": "20",
-              "no_street": "7",
-              "cc": "0",
-              "has_end": "20"
-            },
-            {
-              "status_code": "999",
-              "status_description": "Complete",
-              "whole": "2428",
-              "no_street": "587",
-              "cc": "580",
-              "has_end": "2428"
-            }
-          ],
-          "read": "2026-12-08T22:00:50.911Z",
-          "trace_n": 9
-        },
-        {
-          "type": "finding",
-          "case": "norfolk-trees",
-          "id": "contract-removal",
-          "url": "https://www.norfolk.gov/DocumentCenter/View/78214/10-Department-Budgets",
-          "quote": "Technical adjustment to support a $250,000 contractual increase in expenses and increased utilization of the city's tree care maintenance contract. The contract is used to remove decaying or diseased trees throughout the city.",
-          "selector": {
-            "type": "TextQuoteSelector",
-            "exact": "Technical adjustment to support a $250,000 contractual increase in expenses and increased utilization of the city's tree care maintenance contract. The contract is used to remove decaying or diseased trees throughout the city.",
-            "prefix": "maintenance contract 250,000 0.0 ",
-            "suffix": " A corresponding adjustment can be"
-          },
-          "checked": "2026-11-09",
-          "reverified": null
-        }
-      ],
-      "statement": "I found no column linking a work order to a contract or invoice among the 32 columns of the City's Work Orders records (qzfe-wj25), as I read them on 2026-12-08. I found a contractor cost above zero on 580 of 2,428 of its Forestry removal work orders with status “Complete” (24%), as I read them on 2026-12-08. The City's FY2024 adopted budget says: “Technical adjustment to support a $250,000 contractual increase in expenses and increased utilization of the city's tree care maintenance contract. The contract is used to remove decaying or diseased trees throughout the city.” (quote checked 2026-11-09).",
-      "short": "I found no column linking a work order to a contract or invoice among the 32 columns of the City's Work Orders records, measured 2026-12-08.",
-      "questions": [
-        {
-          "qid": "q1",
-          "public_id": "66893ab0e996",
-          "text": "Does every contracted tree removal have a work order in these records?",
-          "blocks": "all",
-          "consequence": "I found no column linking a work order to a contract or invoice in any of the 4 tree datasets I read (cmvv-agyb, qzfe-wj25, jz6u-9g3c, u85v-sad9), measured 2026-12-08, so I can't answer this from them."
-        },
-        {
-          "qid": "q2",
-          "public_id": "4fbf7511e4fb",
-          "text": "How many trees did City contractors remove last year?",
-          "blocks": "part",
-          "answered_in_part_by": [
-            {
-              "dataset": "qzfe-wj25",
-              "column": "contractor_cost"
-            }
-          ],
-          "consequence": "With the City's Work Orders records (qzfe-wj25) I can answer this only in part: I found a contractor cost above zero on 580 of 2,428 Forestry removal work orders with status “Complete” (24%), measured 2026-12-08, which counts orders, not trees."
-        }
-      ],
-      "actions": [
-        "a-foia-contracts",
-        "a-proposal-crew"
-      ],
-      "touches": [
-        {
-          "dataset": "qzfe-wj25",
-          "where_includes": [
-            "area = 'Forestry'"
-          ]
-        },
-        {
-          "tool": "trees_on_my_block"
-        },
-        {
-          "case": "norfolk-trees"
-        }
-      ],
-      "bites_when": [],
-      "closed_when": {
-        "column_present": "/contract|invoice/",
         "null_share_at_most": 0.05
       },
       "state": "open",
@@ -2414,7 +1739,23 @@
       ]
     }
   ],
-  "off_board": [],
+  "off_board": [
+    {
+      "id": "norfolk.tree-inventory.survey-date",
+      "state": "evidence_unverified",
+      "reason": "Finding norfolk-trees#no-citywide-assessment was last checked 2026-11-09, more than 30 days ago."
+    },
+    {
+      "id": "norfolk.utility.line-clearance",
+      "state": "evidence_unverified",
+      "reason": "Finding norfolk-trees#dominion was last checked 2026-11-09, more than 30 days ago."
+    },
+    {
+      "id": "norfolk.work-orders.no-contract-link",
+      "state": "evidence_unverified",
+      "reason": "Finding norfolk-trees#contract-removal was last checked 2026-11-09, more than 30 days ago."
+    }
+  ],
   "retired": [
     "norfolk.work-orders.removal-recorded-late",
     "norfolk.work-orders.removal-no-future-date",
@@ -2530,7 +1871,7 @@
           "text": "All tree-care contracts and invoices from FY2020 to now, with trees pruned, removed and stump-ground per invoice."
         },
         "leave_out": "Please leave out the names and addresses of residents who made requests.",
-        "frame": "Siren drafted this from public records on 2026-12-08. Siren doesn't send requests; you do."
+        "frame": "Siren drafted this from public records on 2026-12-21. Siren doesn't send requests; you do."
       }
     },
     {
@@ -2565,7 +1906,7 @@
           }
         ],
         "leave_out": "Please leave out the names and addresses of residents who made requests.",
-        "frame": "Siren drafted this from public records on 2026-12-08. Siren doesn't send requests; you do."
+        "frame": "Siren drafted this from public records on 2026-12-21. Siren doesn't send requests; you do."
       }
     },
     {
