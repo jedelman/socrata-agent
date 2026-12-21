@@ -1,0 +1,712 @@
+{
+  "id": "norfolk-short-term-rentals",
+  "title": "How does Norfolk regulate short-term rentals (Airbnb-style vacation rentals and homestays), and who decides?",
+  "summary": "As of December 21, 2026: Norfolk's Zoning Ordinance (October 2026 edition) splits short-term rentals (stays of one night to under 30) into vacation rentals, where no owner lives on site, and homestays, in an owner's primary residence. Every one needs a zoning permit and a business license. A property that meets the basic standards gets a by-right administrative permit from City Planning staff, good for two years; one that doesn't (an unregistered rental; a homestay lacking parking or with four or more bedrooms; a vacation rental in the R-C, SF-2, SF-4 or SF-6 districts lacking parking or with four or more bedrooms; or a vacation rental in a building of three or more units in the R-C or D districts) needs a Conditional Use Permit, which only City Council grants, after a Planning Commission hearing. Those permits keep coming (one was on the Planning Commission's December 17, 2026 agenda). Operators must meet occupancy caps (two guests a bedroom, 10 at most), post a contact who can be on site in 20 minutes; violations bring civil penalties ($200, then $500) and, for registered rentals, suspension and removal from the registry. On October 13, 2026 Council created a Short-Term Rental Limitation Overlay (7 to 1) at the Willoughby Civic League's request and applied it to Willoughby (unanimously): new vacation rentals there must be single-family or two-family homes more than 300 feet from an approved one, and a registered vacation rental there with a fourth violation in two years is barred for two years. The City says the overlay changes nothing elsewhere and doesn't touch homestays, but its Willoughby page gives a different cutoff date for existing rentals (August 27, 2026) than the ordinance (June 1, 2026). Under Ordinance No. 50139 (adopted October 7, 2025, 7 to 1), the $3 nightly lodging flat tax on a short-term rental is charged per bedroom. Virginia law (Va. Code § 15.2-983) allows a registry and bars new local rules that require a use permit for a short-term rental in an owner's own primary residence.",
+  "steward": "Jason Edelman (Siren operator)",
+  "license": "CC-BY-4.0",
+  "reviewed": "2026-12-21",
+  "findings": [
+    {
+      "id": "vacation-rental-defined",
+      "stance": "rules",
+      "claim": "In Norfolk's Zoning Ordinance a vacation rental is a dwelling (or part of one) rented to one party for at least one night and fewer than 30 consecutive nights when no owner lives there as their primary residence.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "The provision of a dwelling unit, or any portion thereof, for rent to a single-party guest for a minimum of one night but fewer than 30 consecutive nights when all owners of the dwelling have their primary residence elsewhere.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The provision of a dwelling unit, or any portion thereof, for rent to a single-party guest for a minimum of one night but fewer than 30 consecutive nights when all owners of the dwelling have their primary residence elsewhere.",
+        "prefix": "rental unit (vacation rental) ",
+        "suffix": " A Conditional Use Permit is required"
+      }
+    },
+    {
+      "id": "homestay-defined",
+      "stance": "rules",
+      "claim": "A homestay is the same kind of short stay in space within a home that an owner uses as their primary residence.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "The provision of a space within a dwelling unit for rent to a guest for a minimum of one night but fewer than 30 consecutive nights when any owner of the property uses the dwelling unit as their primary residence.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The provision of a space within a dwelling unit for rent to a guest for a minimum of one night but fewer than 30 consecutive nights when any owner of the property uses the dwelling unit as their primary residence.",
+        "prefix": "Short-term rental unit (homestay) ",
+        "suffix": " A Conditional Use Permit is required"
+      }
+    },
+    {
+      "id": "vacation-rental-cup-triggers",
+      "stance": "rules",
+      "claim": "A vacation rental needs a Conditional Use Permit when it isn't registered with the City, when it is in an R-C, SF-2, SF-4 or SF-6 district and lacks the required off-street parking or has four or more bedrooms, or when it is in an R-C or D district in a building of three or more units.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "A Conditional Use Permit is required when the use: (A) Is not registered in accordance with Section 4.2.3.F(10)(f). (B) Is located in an R-C, SF-2, SF-4, or SF-6 district and: (01) Lacks off-street parking as required in Section 5.1.7.D and Table 5.1.7(D), Minimum Number of Parking Spaces; or (02) Is in a building containing four or more bedrooms, regardless of whether it is a single-family or multifamily dwelling. (C) Is located in an R-C or D district and is within a multifamily dwelling building containing three or more dwelling units.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A Conditional Use Permit is required when the use: (A) Is not registered in accordance with Section 4.2.3.F(10)(f). (B) Is located in an R-C, SF-2, SF-4, or SF-6 district and: (01) Lacks off-street parking as required in Section 5.1.7.D and Table 5.1.7(D), Minimum Number of Parking Spaces; or (02) Is in a building containing four or more bedrooms, regardless of whether it is a single-family or multifamily dwelling. (C) Is located in an R-C or D district and is within a multifamily dwelling building containing three or more dwelling units.",
+        "prefix": "their primary residence elsewhere. ",
+        "suffix": " No Conditional Use Permit to authorize"
+      }
+    },
+    {
+      "id": "occupancy-limit",
+      "stance": "rules",
+      "claim": "A vacation rental may host two guests per bedroom, and no more than 10 guests in five bedrooms at once; bedrooms are counted from the City's real property records.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "The maximum occupancy for each dwelling unit is two (2) for each bedroom and a total of no more than 10 guests staying in no more than five (5) bedrooms at any one time. For the purposes of this section, the number of bedrooms in a dwelling unit shall be the number listed in the city real property records.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The maximum occupancy for each dwelling unit is two (2) for each bedroom and a total of no more than 10 guests staying in no more than five (5) bedrooms at any one time. For the purposes of this section, the number of bedrooms in a dwelling unit shall be the number listed in the city real property records.",
+        "prefix": "to no more than ten (10) years. ",
+        "suffix": " The operator of the vacation rental"
+      }
+    },
+    {
+      "id": "operator-duties",
+      "stance": "rules",
+      "claim": "Vacation rental operators must post a sign inside and outside with a contact who can be reached at any time and can be on site within 20 minutes.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "The operator shall conspicuously post on the interior of each rental unit and the exterior of the property a sign informing guests and neighbors of the name and phone number of a person able to be on site within 20 minutes to be contacted at any time to address emergencies or complaints about activity at the property",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The operator shall conspicuously post on the interior of each rental unit and the exterior of the property a sign informing guests and neighbors of the name and phone number of a person able to be on site within 20 minutes to be contacted at any time to address emergencies or complaints about activity at the property",
+        "prefix": "all times the unit is rented: (A) ",
+        "suffix": ", person as well as the phone number of"
+      }
+    },
+    {
+      "id": "registry-strikes-citywide",
+      "stance": "rules",
+      "claim": "Citywide, a registered short-term rental with a third violation in two years is removed from the registry and can't be used as a short-term rental for one year.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "(C) For the third instance during any two-year period, the property shall be removed from the registry and shall be ineligible to be reregistered or otherwise authorized for use as a short-term rental unit for one (1) year.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "(C) For the third instance during any two-year period, the property shall be removed from the registry and shall be ineligible to be reregistered or otherwise authorized for use as a short-term rental unit for one (1) year.",
+        "prefix": "Norfolk, VA Adopted January 23, 2018 ",
+        "suffix": " If any registered short-term rental"
+      }
+    },
+    {
+      "id": "civil-penalties",
+      "stance": "rules",
+      "claim": "Operating a short-term rental in violation of the ordinance or a permit's conditions carries a civil penalty of $200 for the first summons and $500 for each one after.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "Operating the use of short-term rental (vacation rental) or short-term rental (homestay) in a manner that violates any provision of this Ordinance or any condition in any Conditional Use Permit authorizing the use of a short-term rental. The following punishments are available for any of the violations set forth in subsection (1), above: A civil penalty of $200 for the initial summons and $500 for each additional summons.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Operating the use of short-term rental (vacation rental) or short-term rental (homestay) in a manner that violates any provision of this Ordinance or any condition in any Conditional Use Permit authorizing the use of a short-term rental. The following punishments are available for any of the violations set forth in subsection (1), above: A civil penalty of $200 for the initial summons and $500 for each additional summons.",
+        "prefix": "involving the following activities: ",
+        "suffix": " Additional summonses for the same"
+      }
+    },
+    {
+      "id": "cup-is-councils",
+      "stance": "who_decides",
+      "claim": "A short-term rental that needs a Conditional Use Permit gets it only from City Council, at its discretion; the City says it takes about three to six months.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Short Term Rentals (STRs)",
+        "url": "https://www.norfolk.gov/4295/Short-Term-Rentals-STRs"
+      },
+      "quote": "A Conditional Use Permit (CUP) is a discretionary permit issued from City Council to the applicant, granting an additional use on the property (Short-Term Rental use). A CUP has associated fees to apply and takes approximately 3-6 months to be issued.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiby723pqsa7yetc5kirt5zrs422fruxlly2csb3az5asd5ytz3nca",
+        "bytes": 169592,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A Conditional Use Permit (CUP) is a discretionary permit issued from City Council to the applicant, granting an additional use on the property (Short-Term Rental use). A CUP has associated fees to apply and takes approximately 3-6 months to be issued.",
+        "prefix": "Short Term Rentals (STRs) Headline",
+        "suffix": " Following CUP approval, the applicant"
+      }
+    },
+    {
+      "id": "administrative-permit",
+      "stance": "who_decides",
+      "claim": "A property that meets the basic requirements without needing a Conditional Use Permit gets a by-right administrative permit from City Planning staff, free to apply for and good for two years.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Short Term Rentals (STRs)",
+        "url": "https://www.norfolk.gov/4295/Short-Term-Rentals-STRs"
+      },
+      "quote": "An administrative permit is issued by-right to a property that meets the basic requirements of the Zoning Ordinance without triggering the need for a Conditional Use Permit. This permit is free to apply for, lasts 2 years, and can take approximately 4-6 weeks to complete in full.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiby723pqsa7yetc5kirt5zrs422fruxlly2csb3az5asd5ytz3nca",
+        "bytes": 169592,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "An administrative permit is issued by-right to a property that meets the basic requirements of the Zoning Ordinance without triggering the need for a Conditional Use Permit. This permit is free to apply for, lasts 2 years, and can take approximately 4-6 weeks to complete in full.",
+        "prefix": "Spaces. Administrative Application ",
+        "suffix": " Overview of the administrative STR"
+      }
+    },
+    {
+      "id": "strlo-purpose",
+      "stance": "rules",
+      "claim": "The Short-Term Rental Limitation Overlay (STRL-O) exists to reduce the effects of many short-term rentals concentrated in one residential area.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "The purpose of the Short-Term Rental Limitation Overlay (STRL-O) is to reduce the adverse effects resulting from the proliferation of short-term rental units in a concentrated, residential area.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The purpose of the Short-Term Rental Limitation Overlay (STRL-O) is to reduce the adverse effects resulting from the proliferation of short-term rental units in a concentrated, residential area.",
+        "prefix": "RE NTAL LIMIT ATION O V ERLAY PURPOSE ",
+        "suffix": " APPLICABILITY The standards and"
+      }
+    },
+    {
+      "id": "strlo-300-feet",
+      "stance": "rules",
+      "claim": "Inside the overlay, a new vacation rental is eligible for registration only in a single-family or two-family dwelling more than 300 feet from an approved vacation rental.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "Any property containing either a single-family dwelling or two-family dwelling, that is located more than 300 linear feet from a short-term rental unit (vacation rental) with an Active Zoning Approval.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      }
+    },
+    {
+      "id": "strlo-existing-approvals",
+      "stance": "rules",
+      "claim": "Inside the overlay, a vacation rental that had an active zoning approval as of June 1, 2026 stays eligible to register, by the adopted ordinance text.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "Any that had an Active Zoning Approval to operate a short-term rental unit (vacation rental) as of June 1, 2026.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Any that had an Active Zoning Approval to operate a short-term rental unit (vacation rental) as of June 1, 2026.",
+        "prefix": "rental unit (vacation rental) ",
+        "suffix": " For the purposes of this section,"
+      }
+    },
+    {
+      "id": "strlo-four-strikes",
+      "stance": "rules",
+      "claim": "Inside the overlay, a registered vacation rental with a fourth documented violation in two years is removed from the registry and can't operate as a vacation rental for two years: a longer ban than the citywide one year, though it comes at the fourth violation rather than the third. A rental there approved by Conditional Use Permit is instead referred to City Council for possible revocation.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "After the fourth instance of violations as noted above during any two-year period, the property shall be removed from the registry and will be ineligible to be registered or otherwise authorized for use as a short-term rental unit (vacation rental) for two (2) years.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "After the fourth instance of violations as noted above during any two-year period, the property shall be removed from the registry and will be ineligible to be registered or otherwise authorized for use as a short-term rental unit (vacation rental) for two (2) years.",
+        "prefix": "(vacation rental) for two (2) years. ",
+        "suffix": " Short-term rental units (vacation"
+      }
+    },
+    {
+      "id": "strlo-council-vote",
+      "stance": "who_decides",
+      "claim": "City Council adopted the overlay (Ordinance No. 50525) on October 13, 2026, 7 to 1.",
+      "source": {
+        "title": "Norfolk City Council, Ordinance No. 50525: creating the Short-Term Rental Limitation Overlay (STRL-O) District (legislative record and Council Transmittal Letter)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5786"
+      },
+      "quote": "RESULT: ADOPTED [7 TO 1] AYES: Kenneth Cooper Alexander, Carlos J. Clanton, Courtney R. Doyle, Mamie B. Johnson, Jeremy D. McGee, John E. Paige, Martin A. Thomas Jr. NAYS: Thomas R. Smigiel Jr.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihwakpq55l4l36z74226plr7ymqso2saas3nnrumouws6nqprvybe",
+        "bytes": 76831,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "RESULT: ADOPTED [7 TO 1] AYES: Kenneth Cooper Alexander, Carlos J. Clanton, Courtney R. Doyle, Mamie B. Johnson, Jeremy D. McGee, John E. Paige, Martin A. Thomas Jr. NAYS: Thomas R. Smigiel Jr.",
+        "prefix": "PM City Council Formal Session Draft ",
+        "suffix": " Choose a File Properties Include"
+      }
+    },
+    {
+      "id": "strlo-civic-league",
+      "stance": "context",
+      "claim": "The overlay was initiated at the Willoughby Civic League's request.",
+      "source": {
+        "title": "Norfolk City Council, Ordinance No. 50525: creating the Short-Term Rental Limitation Overlay (STRL-O) District (legislative record and Council Transmittal Letter)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5786"
+      },
+      "quote": "Zoning text amendment initiated at the request of the Willoughby Civic League.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihwakpq55l4l36z74226plr7ymqso2saas3nnrumouws6nqprvybe",
+        "bytes": 76831,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Zoning text amendment initiated at the request of the Willoughby Civic League.",
+        "prefix": "",
+        "suffix": " ·"
+      }
+    },
+    {
+      "id": "strlo-planning-commission",
+      "stance": "who_decides",
+      "claim": "The Planning Commission split 5 to 1 in recommending the overlay.",
+      "source": {
+        "title": "Norfolk City Council, Ordinance No. 50525: creating the Short-Term Rental Limitation Overlay (STRL-O) District (legislative record and Council Transmittal Letter)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5786"
+      },
+      "quote": "By a vote of 5-1, the Planning Commission recommends approval of the text amendment a rezoning",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihwakpq55l4l36z74226plr7ymqso2saas3nnrumouws6nqprvybe",
+        "bytes": 76831,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "By a vote of 5-1, the Planning Commission recommends approval of the text amendment a rezoning",
+        "prefix": "Planning Commission Recommendation: ",
+        "suffix": " &#xa0; II."
+      }
+    },
+    {
+      "id": "willoughby-rezoned",
+      "stance": "who_decides",
+      "claim": "The same night, Council applied the overlay to the Willoughby area (Ordinance No. 50526).",
+      "source": {
+        "title": "Norfolk City Council, Ordinance No. 50526: applying the STRL-O District to the Willoughby area (legislative record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5994"
+      },
+      "quote": "Ordinance No. 50526 Adopted Oct 13, 2026 6:00 PM An Ordinance to Rezone the Properties Located in the Willoughby Area of the City to Apply the STRL-O (Short-Term Rental Limitation Overlay) District.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihozst6sd2urymks27edzl72nj4uva4iepj7niggdmhych2bxy4fa",
+        "bytes": 34907,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Ordinance No. 50526 Adopted Oct 13, 2026 6:00 PM An Ordinance to Rezone the Properties Located in the Willoughby Area of the City to Apply the STRL-O (Short-Term Rental Limitation Overlay) District.",
+        "prefix": "#2 --> City of Norfolk VA Ordinance ",
+        "suffix": " Information Department : Planning"
+      }
+    },
+    {
+      "id": "strlo-only-willoughby",
+      "stance": "rules",
+      "claim": "The City says the overlay applies only to vacation rentals inside the overlay district and the rest of the city's short-term rental rules are unchanged.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: STR Limitation Overlay – Willoughby",
+        "url": "https://www.norfolk.gov/6741/STR-Limitation-Overlay-Willoughby"
+      },
+      "quote": "No, the STRL-O regulations only apply to Vacation Rentals located within the overlay district. STR regulations will remain unchanged for the rest of the city.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibmn64wfbwtemnan2d4xn6zt2y2voep6awf46s6tuf2heyavxtzgm",
+        "bytes": 107148,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "No, the STRL-O regulations only apply to Vacation Rentals located within the overlay district. STR regulations will remain unchanged for the rest of the city.",
+        "prefix": "Ocean View or other parts of the city? ",
+        "suffix": " I purchased a property in Willoughby"
+      }
+    },
+    {
+      "id": "strlo-date-differs",
+      "stance": "weakens",
+      "claim": "The City's Willoughby page gives a different cutoff for existing vacation rentals (an active approval as of August 27, 2026) than the adopted ordinance text (June 1, 2026); the ordinance is the authority, and the difference isn't explained.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: STR Limitation Overlay – Willoughby",
+        "url": "https://www.norfolk.gov/6741/STR-Limitation-Overlay-Willoughby"
+      },
+      "quote": "Any Vacation Rental property with an active zoning approval as of August 27, 2026 is eligible to re-apply through the administrative process, regardless of their previous application type.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibmn64wfbwtemnan2d4xn6zt2y2voep6awf46s6tuf2heyavxtzgm",
+        "bytes": 107148,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Any Vacation Rental property with an active zoning approval as of August 27, 2026 is eligible to re-apply through the administrative process, regardless of their previous application type.",
+        "prefix": ". Currently Permitted Vacation Rentals ",
+        "suffix": " Once a Vacation Rental property's"
+      }
+    },
+    {
+      "id": "west-freemason-removed",
+      "stance": "context",
+      "claim": "Council has also removed vacation rentals from a neighborhood outright: in February 2025 it took them off the uses West Freemason's HC-WF1 and HC-WF2 districts allow by Conditional Use Permit.",
+      "source": {
+        "title": "Norfolk City Council, Ordinance No. 49866: removing vacation rentals from the West Freemason HC-WF1 and HC-WF2 districts (legislative record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5069"
+      },
+      "quote": "Ordinance No. 49866 Adopted Feb 25, 2025 6:00 PM An Ordinance to Amend Table 3.6.11 of the Norfolk Zoning Ordinance so as to Remove \"Short-Term Rental Unit (Vacation Rental)\" From the List of Uses that are Permissible by Conditional Use Permit Only, in the HC-WF1 and HC-WF2",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibtossqista4m3rpcksrh7cvsgtybq6x7omfiijxf7iqrd4sif4tq",
+        "bytes": 42724,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Ordinance No. 49866 Adopted Feb 25, 2025 6:00 PM An Ordinance to Amend Table 3.6.11 of the Norfolk Zoning Ordinance so as to Remove \"Short-Term Rental Unit (Vacation Rental)\" From the List of Uses that are Permissible by Conditional Use Permit Only, in the HC-WF1 and HC-WF2",
+        "prefix": "#2 --> City of Norfolk VA Ordinance ",
+        "suffix": " (West Freemason Historic and Cultural"
+      }
+    },
+    {
+      "id": "room-tax-per-bedroom",
+      "stance": "rules",
+      "claim": "Under Ordinance No. 50139, the $3.00 per-night flat lodging tax on a short-term rental is charged for each bedroom: the City Attorney's letter to Council gives a three-bedroom house for four nights as $36.00.",
+      "source": {
+        "title": "Norfolk City Council, Ordinance No. 50139: transient occupancy tax on short-term rentals, per-night flat tax per bedroom (legislative record and Council Transmittal Letter)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5429"
+      },
+      "quote": "Using the same example, guests renting a three-bedroom house in a short-term rental for four nights after this amendment becomes effective would be required to pay a flat tax of $36.00 ($3.00 per night x 3 bedrooms x 4 nights).",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreig4lbixxgbxwbmegfnvuhzj7mksiozyv2lqcpjw6oxnn2einaa66e",
+        "bytes": 36628,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Using the same example, guests renting a three-bedroom house in a short-term rental for four nights after this amendment becomes effective would be required to pay a flat tax of $36.00 ($3.00 per night x 3 bedrooms x 4 nights).",
+        "prefix": "same as is currently done by hotels. ",
+        "suffix": " &#xa0; Furthermore, this amendment is"
+      }
+    },
+    {
+      "id": "va-registry",
+      "stance": "rules",
+      "claim": "Virginia law lets a city set up a short-term rental registry, and require operators to register every year.",
+      "source": {
+        "title": "Code of Virginia § 15.2-983. Creation of registry for short-term rental of property",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter9/section15.2-983/"
+      },
+      "quote": "any locality may, by ordinance, establish a short-term rental registry and require operators within the locality to register annually.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwikej7f6fjaphadbdjhdkeprruxdpmkx42j7yvpcrgoyvma7pry",
+        "bytes": 34495,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "any locality may, by ordinance, establish a short-term rental registry and require operators within the locality to register annually.",
+        "prefix": "provision of law, general or special, ",
+        "suffix": " The registration shall be ministerial"
+      }
+    },
+    {
+      "id": "va-owner-occupied-no-cup",
+      "stance": "rules",
+      "claim": "Virginia law bars a local ordinance enacted after December 31, 2023 (or a later amendment) from requiring a special or conditional use permit for a short-term rental in a home the owner legally occupies as their primary residence.",
+      "source": {
+        "title": "Code of Virginia § 15.2-983. Creation of registry for short-term rental of property",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter9/section15.2-983/"
+      },
+      "quote": "No local ordinance enacted after December 31, 2023, or any subsequent amendment, shall require that a special exception, special use, or conditional use permit be obtained for the use of a residential dwelling as a short-term rental where the dwelling unit is also legally occupied by the property owner as his primary residence.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwikej7f6fjaphadbdjhdkeprruxdpmkx42j7yvpcrgoyvma7pry",
+        "bytes": 34495,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "No local ordinance enacted after December 31, 2023, or any subsequent amendment, shall require that a special exception, special use, or conditional use permit be obtained for the use of a residential dwelling as a short-term rental where the dwelling unit is also legally occupied by the property owner as his primary residence.",
+        "prefix": "rental within the applicable locality. ",
+        "suffix": " E. Except as provided in this section,"
+      }
+    },
+    {
+      "id": "permits-still-coming",
+      "stance": "context",
+      "claim": "Individual permits keep coming: the Planning Commission's December 17, 2026 hearing agenda included a Conditional Use Permit to operate a vacation rental.",
+      "source": {
+        "title": "Norfolk Planning Commission, Public Hearing, December 17, 2026 (agenda)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_Meeting.aspx?ID=4676"
+      },
+      "quote": "for a Conditional Use Permit to operate a Short-Term Rental (Vacation Rental)",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigcgpslae6rttfixgrnhd6eklfkbg5qswvzcn2ibrjmilsig7pi3e",
+        "bytes": 67320,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "for a Conditional Use Permit to operate a Short-Term Rental (Vacation Rental)",
+        "prefix": "10. WAYPOINT STAYS HOSPITALITY LLC, ",
+        "suffix": " at 9264 Rippard Avenue (Ward"
+      }
+    },
+    {
+      "id": "permit-and-license",
+      "stance": "rules",
+      "claim": "Every short-term rental in Norfolk needs a City zoning permit and a business license to operate legally.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Short Term Rentals (STRs)",
+        "url": "https://www.norfolk.gov/4295/Short-Term-Rentals-STRs"
+      },
+      "quote": "To legally operate within the city, all properties require a Zoning Permit and Business License.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiby723pqsa7yetc5kirt5zrs422fruxlly2csb3az5asd5ytz3nca",
+        "bytes": 169592,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "To legally operate within the city, all properties require a Zoning Permit and Business License.",
+        "prefix": "but fewer than 30 consecutive nights . ",
+        "suffix": " For further information, please see"
+      }
+    },
+    {
+      "id": "strlo-homestays",
+      "stance": "rules",
+      "claim": "The City says homestays are not affected by the Willoughby overlay.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: STR Limitation Overlay – Willoughby",
+        "url": "https://www.norfolk.gov/6741/STR-Limitation-Overlay-Willoughby"
+      },
+      "quote": "Homestays are not affected by the STRL-O and will continue to operate under pre-existing regulations.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibmn64wfbwtemnan2d4xn6zt2y2voep6awf46s6tuf2heyavxtzgm",
+        "bytes": 107148,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Homestays are not affected by the STRL-O and will continue to operate under pre-existing regulations.",
+        "prefix": "email CUP@norfolk.gov . Homestays ",
+        "suffix": " Enforcement To mitigate the adverse"
+      }
+    },
+    {
+      "id": "willoughby-vote",
+      "stance": "who_decides",
+      "claim": "Council's vote applying the overlay to Willoughby (Ordinance No. 50526) on October 13, 2026 was unanimous.",
+      "source": {
+        "title": "Norfolk City Council, Ordinance No. 50526: applying the STRL-O District to the Willoughby area (legislative record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5994"
+      },
+      "quote": "RESULT: ADOPTED [UNANIMOUS] AYES: Kenneth Cooper Alexander, Carlos J. Clanton, Courtney R. Doyle, Mamie B. Johnson, Jeremy D. McGee, John E. Paige, Thomas R. Smigiel Jr., Martin A. Thomas Jr.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-21",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihozst6sd2urymks27edzl72nj4uva4iepj7niggdmhych2bxy4fa",
+        "bytes": 34907,
+        "read": "2026-12-21",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "RESULT: ADOPTED [UNANIMOUS] AYES: Kenneth Cooper Alexander, Carlos J. Clanton, Courtney R. Doyle, Mamie B. Johnson, Jeremy D. McGee, John E. Paige, Thomas R. Smigiel Jr., Martin A. Thomas Jr.",
+        "prefix": "PM City Council Formal Session Draft ",
+        "suffix": " Choose a File Properties Include"
+      }
+    }
+  ],
+  "what_would_help": [
+    {
+      "text": "To see which path a property needs, check its zoning district, bedroom count and on-site parking against the City's Short Term Rentals page, or email the address to the City's STR team as the page asks; whether a permit needs Council is decided by the ordinance, not by the operator.",
+      "finding": "vacation-rental-cup-triggers"
+    },
+    {
+      "text": "In Willoughby west of 3rd View Street, the 300-foot rule and the earlier-approval cutoff decide eligibility; because the City's page and the ordinance give different cutoff dates, ask City Planning in writing which date it applies.",
+      "finding": "strlo-date-differs"
+    },
+    {
+      "text": "A neighborhood that wants a limit like Willoughby's can ask the Planning Commission and City Council for a text amendment and rezoning, as the Willoughby Civic League did; Council decides.",
+      "finding": "strlo-civic-league"
+    },
+    {
+      "text": "To speak on a short-term rental permit, watch the Planning Commission and City Council agendas: each Conditional Use Permit gets a public hearing before Council votes.",
+      "finding": "permits-still-coming"
+    }
+  ],
+  "records_to_request": [
+    "The current short-term rental registry and zoning-permit list, by type (vacation rental or homestay), approval path (administrative or Conditional Use Permit) and civic league, with counts for Willoughby before and after October 13, 2026 (Department of City Planning).",
+    "Records of short-term rental violations documented by the Zoning Administrator since 2024, and of registry suspensions and removals, by year (Department of City Planning).",
+    "The staff report and any map or count of vacation rentals in Willoughby prepared for the Planning Commission's May 28 and August 27, 2026 hearings on the STRL-O (Department of City Planning).",
+    "Which cutoff date (June 1 or August 27, 2026) staff apply for existing vacation rentals in the STRL-O, and any written guidance or interpretation on it (Zoning Administrator).",
+    "Transient occupancy and room tax collected from short-term rentals by month for 2025 and 2026 (Commissioner of the Revenue)."
+  ],
+  "pending": [
+    "Whether Norfolk's homestay rules that require a Conditional Use Permit (an unregistered homestay, one lacking parking, or four or more bedrooms) were enacted or amended after December 31, 2023, and so how Va. Code § 15.2-983(D) bears on them; the 2024 technical revision of §§4.2.3 and 4.3.3 was \"Continued Generally\" by Council on April 23, 2024 and no later adoption was found yet.",
+    "The ordinance's cross-references for registration point at both Section 4.2.3.F(10)(e) and 4.2.3.F(10)(f), and the definitions point at 4.2.3.F(10)(d); which subsection is the registration rule isn't settled from the text.",
+    "How often Council grants or denies short-term rental Conditional Use Permits: Siren's legislation index lists many such permits each year since 2023 (find_legislation), but outcomes have not been counted.",
+    "News coverage of the October 13, 2026 vote (WAVY reported it, including a failed amendment to shrink the buffer to 150 feet) could not be read from this environment, so it isn't a finding.",
+    "Whether any other neighborhood has asked for the STRL-O to be applied to it.",
+    "Why the City's Willoughby page uses August 27, 2026 (the date of the Planning Commission's recommending hearing) as the cutoff for existing vacation rentals when the adopted ordinance text says June 1, 2026; the Council Transmittal Letter gives no date."
+  ]
+}
