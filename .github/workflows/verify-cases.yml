@@ -1,8 +1,10 @@
 name: Verify case files
 # Re-fetch every case-file source and check each quote is still there. A
-# missing quote or a vanished page fails this job; a site that blocks this
-# runner only warns until 30 days after its last successful check; fix the finding (or mark
-# it unverified) rather than letting Siren serve a quote that's gone.
+# missing quote or a vanished page fails this job: fix the finding (or mark it
+# unverified) rather than letting Siren serve a quote that's gone. A site that
+# blocks this runner never fails it: within 30 days of its last successful
+# check it's a "??", and after that a "!!" with a warning annotation, since
+# one blocked source shouldn't stop every other check (2026-12-16).
 on:
   schedule:
     - cron: '41 10 * * 3' # Wednesdays 10:41 UTC
