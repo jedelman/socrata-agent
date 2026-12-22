@@ -1,0 +1,814 @@
+{
+  "id": "norfolk-adding-homes",
+  "title": "Can I add a home to my lot in Norfolk, and what does Virginia law change?",
+  "summary": "As of 2026-12-16. In districts whose use table lists accessory dwelling units, Norfolk allows an ADU with a single-family detached house, in the same building or a separate one: one per lot, at most 800 square feet or half the house, whichever is less, with the owner living on site while it is rented. A Conditional Use Permit can allow one with a townhouse or semi-detached house, and the Broad Creek Refresh Overlay allows that under its own standards. Ordinance No. 50114, adopted September 23, 2025, gave a by-right option where ADUs had needed a Conditional Use Permit, raised the size cap and dropped the surplus parking requirement. From July 1, 2027 Virginia deems ADUs a permitted accessory use in single-family districts and lets a locality require owner occupancy only when an application is made, but the law excludes a locality that adopted an ADU ordinance before January 1, 2026, and Norfolk adopted one in 2025: whether the state law reaches Norfolk is open (see pending). Under a 2026 law every locality of 50,000 or more must have a district allowing a house on a lot of 3,000 square feet or less; local historic districts don't count. Within half a mile of a transit station or facility, a locality may require no more than one parking space per house, duplex or townhouse and half a space per home in multifamily or mixed-use buildings; elsewhere a locality over 20,000 must offer an administrative reduction of at least 20 percent. From 2027 to 2031 a religious or nonprofit organization's mostly-affordable housing project is permitted by right if it meets the law's conditions, except on or next to industrial land and inside an air installation's compatible use zones. The state ADU law doesn't override a property owners' association's declaration or recorded covenants; a declaration can still forbid home businesses, and owners can amend it by a two-thirds vote unless it says otherwise. Which districts allow which housing types is in the Zoning Ordinance's use tables (Siren's zoning_uses tool).",
+  "steward": "Jason Edelman (Siren operator)",
+  "license": "CC-BY-4.0",
+  "reviewed": "2026-12-16",
+  "findings": [
+    {
+      "id": "norfolk-adu-adopted",
+      "stance": "rules",
+      "claim": "Norfolk City Council adopted Ordinance No. 50114, amending Table 3.2.12 and Section 4.3.3.E of the Zoning Ordinance to modify and simplify the rules for accessory dwelling units, on September 23, 2025.",
+      "source": {
+        "title": "City of Norfolk legislation: Ordinance No. 50114 (accessory dwelling units)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5187"
+      },
+      "quote": "Ordinance No. 50114 Adopted Sep 23, 2025 6:00 PM An Ordinance to Amend Table 3.2.12 and Section 4.3.3.E of the Norfolk Zoning Ordinance so as to Modify and Simplify Regulations Relating to Accessory Dwelling Units.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidnjdqwtygtjeyra7gl7arjzzz4hzsohc6qindoxxhdtbzobhngae",
+        "bytes": 39767,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Ordinance No. 50114 Adopted Sep 23, 2025 6:00 PM An Ordinance to Amend Table 3.2.12 and Section 4.3.3.E of the Norfolk Zoning Ordinance so as to Modify and Simplify Regulations Relating to Accessory Dwelling Units.",
+        "prefix": "#2 --> City of Norfolk VA Ordinance ",
+        "suffix": " Information Department : Planning"
+      }
+    },
+    {
+      "id": "norfolk-adu-by-right",
+      "stance": "context",
+      "claim": "The City's description of the 2025 change: it did not allow ADUs anywhere they weren't already permitted, but gave a by-right option in districts where an ADU had needed a Conditional Use Permit.",
+      "source": {
+        "title": "City of Norfolk legislation: Ordinance No. 50114 (accessory dwelling units)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5187"
+      },
+      "quote": "The proposed changes would not allow accessory dwellings units anywhere they are currently not permitted but would provide a by-right option in zoning districts where the use is currently only permitted with a CUP and would provide more flexibility in general.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidnjdqwtygtjeyra7gl7arjzzz4hzsohc6qindoxxhdtbzobhngae",
+        "bytes": 39767,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The proposed changes would not allow accessory dwellings units anywhere they are currently not permitted but would provide a by-right option in zoning districts where the use is currently only permitted with a CUP and would provide more flexibility in general.",
+        "prefix": "",
+        "suffix": " ·"
+      }
+    },
+    {
+      "id": "norfolk-adu-parking-dropped",
+      "stance": "context",
+      "claim": "The 2025 change also raised the size limit to half the house, capped at 800 square feet, and removed the requirement for surplus parking.",
+      "source": {
+        "title": "City of Norfolk legislation: Ordinance No. 50114 (accessory dwelling units)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5187"
+      },
+      "quote": "increasing the maximum size of ADUs to 50% of the square footage of the principal dwelling (with a cap at 800 square feet ) and removing the surplus parking requirement.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidnjdqwtygtjeyra7gl7arjzzz4hzsohc6qindoxxhdtbzobhngae",
+        "bytes": 39767,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "increasing the maximum size of ADUs to 50% of the square footage of the principal dwelling (with a cap at 800 square feet ) and removing the surplus parking requirement.",
+        "prefix": "The proposed changes include ",
+        "suffix": " &#xa0; Staff contact: Austin Peters at"
+      }
+    },
+    {
+      "id": "norfolk-adu-defined",
+      "stance": "context",
+      "claim": "The Zoning Ordinance defines an ADU as a secondary home subordinate to the main one, either part of the same building or a separate building on the same lot, with its own kitchen, bathroom and sleeping area.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 13, 2026), Section 4.3.3",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "A secondary dwelling unit established in conjunction with and clearly subordinate to a principal dwelling unit, whether part of the same structure as the principal dwelling unit, or as a detached structure on the same lot, which has a separate kitchen, bathroom, and sleeping area.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A secondary dwelling unit established in conjunction with and clearly subordinate to a principal dwelling unit, whether part of the same structure as the principal dwelling unit, or as a detached structure on the same lot, which has a separate kitchen, bathroom, and sleeping area.",
+        "prefix": "Uses. Accessory dwelling unit ",
+        "suffix": " A Conditional Use Permit may be"
+      }
+    },
+    {
+      "id": "norfolk-adu-size",
+      "stance": "rules",
+      "claim": "Under the Zoning Ordinance today, an ADU may be no larger than 800 square feet or half the area of the house, whichever is less.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 13, 2026), Section 4.3.3",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "An ADU shall not exceed 800 square feet in area or 50 percent of the area of the principal dwelling, whichever is less.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "An ADU shall not exceed 800 square feet in area or 50 percent of the area of the principal dwelling, whichever is less.",
+        "prefix": "that the unit is available for rent. ",
+        "suffix": " An ADU shall: (A) Have the same street"
+      }
+    },
+    {
+      "id": "norfolk-adu-one-per-lot",
+      "stance": "rules",
+      "claim": "One ADU per lot.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 13, 2026), Section 4.3.3",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "No more than one ADU shall be located on a lot.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "No more than one ADU shall be located on a lot.",
+        "prefix": "district in which it is located. ",
+        "suffix": " The property owner shall reside"
+      }
+    },
+    {
+      "id": "norfolk-adu-detached-house-only",
+      "stance": "rules",
+      "claim": "Under the ordinance's general ADU standards, an ADU may only be accessory to a single-family detached house.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 13, 2026), Section 4.3.3",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "An accessory dwelling unit (ADU) shall be: (A) Accessory only to a single-family detached dwelling",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "An accessory dwelling unit (ADU) shall be: (A) Accessory only to a single-family detached dwelling",
+        "prefix": "required as per Section 3.2.8.D(1)(b). ",
+        "suffix": "; and (B) Located on a lot that"
+      }
+    },
+    {
+      "id": "norfolk-adu-cup-townhouse",
+      "stance": "rules",
+      "claim": "A Conditional Use Permit may allow an ADU on a lot with a townhouse or a semi-detached house, which the general ADU standards limit to detached houses.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 13, 2026), Section 4.3.3",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "A Conditional Use Permit may be approved to authorize the development of an ADU that does not comply with the following performance standards; (A) Subsection (iii)(A), below, limited to a lot improved with a townhouse or a single-family semi-detached dwelling",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A Conditional Use Permit may be approved to authorize the development of an ADU that does not comply with the following performance standards; (A) Subsection (iii)(A), below, limited to a lot improved with a townhouse or a single-family semi-detached dwelling",
+        "prefix": "kitchen, bathroom, and sleeping area. ",
+        "suffix": "; (B) Subsection (iii)(B), below; or"
+      }
+    },
+    {
+      "id": "norfolk-adu-bcro",
+      "stance": "rules",
+      "claim": "In the Broad Creek Refresh Overlay, development under the overlay's own standards may have an ADU beside a semi-detached house or a townhouse as well as a detached house.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 13, 2026), Section 3.9.9 (Broad Creek Refresh Overlay)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "Such units shall be accessory only to a single-family detached dwelling, a single-family semi-detached dwelling, or a townhouse dwelling.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Such units shall be accessory only to a single-family detached dwelling, a single-family semi-detached dwelling, or a townhouse dwelling.",
+        "prefix": "and performance standards: (A) ",
+        "suffix": " October 2026 Norfolk, VA Adopted"
+      }
+    },
+    {
+      "id": "norfolk-adu-owner-on-site",
+      "stance": "weakens",
+      "claim": "The property owner must live on site, in the house or the ADU, whenever the unit is available for rent.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (official approved PDF, adopted January 23, 2018, updated October 13, 2026), Section 4.3.3",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "The property owner shall reside on-site, either in the principal dwelling or in the accessory dwelling unit, during times that the unit is available for rent.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifa66yp7iuyjspev4jyfmduoc5el6lavlc454j33rqnkema2aroxe",
+        "bytes": 18274064,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The property owner shall reside on-site, either in the principal dwelling or in the accessory dwelling unit, during times that the unit is available for rent.",
+        "prefix": "one ADU shall be located on a lot. ",
+        "suffix": " An ADU shall not exceed 800 square"
+      }
+    },
+    {
+      "id": "state-adu-effective",
+      "stance": "rules",
+      "claim": "Virginia's statewide ADU law, Code § 15.2-2292.4, takes effect July 1, 2027.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2292.4, Development and use of accessory dwelling units",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2292.4/"
+      },
+      "quote": "(Effective July 1, 2027) Development and use of accessory dwelling units",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiah7culxd6hggm2lnlhmkomtysba3donevjgso44mvpqps7dir7b4",
+        "bytes": 34456,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "(Effective July 1, 2027) Development and use of accessory dwelling units",
+        "prefix": "&#167; 15.2-2292.4. ",
+        "suffix": " Virginia General Assembly / LIS"
+      }
+    },
+    {
+      "id": "state-adu-deemed",
+      "stance": "rules",
+      "claim": "Once in effect, § 15.2-2292.4 deems ADUs a permitted accessory use in single-family zoning districts, and a locality may require only what the section lists. Its subsections G to I limit where it applies.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2292.4, Development and use of accessory dwelling units",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2292.4/"
+      },
+      "quote": "Zoning ordinances for single-family residential zoning districts shall be deemed to include accessory dwelling units as a permitted accessory use, and no locality shall require compliance with any other requirements except as provided in this section.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiah7culxd6hggm2lnlhmkomtysba3donevjgso44mvpqps7dir7b4",
+        "bytes": 34456,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Zoning ordinances for single-family residential zoning districts shall be deemed to include accessory dwelling units as a permitted accessory use, and no locality shall require compliance with any other requirements except as provided in this section.",
+        "prefix": "eating, cooking, and sanitation. B. ",
+        "suffix": " C. Any person proposing an ADU shall"
+      }
+    },
+    {
+      "id": "state-adu-owner-at-application",
+      "stance": "context",
+      "claim": "Among what § 15.2-2292.4 lets a locality require: owner occupancy of the house or the ADU, but only at the time an application is made.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2292.4, Development and use of accessory dwelling units",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2292.4/"
+      },
+      "quote": "Owner occupancy of the ADU or the primary dwelling, but not both, only at the time an application is submitted to construct or convert an accessory dwelling unit",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiah7culxd6hggm2lnlhmkomtysba3donevjgso44mvpqps7dir7b4",
+        "bytes": 34456,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Owner occupancy of the ADU or the primary dwelling, but not both, only at the time an application is submitted to construct or convert an accessory dwelling unit",
+        "prefix": "Compatible Use Zone restrictions; 6. ",
+        "suffix": "; 7. That the ADU shall be no more than"
+      }
+    },
+    {
+      "id": "state-adu-carve-out",
+      "stance": "weakens",
+      "claim": "The state ADU law, § 15.2-2292.4, does not apply to a locality that adopted an ADU ordinance before January 1, 2026.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2292.4, Development and use of accessory dwelling units",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2292.4/"
+      },
+      "quote": "Nothing in this section shall apply to a locality that adopted an ADU ordinance prior to January 1, 2026.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiah7culxd6hggm2lnlhmkomtysba3donevjgso44mvpqps7dir7b4",
+        "bytes": 34456,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Nothing in this section shall apply to a locality that adopted an ADU ordinance prior to January 1, 2026.",
+        "prefix": "the requirements of this section. I. ",
+        "suffix": " 2026, c. 895 . The chapters of the"
+      }
+    },
+    {
+      "id": "state-adu-private-covenants",
+      "stance": "weakens",
+      "claim": "The state ADU law does not override private agreements about how land is used, including recorded declarations and covenants.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2292.4, Development and use of accessory dwelling units",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2292.4/"
+      },
+      "quote": "Nothing in this section shall be construed to supersede or limit contracts or agreements between or among individuals or private entities related to the use of real property, including recorded declarations and covenants",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiah7culxd6hggm2lnlhmkomtysba3donevjgso44mvpqps7dir7b4",
+        "bytes": 34456,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Nothing in this section shall be construed to supersede or limit contracts or agreements between or among individuals or private entities related to the use of real property, including recorded declarations and covenants",
+        "prefix": "of an ADU and the primary dwelling. F. ",
+        "suffix": ", the provisions of condominium"
+      }
+    },
+    {
+      "id": "state-adu-poa",
+      "stance": "weakens",
+      "claim": "The state ADU law does not override a property owners' association's declaration.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2292.4, Development and use of accessory dwelling units",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2292.4/"
+      },
+      "quote": "or any declaration of a property owners' association created pursuant to the Property Owners' Association Act",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiah7culxd6hggm2lnlhmkomtysba3donevjgso44mvpqps7dir7b4",
+        "bytes": 34456,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "or any declaration of a property owners' association created pursuant to the Property Owners' Association Act",
+        "prefix": "Cooperative Act (§ 55.1-2100 et seq.), ",
+        "suffix": " (§ 55.1-1800 et seq.). G. Nothing in"
+      }
+    },
+    {
+      "id": "state-small-lot",
+      "stance": "rules",
+      "claim": "Every locality of 50,000 people or more must have at least one zoning district that allows a single-family house on a lot of 3,000 square feet or less.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2286.2, Small lot residential zoning district required",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2286.2/"
+      },
+      "quote": "Any locality with a population of 50,000 or more shall adopt, maintain, and apply to land within its boundaries at least one zoning district classification that permits a single-family dwelling on a lot with a minimum lot area not exceeding 3,000 square feet.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreia6nwr5hp4cnmlmf43xp3ewq6rth6g4io6a3ne4svqn3tvhldy2hy",
+        "bytes": 28723,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Any locality with a population of 50,000 or more shall adopt, maintain, and apply to land within its boundaries at least one zoning district classification that permits a single-family dwelling on a lot with a minimum lot area not exceeding 3,000 square feet.",
+        "prefix": "zoning district required. A. ",
+        "suffix": " B. Such zoning district"
+      }
+    },
+    {
+      "id": "state-small-lot-historic",
+      "stance": "weakens",
+      "claim": "The small-lot rule, § 15.2-2286.2, does not apply within local historic districts established under § 15.2-2306.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2286.2, Small lot residential zoning district required",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2286.2/"
+      },
+      "quote": "This section shall not apply to areas within a historic district established pursuant to § 15.2-2306",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreia6nwr5hp4cnmlmf43xp3ewq6rth6g4io6a3ne4svqn3tvhldy2hy",
+        "bytes": 28723,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "This section shall not apply to areas within a historic district established pursuant to § 15.2-2306",
+        "prefix": "the requirements of this section. D. ",
+        "suffix": " . 2026, c. 751 . The chapters of the"
+      }
+    },
+    {
+      "id": "state-transit-parking",
+      "stance": "rules",
+      "claim": "Under § 15.2-2209.4, a locality may not require more off-street parking than the section's limits for homes and mixed-use buildings in a designated area near transit.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2209.4, Minimum off-street parking requirements",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2209.4/"
+      },
+      "quote": "shall not require, as a condition of zoning approval, minimum off-street parking for residential, multifamily, or mixed-use development located within a designated area in amounts exceeding the following",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreignxvqmgpsptc52hz4sleqsdtehrcfsy4t7r347qljb3phluo2f2q",
+        "bytes": 33695,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "shall not require, as a condition of zoning approval, minimum off-street parking for residential, multifamily, or mixed-use development located within a designated area in amounts exceeding the following",
+        "prefix": "ordinance pursuant to this chapter ",
+        "suffix": ": 1. One-half of one parking space per"
+      }
+    },
+    {
+      "id": "state-transit-parking-limits",
+      "stance": "rules",
+      "claim": "Near transit, § 15.2-2209.4 limits required parking to half a space per home in multifamily or mixed-use buildings, and one space per home for houses, duplexes and townhouses.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2209.4, Minimum off-street parking requirements",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2209.4/"
+      },
+      "quote": "One-half of one parking space per dwelling unit for multifamily or mixed-use residential development; and 2. One parking space per dwelling unit for one-family and two-family dwellings and townhouses.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreignxvqmgpsptc52hz4sleqsdtehrcfsy4t7r347qljb3phluo2f2q",
+        "bytes": 33695,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "One-half of one parking space per dwelling unit for multifamily or mixed-use residential development; and 2. One parking space per dwelling unit for one-family and two-family dwellings and townhouses.",
+        "prefix": "in amounts exceeding the following: 1. ",
+        "suffix": " C. No locality shall adopt or enforce"
+      }
+    },
+    {
+      "id": "state-transit-designated-area",
+      "stance": "context",
+      "claim": "For § 15.2-2209.4's parking limits, a designated area is any parcel within half a mile of the entrance to a mass transit or public transportation station or facility.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2209.4, Minimum off-street parking requirements",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2209.4/"
+      },
+      "quote": "means any parcel located within one-half mile of the entrance to a mass transit or public transportation station or facility",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreignxvqmgpsptc52hz4sleqsdtehrcfsy4t7r347qljb3phluo2f2q",
+        "bytes": 33695,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "means any parcel located within one-half mile of the entrance to a mass transit or public transportation station or facility",
+        "prefix": "enhanced stations. \"Designated area\" ",
+        "suffix": ". For purposes of this definition,"
+      }
+    },
+    {
+      "id": "state-transit-station-defined",
+      "stance": "context",
+      "claim": "A station or facility, for § 15.2-2209.4's parking limits, is a building or enhanced structure where the public boards transit; the definition does not mention ordinary stops.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2209.4, Minimum off-street parking requirements",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2209.4/"
+      },
+      "quote": "means a building or enhanced structure where members of the general public board or disembark mass transit or public transportation.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreignxvqmgpsptc52hz4sleqsdtehrcfsy4t7r347qljb3phluo2f2q",
+        "bytes": 33695,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "means a building or enhanced structure where members of the general public board or disembark mass transit or public transportation.",
+        "prefix": "transportation station or facility\" ",
+        "suffix": " \"Mass transit or public"
+      }
+    },
+    {
+      "id": "state-parking-reduction-elsewhere",
+      "stance": "rules",
+      "claim": "Outside designated areas, a locality of more than 20,000 people must let developers ask for an administrative reduction of at least 20 percent in required parking for homes and mixed-use buildings.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2209.4, Minimum off-street parking requirements",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2209.4/"
+      },
+      "quote": "Any locality with a population greater than 20,000 shall, by ordinance, establish an administrative review process in which developers may request a reduction of minimum off-street parking requirements of not less than 20 percent for residential, multifamily, or mixed-use development proposed on parcels not located within a designated area.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreignxvqmgpsptc52hz4sleqsdtehrcfsy4t7r347qljb3phluo2f2q",
+        "bytes": 33695,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Any locality with a population greater than 20,000 shall, by ordinance, establish an administrative review process in which developers may request a reduction of minimum off-street parking requirements of not less than 20 percent for residential, multifamily, or mixed-use development proposed on parcels not located within a designated area.",
+        "prefix": "1,000 feet of the subject property. E. ",
+        "suffix": " The ordinance shall include criteria"
+      }
+    },
+    {
+      "id": "state-faith-land-dates",
+      "stance": "rules",
+      "claim": "Code § 15.2-2288.9, on affordable housing on land of religious organizations and other tax-exempt owners, is in effect from January 1, 2027 until January 1, 2031.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2288.9, Affordable housing; religious organizations and other tax-exempt properties",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2288.9/"
+      },
+      "quote": "(Effective January 1, 2027, until January 1, 2031) Affordable housing; religious organizations and other tax-exempt properties",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiavfurqe7vhsb3b4uzp6erbs4foxh73zqsogkoamv4dbvj5qk7bry",
+        "bytes": 37418,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "(Effective January 1, 2027, until January 1, 2031) Affordable housing; religious organizations and other tax-exempt properties",
+        "prefix": "&#167; 15.2-2288.9. ",
+        "suffix": " Virginia General Assembly / LIS"
+      }
+    },
+    {
+      "id": "state-faith-land-housing",
+      "stance": "rules",
+      "claim": "A mixed-use or residential project under § 15.2-2288.9 is permitted by right, notwithstanding the use, height or density local zoning otherwise permits, if it meets the section's conditions.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2288.9, Affordable housing; religious organizations and other tax-exempt properties",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2288.9/"
+      },
+      "quote": "Such mixed-use or residential project shall be permitted by right, notwithstanding the use, height, or density otherwise permitted under the local zoning ordinance.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiavfurqe7vhsb3b4uzp6erbs4foxh73zqsogkoamv4dbvj5qk7bry",
+        "bytes": 37418,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Such mixed-use or residential project shall be permitted by right, notwithstanding the use, height, or density otherwise permitted under the local zoning ordinance.",
+        "prefix": "tax-exempt nonprofit organization. B. ",
+        "suffix": " No locality shall require, as a"
+      }
+    },
+    {
+      "id": "state-faith-land-affordable",
+      "stance": "rules",
+      "claim": "Among § 15.2-2288.9's conditions: at least 60 percent of the homes must be affordable, rentals at 80 percent of area median income or less and homes for sale at up to 120 percent.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2288.9, Affordable housing; religious organizations and other tax-exempt properties",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2288.9/"
+      },
+      "quote": "At least 60 percent of the mixed use or residential project's total housing units are for affordable housing at 80 percent or less of the area median income, as defined by the U.S. Department of Housing and Urban Development income limits and rent schedules, for rental units and up to 120 percent of the area median income for for-sale units",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiavfurqe7vhsb3b4uzp6erbs4foxh73zqsogkoamv4dbvj5qk7bry",
+        "bytes": 37418,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "At least 60 percent of the mixed use or residential project's total housing units are for affordable housing at 80 percent or less of the area median income, as defined by the U.S. Department of Housing and Urban Development income limits and rent schedules, for rental units and up to 120 percent of the area median income for for-sale units",
+        "prefix": "to the development application. 2. ",
+        "suffix": ", and such affordability is recorded"
+      }
+    },
+    {
+      "id": "state-faith-land-height",
+      "stance": "rules",
+      "claim": "Local zoning must allow a project under § 15.2-2288.9 at least 45 feet, or the height of the tallest building within 500 feet if greater; in a historic district established by January 1, 2026, the district's own height rules control.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2288.9, Affordable housing; religious organizations and other tax-exempt properties",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2288.9/"
+      },
+      "quote": "(i) a building height of 45 feet, or the height of the tallest existing building within 500 feet, whichever is greater, excluding any building granted any additional height above what is permitted by right in the zoning district in which that building is located via a special exception approval; however, for a property located within a designated historic district established as of January 1, 2026, the maximum permitted building height shall be controlled by the regulations governing the historic district",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiavfurqe7vhsb3b4uzp6erbs4foxh73zqsogkoamv4dbvj5qk7bry",
+        "bytes": 37418,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "(i) a building height of 45 feet, or the height of the tallest existing building within 500 feet, whichever is greater, excluding any building granted any additional height above what is permitted by right in the zoning district in which that building is located via a special exception approval; however, for a property located within a designated historic district established as of January 1, 2026, the maximum permitted building height shall be controlled by the regulations governing the historic district",
+        "prefix": "shall be deemed to allow, at a minimum ",
+        "suffix": "; (ii) a density of 20 units per acre,"
+      }
+    },
+    {
+      "id": "state-faith-land-industrial",
+      "stance": "weakens",
+      "claim": "§ 15.2-2288.9 does not apply to land zoned for industrial use or next to it.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2288.9, Affordable housing; religious organizations and other tax-exempt properties",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2288.9/"
+      },
+      "quote": "The provisions of this section shall not apply to property zoned for or adjacent to land zoned for industrial use.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiavfurqe7vhsb3b4uzp6erbs4foxh73zqsogkoamv4dbvj5qk7bry",
+        "bytes": 37418,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The provisions of this section shall not apply to property zoned for or adjacent to land zoned for industrial use.",
+        "prefix": "ordinance, whichever is less. E. ",
+        "suffix": " F. Nothing in this section shall apply"
+      }
+    },
+    {
+      "id": "state-faith-land-aicuz",
+      "stance": "weakens",
+      "claim": "§ 15.2-2288.9 does not apply to any parcel inside the Air Installation Compatible Use Zones footprint in a locality with a U.S. military air installation or a master jet base's auxiliary landing field.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2288.9, Affordable housing; religious organizations and other tax-exempt properties",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2288.9/"
+      },
+      "quote": "this section shall not apply to any parcel located within the Air Installation Compatible Use Zones footprint in any locality in which a United States military air installation or an auxiliary landing field used in connection with flight operations arising from a master jet base is located",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiavfurqe7vhsb3b4uzp6erbs4foxh73zqsogkoamv4dbvj5qk7bry",
+        "bytes": 37418,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "this section shall not apply to any parcel located within the Air Installation Compatible Use Zones footprint in any locality in which a United States military air installation or an auxiliary landing field used in connection with flight operations arising from a master jet base is located",
+        "prefix": "the provisions of subsection A, ",
+        "suffix": ". Additionally, nothing in this"
+      }
+    },
+    {
+      "id": "hoa-home-business",
+      "stance": "weakens",
+      "claim": "A property owners' association may not prohibit a home-based business unless its declaration provides otherwise.",
+      "source": {
+        "title": "Code of Virginia § 55.1-1821, Home-based businesses permitted; compliance with local ordinances",
+        "url": "https://law.lis.virginia.gov/vacode/title55.1/chapter18/section55.1-1821/"
+      },
+      "quote": "Except to the extent that the declaration provides otherwise, no association shall prohibit any lot owner from operating a home-based business within his personal residence.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiar23vjk4tj3fszvcokg4yu7hgvhe5saaop3vl3xf6i4pjxctip4i",
+        "bytes": 30928,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Except to the extent that the declaration provides otherwise, no association shall prohibit any lot owner from operating a home-based business within his personal residence.",
+        "prefix": "compliance with local ordinances. A. ",
+        "suffix": " The association may, however,"
+      }
+    },
+    {
+      "id": "hoa-amendment",
+      "stance": "who_decides",
+      "claim": "Unless the declaration provides otherwise, owners can amend it by a two-thirds vote of the lot owners.",
+      "source": {
+        "title": "Code of Virginia § 55.1-1829, Amendment to declaration and bylaws; consent of mortgagee",
+        "url": "https://law.lis.virginia.gov/vacode/title55.1/chapter18/section55.1-1829/"
+      },
+      "quote": "Except as otherwise provided in the declaration, a declaration may be amended by a two-thirds vote of the lot owners.",
+      "found_by": "Claude Code, in a session with Jason Edelman (Siren operator)",
+      "checked": "2026-12-16",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifxz6ixoztdupi5nibnzo7ezmc5xwth2ixh72w3la5sb5qibsaa2m",
+        "bytes": 30787,
+        "read": "2026-12-16",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Except as otherwise provided in the declaration, a declaration may be amended by a two-thirds vote of the lot owners.",
+        "prefix": "affect mortgagee rights. D. ",
+        "suffix": " E. An action to challenge the validity"
+      }
+    }
+  ],
+  "what_would_help": [
+    {
+      "text": "Ask the City Attorney or Planning whether Norfolk's 2025 ADU ordinance puts it under the state law's carve-out, so residents know which rules apply after July 1, 2027.",
+      "finding": "state-adu-carve-out"
+    },
+    {
+      "text": "Ask Planning how Norfolk meets the small-lot rule: which district allows a house on 3,000 square feet or less, and where it is mapped.",
+      "finding": "state-small-lot"
+    },
+    {
+      "text": "Ask Planning which places in Norfolk count as a transit station or facility for the parking cap.",
+      "finding": "state-transit-station-defined"
+    }
+  ],
+  "records_to_request": [
+    "Zoning certificates or permits issued for accessory dwelling units since September 23, 2025, by zoning district, and how many of them needed a Conditional Use Permit.",
+    "Any City Attorney opinion or Planning memo on whether Code of Virginia § 15.2-2292.4 will apply to Norfolk from July 1, 2027.",
+    "The Planning Department's analysis of how Norfolk complies with Code of Virginia § 15.2-2286.2 (small-lot districts)."
+  ],
+  "pending": [
+    "Whether § 15.2-2292.4 applies to Norfolk: Norfolk adopted an ADU ordinance on September 23, 2025, and the law exempts a locality that adopted one before January 1, 2026. No official reading found yet.",
+    "How Norfolk meets § 15.2-2286.2's small-lot rule, which asks for a district of any kind. Leads read in the Zoning Ordinance on 2026-12-16, not yet findings: the Ghent (HC-G1 to HC-G3) and West Freemason (HC-WF1, HC-WF2) districts list a 2,500 square-foot minimum for a single-family lot, but may fall under the law's historic-district exclusion; the SF districts allow a lot down to 2,500 square feet only with a Conditional Use Permit; the Huntersville Neighborhood Resilience Overlay lists 2,500 square feet for houses built to the City's Traditional Neighborhood Plan Book. Whether any of these meets the law is not settled.",
+    "Which housing types each single-family district allows (two-family dwellings, live-work, corner stores): in the Zoning Ordinance's use tables, read with Siren's zoning_uses tool; a table cell can't be quoted, so these aren't findings.",
+    "The Upcycle the Suburbs research (2026-12-02, a research agent's reading, not yet checked) lists HB 611 and SB 717 as continued to the 2027 General Assembly session. Their LIS pages not yet read.",
+    "Whether any Norfolk parcels lie inside an Air Installation Compatible Use Zones footprint, which § 15.2-2288.9 H excludes from the faith and nonprofit housing law: not yet read.",
+    "The Broad Creek Refresh Overlay's own development option (small multi-family homes by zoning certificate, ADUs up to 600 square feet, its parking rules): read in passing on 2026-12-16, not yet findings.",
+    "The 2026 Acts of Assembly chapters behind these sections (cc. 751, 895, 1009, 1075, 1096) weren't read, so any delayed compliance date in their enactment clauses is unchecked.",
+    "Next from the Upcycle the Suburbs research (jason-edelman.org/upcycle-suburbs): what a Norfolk acre yields in tax by the era it was built (assessor and tax-rate sources), street upkeep costs, neighborhood shops, and the published literature on upzoning, density and driving."
+  ]
+}
