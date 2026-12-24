@@ -168,6 +168,10 @@ export default {
       // design vision and document list; they name only the Mayor, in office.
       'www.norfolk.gov/6267/MacArthur-Center',
       'www.norfolk.gov/6702/Project-Overview',
+      // Read 2026-12-24 by the case-file routine: the Resilience Quotient
+      // zoning amendment (what is proposed, dates, questions and answers); it
+      // names no person, only the Planning Department's shared email and phone.
+      'www.norfolk.gov/6849/Resilience-Quotient-RQ-Amendment',
       // News, by section only (Jason, 2026-11-11: "If a name is quoted in a
       // news article it's public info and OK to quote. News orgs have vetting
       // and fact checking liabilities that we can gate on."). A whole news

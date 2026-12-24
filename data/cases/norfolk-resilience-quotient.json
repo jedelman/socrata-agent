@@ -1,0 +1,718 @@
+{
+  "id": "norfolk-resilience-quotient",
+  "title": "Is Norfolk rolling back its Resilience Quotient building rules, and who decides?",
+  "summary": "As of December 24, 2026, the records show a proposal under way that has not yet changed the rules. The Resilience Quotient, in the Zoning Ordinance since 2018, still applies to new development and substantial redevelopment. The City Planning Commission started an amendment on October 22, 2026. Today, multi-family, mixed-use and commercial projects must raise the ground floor and then capture 1.25 inches of rain, earn points from a menu, or meet an alternative such as green building certification or reuse of a historic structure. Staff propose to make that second step optional and reward it with zoning bonuses. The City says a 16-inch minimum floor elevation would stay mandatory; the ordinance now says 8 inches for non-residential buildings. Single-family homes would keep the elevation and the water-or-trees rules, and get a choice in place of required generator or solar wiring. Staff's November slides also list two cuts in the Coastal Resilience Overlay: the extra foot of elevation for equipment, and pervious parking. The City says floodplain, stormwater and building code rules would not change, and that many projects earned points for things already required. WHRO reported that many residents voiced concern at a December 10, 2026 session. City Council decides, after public hearings by the Planning Commission and Council. The City's own page gives two schedules: hearings tentatively in January or February 2027, and hearings in spring 2027.",
+  "steward": "Jason Edelman (Siren operator)",
+  "license": "CC-BY-4.0",
+  "reviewed": "2026-12-24",
+  "findings": [
+    {
+      "id": "rule-in-force",
+      "stance": "rules",
+      "claim": "The Resilience Quotient (Section 5.12) is still in the Zoning Ordinance as updated December 15, 2026: unless exempt, all development has to comply with it.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (PDF, adopted January 23, 2018, updated December 15, 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "Unless exempted by this section, all development shall comply with the resilience quotient standards of this section.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwif3nfdkjppgvm4bhmb4ukrx4wzee4atmklfqs3vyatwa2pwoka",
+        "bytes": 18057952,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Unless exempted by this section, all development shall comply with the resilience quotient standards of this section.",
+        "prefix": "safe lifestyles 5.12.2. APPLICABILITY ",
+        "suffix": " EXEMPTED DEVELOPMENT The following"
+      }
+    },
+    {
+      "id": "single-family-elevation-now",
+      "stance": "rules",
+      "claim": "Under the current single-family standards (which a builder may use instead of full site plan review), the lowest habitable floor and all significant electrical and mechanical equipment must be at least 16 inches above the highest existing grade beside the front of the house, unless the floodplain overlay requires more.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (PDF, adopted January 23, 2018, updated December 15, 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "equipment shall be elevated at least 16 inches above the highest existing grade adjacent to the front façade of the structure, unless a greater elevation is required by the provisions of the FPCH-O district.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwif3nfdkjppgvm4bhmb4ukrx4wzee4atmklfqs3vyatwa2pwoka",
+        "bytes": 18057952,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "equipment shall be elevated at least 16 inches above the highest existing grade adjacent to the front façade of the structure, unless a greater elevation is required by the provisions of the FPCH-O district.",
+        "prefix": "significant electrical and mechanical ",
+        "suffix": " Stormwater Management Either of the"
+      }
+    },
+    {
+      "id": "single-family-wiring-now",
+      "stance": "rules",
+      "claim": "The same single-family standards also require wiring and connections so the house can safely use a generator, or connect solar, wind or another local source.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (PDF, adopted January 23, 2018, updated December 15, 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "The electrical systems of the dwelling shall be designed with pre-installed wiring and connections to allow safe use of a generator during electricity outages and/or connection of solar, wind, or other locally-generated electricity source.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwif3nfdkjppgvm4bhmb4ukrx4wzee4atmklfqs3vyatwa2pwoka",
+        "bytes": 18057952,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The electrical systems of the dwelling shall be designed with pre-installed wiring and connections to allow safe use of a generator during electricity outages and/or connection of solar, wind, or other locally-generated electricity source.",
+        "prefix": "small trees. Energy Resilience ",
+        "suffix": " The ZA, for good cause shown, may"
+      }
+    },
+    {
+      "id": "rainfall-capture-now",
+      "stance": "rules",
+      "claim": "For multi-family and non-residential development, one of the current standards is to keep the first 1.25 inches of rain from a storm on site, unless an approved regional stormwater system is available. A development can choose a menu of points instead.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (PDF, adopted January 23, 2018, updated December 15, 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "100% of the drainage from impervious surfaces on the site shall be captured and retained on site with sufficient storage to keep the first 1.25 inches of rainwater from an individual rain event on site without discharging onto neighboring properties or rights-of-way",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwif3nfdkjppgvm4bhmb4ukrx4wzee4atmklfqs3vyatwa2pwoka",
+        "bytes": 18057952,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "100% of the drainage from impervious surfaces on the site shall be captured and retained on site with sufficient storage to keep the first 1.25 inches of rainwater from an individual rain event on site without discharging onto neighboring properties or rights-of-way",
+        "prefix": "the provisions of the FPCH-O district. ",
+        "suffix": " unless a regional stormwater"
+      }
+    },
+    {
+      "id": "points-menu-now",
+      "stance": "rules",
+      "claim": "The current points menu for multi-family development sets a minimum that rises with size: 200 or more units need 10 points, at least 2 in each of three components (risk reduction, stormwater management, energy resilience).",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (PDF, adopted January 23, 2018, updated December 15, 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "200 or more units: 10 points total, no less than 2 points per component.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwif3nfdkjppgvm4bhmb4ukrx4wzee4atmklfqs3vyatwa2pwoka",
+        "bytes": 18057952,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "200 or more units: 10 points total, no less than 2 points per component.",
+        "prefix": "no less than 2 points per component. ",
+        "suffix": " Any actions taken to meet the general"
+      }
+    },
+    {
+      "id": "initiated-october-22",
+      "stance": "confirms",
+      "claim": "The City Planning Commission initiated the amendment on October 22, 2026. Hearings by the Planning Commission and City Council were still to come.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Resilience Quotient (RQ) Amendment",
+        "url": "https://www.norfolk.gov/6849/Resilience-Quotient-RQ-Amendment"
+      },
+      "quote": "October 22, 2026 - City Planning Commission initiated RQ amendment updates",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih5jpenjvxr7c5slzsy52r3ixibok52nt2kbd2qxn75uw3xd5u6zy",
+        "bytes": 124274,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "October 22, 2026 - City Planning Commission initiated RQ amendment updates",
+        "prefix": "engagement or meeting opportunities. ",
+        "suffix": " November 19, 2026 - City Planning"
+      }
+    },
+    {
+      "id": "commercial-elevation-now",
+      "stance": "rules",
+      "claim": "For non-residential development, the ordinance's current minimum elevation is 8 inches, unless the floodplain overlay requires more. The City's page describes 16 inches as the minimum.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (PDF, adopted January 23, 2018, updated December 15, 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "equipment shall be elevated at least 8 inches above the highest adjacent grade unless a greater elevation is required by the provisions of the FPCH-O district.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwif3nfdkjppgvm4bhmb4ukrx4wzee4atmklfqs3vyatwa2pwoka",
+        "bytes": 18057952,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "equipment shall be elevated at least 8 inches above the highest adjacent grade unless a greater elevation is required by the provisions of the FPCH-O district.",
+        "prefix": "significant electrical and mechanical ",
+        "suffix": " 100% of the drainage from impervious"
+      }
+    },
+    {
+      "id": "larger-projects-optional",
+      "stance": "confirms",
+      "claim": "For everything but single-family homes, staff propose to turn the Resilience Quotient into an optional program. Capturing the first 1.25 inches of rain, a compliance route today, is listed among the improvements that would earn incentives.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Norfolk's Resilience Quotient, Overview and Proposed Amendments (PDF, slides for the December 10, 2026 public session)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/116790"
+      },
+      "quote": "Convert to an optional program where selected improvements will result in optional incentives",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibjcjom3dmqr6skm2vs5q7wkz53kghogigjsuhnfv6kmtogz3gmzq",
+        "bytes": 640843,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Convert to an optional program where selected improvements will result in optional incentives",
+        "prefix": "Concept • For all other development: • ",
+        "suffix": " • Improvements to be adjusted to"
+      }
+    },
+    {
+      "id": "voluntary-for-larger-projects",
+      "stance": "confirms",
+      "claim": "For multi-family, mixed-use and commercial projects, the City says a 16-inch minimum floor elevation would be mandatory and the points system would become voluntary.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Resilience Quotient (RQ) Amendment",
+        "url": "https://www.norfolk.gov/6849/Resilience-Quotient-RQ-Amendment"
+      },
+      "quote": "The 16-inch minimum floor elevation remains mandatory, while the Resilient Point System becomes voluntary.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih5jpenjvxr7c5slzsy52r3ixibok52nt2kbd2qxn75uw3xd5u6zy",
+        "bytes": 124274,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The 16-inch minimum floor elevation remains mandatory, while the Resilient Point System becomes voluntary.",
+        "prefix": "mixed-use, and commercial projects? ",
+        "suffix": " Under preliminary concepts open for"
+      }
+    },
+    {
+      "id": "bonuses-proposed",
+      "stance": "confirms",
+      "claim": "Developers who choose to earn points would get zoning bonuses. The City's draft list includes faster reviews, smaller setbacks, less required parking, more height, less landscape planting and more signage.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Resilience Quotient (RQ) Amendment",
+        "url": "https://www.norfolk.gov/6849/Resilience-Quotient-RQ-Amendment"
+      },
+      "quote": "Proposed bonuses include faster subsequent plan and permit review timelines, reduced side or rear setbacks, reduced off-street parking requirements, additional building height, reduced landscape planting units (EPUs), and increased signage allowances.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih5jpenjvxr7c5slzsy52r3ixibok52nt2kbd2qxn75uw3xd5u6zy",
+        "bytes": 124274,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Proposed bonuses include faster subsequent plan and permit review timelines, reduced side or rear setbacks, reduced off-street parking requirements, additional building height, reduced landscape planting units (EPUs), and increased signage allowances.",
+        "prefix": "Draft Zoning Bonuses (per 3 pts): ",
+        "suffix": " 6. How can I share feedback? Staff is"
+      }
+    },
+    {
+      "id": "single-family-proposed",
+      "stance": "confirms",
+      "claim": "For single-family homes, the City proposes to replace the required generator or solar pre-wiring with a choice: one extra tree, solar or wind energy, a battery or generator, or the pre-wiring.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Resilience Quotient (RQ) Amendment",
+        "url": "https://www.norfolk.gov/6849/Resilience-Quotient-RQ-Amendment"
+      },
+      "quote": "Instead of mandatory generator or solar pre-wiring, builders would now be able to pick one option: plant or preserve one extra tree, install solar or wind energy, install a battery backup or generator, or install generator/solar/wind pre-wiring.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih5jpenjvxr7c5slzsy52r3ixibok52nt2kbd2qxn75uw3xd5u6zy",
+        "bytes": 124274,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Instead of mandatory generator or solar pre-wiring, builders would now be able to pick one option: plant or preserve one extra tree, install solar or wind energy, install a battery backup or generator, or install generator/solar/wind pre-wiring.",
+        "prefix": "1 to 2 trees per 25 feet of frontage. ",
+        "suffix": " 5. What is proposed for multi-family,"
+      }
+    },
+    {
+      "id": "coastal-overlay-changes",
+      "stance": "confirms",
+      "claim": "Staff's November 19, 2026 slides to the Planning Commission also list changes to the Coastal Resilience Overlay, the higher-flood-risk areas: dropping the extra foot of elevation for electrical and mechanical equipment, and dropping the requirement for pervious parking surfaces.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Resilience Quotient slides for the City Planning Commission, November 19, 2026 (PDF)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/116648/Resilience-Quotient-111926-CPC-Slides"
+      },
+      "quote": "Remove requirement for 1' of additional elevation for electrical/mechanical equipment • Remove requirement for pervious parking surfaces",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidrmwi73wrda3b4tmkokbmr4fddzpp2rmfyavnwfoo6sebkjurpn4",
+        "bytes": 422501,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Remove requirement for 1' of additional elevation for electrical/mechanical equipment • Remove requirement for pervious parking surfaces",
+        "prefix": "• Revise Coastal Resilience Overlay • ",
+        "suffix": " • General corrections and cleanups •"
+      }
+    },
+    {
+      "id": "coastal-overlay-equipment-now",
+      "stance": "rules",
+      "claim": "What the overlay requires today for equipment: electrical and mechanical systems one foot above the minimum required finished floor.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (PDF, adopted January 23, 2018, updated December 15, 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "All significant elements of electrical and mechanical systems shall be elevated one foot above the minimum required finished floor elevation.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwif3nfdkjppgvm4bhmb4ukrx4wzee4atmklfqs3vyatwa2pwoka",
+        "bytes": 18057952,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "All significant elements of electrical and mechanical systems shall be elevated one foot above the minimum required finished floor elevation.",
+        "prefix": "OVERLAY DISTR ICT Ground Floor Height ",
+        "suffix": " Conduits containing electrical wiring"
+      }
+    },
+    {
+      "id": "phase-one-adopted",
+      "stance": "context",
+      "claim": "This is the second round of changes to development standards. The slides say a first set was adopted on August 25, 2026.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Resilience Quotient slides for the City Planning Commission, November 19, 2026 (PDF)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/116648/Resilience-Quotient-111926-CPC-Slides"
+      },
+      "quote": "A set of amendments were adopted August 25th to address the first two points above",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidrmwi73wrda3b4tmkokbmr4fddzpp2rmfyavnwfoo6sebkjurpn4",
+        "bytes": 422501,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A set of amendments were adopted August 25th to address the first two points above",
+        "prefix": "requirements • Resilience Quotient • ",
+        "suffix": " • Another set of amendments is needed"
+      }
+    },
+    {
+      "id": "coastal-overlay-pervious-now",
+      "stance": "rules",
+      "claim": "What the overlay requires today for new parking spaces: pervious materials, with drainage sent to on-site systems that hold at least the first 1.5 inches of rain. (The Zoning Administrator may modify this for some one- and two-family homes.)",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (PDF, adopted January 23, 2018, updated December 15, 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "The surface area of new parking spaces shall consist of pervious materials and all parking lot drainage shall be directed into on-site systems designed to hold and infiltrate no less than the first 1.5 inches of rainfall from a single storm event.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwif3nfdkjppgvm4bhmb4ukrx4wzee4atmklfqs3vyatwa2pwoka",
+        "bytes": 18057952,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The surface area of new parking spaces shall consist of pervious materials and all parking lot drainage shall be directed into on-site systems designed to hold and infiltrate no less than the first 1.5 inches of rainfall from a single storm event.",
+        "prefix": "the principal use(s) on the property. ",
+        "suffix": " The ZA may modify this requirement for"
+      }
+    },
+    {
+      "id": "city-reason-routine-points",
+      "stance": "context",
+      "claim": "The City's stated reason: its review found many projects earned points for things already required by state stormwater or building code rules.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Resilience Quotient (RQ) Amendment",
+        "url": "https://www.norfolk.gov/6849/Resilience-Quotient-RQ-Amendment"
+      },
+      "quote": "A recent review of the program showed many projects were earning points through routine baseline rules",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih5jpenjvxr7c5slzsy52r3ixibok52nt2kbd2qxn75uw3xd5u6zy",
+        "bytes": 124274,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A recent review of the program showed many projects were earning points through routine baseline rules",
+        "prefix": "- not only in high-risk flood zones. ",
+        "suffix": " &ndash; things that were required by"
+      }
+    },
+    {
+      "id": "city-sample-30-plans",
+      "stance": "context",
+      "claim": "The City's evidence on larger projects is a sample of 30 site plans from 2023 to 2026. 63% used the points menu, and 79% (apparently of those) received points for meeting standard landscaping requirements.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Norfolk's Resilience Quotient, Overview and Proposed Amendments (PDF, slides for the December 10, 2026 public session)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/116790"
+      },
+      "quote": "63% of site plans* elected the point menu option 79% received points for meeting standard landscaping requirements",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibjcjom3dmqr6skm2vs5q7wkz53kghogigjsuhnfv6kmtogz3gmzq",
+        "bytes": 640843,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "63% of site plans* elected the point menu option 79% received points for meeting standard landscaping requirements",
+        "prefix": "capacity to meet this requirement ",
+        "suffix": " 79% received points for meeting the"
+      }
+    },
+    {
+      "id": "single-family-results",
+      "stance": "context",
+      "claim": "By the City's estimate, since March 1, 2018 about 1,600 single-family structures have been elevated 16 inches or more and wired for a generator, solar or wind.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Norfolk's Resilience Quotient, Overview and Proposed Amendments (PDF, slides for the December 10, 2026 public session)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/116790"
+      },
+      "quote": "Approximately 1,600* structures elevated 16” or more and wired for generator/solar/wind",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibjcjom3dmqr6skm2vs5q7wkz53kghogigjsuhnfv6kmtogz3gmzq",
+        "bytes": 640843,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Approximately 1,600* structures elevated 16” or more and wired for generator/solar/wind",
+        "prefix": "Tables How It's Going - Single-Family ",
+        "suffix": " -and- Approximately 160,000 gallons of"
+      }
+    },
+    {
+      "id": "city-says-flood-rules-stay",
+      "stance": "context",
+      "claim": "The City says the amendment would not change its floodplain regulations, stormwater laws, Chesapeake Bay buffer rules or the statewide building code.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Resilience Quotient (RQ) Amendment",
+        "url": "https://www.norfolk.gov/6849/Resilience-Quotient-RQ-Amendment"
+      },
+      "quote": "The RQ is a supplemental zoning tool and does not alter Norfolk's Floodplain Management Regulations (FPCH-O), state and City stormwater management laws enforced by Public Works, Chesapeake Bay Preservation Area (CBPA) buffer rules, or the Virginia Uniform Statewide Building Code.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih5jpenjvxr7c5slzsy52r3ixibok52nt2kbd2qxn75uw3xd5u6zy",
+        "bytes": 124274,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The RQ is a supplemental zoning tool and does not alter Norfolk's Floodplain Management Regulations (FPCH-O), state and City stormwater management laws enforced by Public Works, Chesapeake Bay Preservation Area (CBPA) buffer rules, or the Virginia Uniform Statewide Building Code.",
+        "prefix": "or major City resilience programs? No. ",
+        "suffix": " Large-scale public initiatives,"
+      }
+    },
+    {
+      "id": "residents-object",
+      "stance": "weakens",
+      "claim": "WHRO reported on December 11, 2026 that many residents at the December 10 public session were concerned about the proposal, given recent flooding.",
+      "source": {
+        "title": "WHRO, December 11, 2026: \"Norfolk residents voice concerns on proposed rollback of resilient building standards\"",
+        "url": "https://www.whro.org/environment/2026-12-11/norfolk-residents-voice-concerns-on-proposed-rollback-of-resilient-building-standards"
+      },
+      "quote": "At a public input session Thursday night, many Norfolk residents said they’re concerned about the city’s proposal to change zoning rules meant to boost resilience",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicoh2wqi6nus2s2ajydusi4z5y3sfjrs7x3jmjtwvvo3mibz5zo2u",
+        "bytes": 173342,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "At a public input session Thursday night, many Norfolk residents said they’re concerned about the city’s proposal to change zoning rules meant to boost resilience",
+        "prefix": "and redevelopment projects. ",
+        "suffix": " , especially in light of major recent"
+      }
+    },
+    {
+      "id": "wetlands-watch-refine",
+      "stance": "weakens",
+      "claim": "The executive director of Wetlands Watch, a nonprofit that WHRO says helped push for the 2018 ordinance, told WHRO in October 2026 that the program should be refined, not walked away from.",
+      "source": {
+        "title": "WHRO, October 19, 2026: \"Norfolk considering rolling back building standards meant to boost climate resilience\"",
+        "url": "https://www.whro.org/environment/2026-10-19/norfolk-considering-rolling-back-building-standards-meant-to-boost-climate-resilience"
+      },
+      "quote": "But when things happen or efforts don't pan out exactly as you hope that they would, you don't just walk away from them completely. You work to refine them.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif3rxnakk7tvckvsjg42d7pn3e6p4ogvdh2i7etjevj4r7oviuph4",
+        "bytes": 170755,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "But when things happen or efforts don't pan out exactly as you hope that they would, you don't just walk away from them completely. You work to refine them.",
+        "prefix": "they've never been done before. ",
+        "suffix": " And it just feels like that effort"
+      }
+    },
+    {
+      "id": "builders-support",
+      "stance": "context",
+      "claim": "WHRO reported that a developer with the Coastal Virginia Building Industry Association argued at the session that stricter resilience rules conflict with the need for more housing.",
+      "source": {
+        "title": "WHRO, December 11, 2026: \"Norfolk residents voice concerns on proposed rollback of resilient building standards\"",
+        "url": "https://www.whro.org/environment/2026-12-11/norfolk-residents-voice-concerns-on-proposed-rollback-of-resilient-building-standards"
+      },
+      "quote": "pushed back, saying there’s “a fundamental rub” between making resilience rules stricter and needing more housing.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicoh2wqi6nus2s2ajydusi4z5y3sfjrs7x3jmjtwvvo3mibz5zo2u",
+        "bytes": 173342,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "pushed back, saying there’s “a fundamental rub” between making resilience rules stricter and needing more housing.",
+        "prefix": "Building Industry Association, ",
+        "suffix": " \"How does adding regulation help with"
+      }
+    },
+    {
+      "id": "ordinance-not-drafted",
+      "stance": "weakens",
+      "claim": "No final text existed as of the December 10 session: its slides put staff's drafting of the ordinance, and the Planning Commission hearing on it, in the future.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Norfolk's Resilience Quotient, Overview and Proposed Amendments (PDF, slides for the December 10, 2026 public session)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/116790"
+      },
+      "quote": "Staff to draft ordinance and present for Planning Commission hearing",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreibjcjom3dmqr6skm2vs5q7wkz53kghogigjsuhnfv6kmtogz3gmzq",
+        "bytes": 640843,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Staff to draft ordinance and present for Planning Commission hearing",
+        "prefix": "to Planning Commission • Future - ",
+        "suffix": " • Updates will be published to project"
+      }
+    },
+    {
+      "id": "timeline-january-february",
+      "stance": "confirms",
+      "claim": "The City's page tentatively lists the City Council public hearing for January or February 2027.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Resilience Quotient (RQ) Amendment",
+        "url": "https://www.norfolk.gov/6849/Resilience-Quotient-RQ-Amendment"
+      },
+      "quote": "Presentation to City Council at Public Hearing, tentatively January or February 2027",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih5jpenjvxr7c5slzsy52r3ixibok52nt2kbd2qxn75uw3xd5u6zy",
+        "bytes": 124274,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Presentation to City Council at Public Hearing, tentatively January or February 2027",
+        "prefix": "January or February 2027 TBD - ",
+        "suffix": " You can email Plan.Dev@norfolk.gov to"
+      }
+    },
+    {
+      "id": "timeline-spring",
+      "stance": "weakens",
+      "claim": "The same City page, in its questions and answers, gives a later schedule: a summary to the Planning Commission in January or February 2027, and public hearings on a formal amendment in spring 2027.",
+      "source": {
+        "title": "City of Norfolk, Department of City Planning: Resilience Quotient (RQ) Amendment",
+        "url": "https://www.norfolk.gov/6849/Resilience-Quotient-RQ-Amendment"
+      },
+      "quote": "presenting a summary to the Planning Commission in January/February 2027 and drafting a formal amendment for Spring 2027 public hearings",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih5jpenjvxr7c5slzsy52r3ixibok52nt2kbd2qxn75uw3xd5u6zy",
+        "bytes": 124274,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "presenting a summary to the Planning Commission in January/February 2027 and drafting a formal amendment for Spring 2027 public hearings",
+        "prefix": "feedback through December 2026 before ",
+        "suffix": ". Visit www.norfolk.gov/RQAmendment or"
+      }
+    },
+    {
+      "id": "council-decides",
+      "stance": "who_decides",
+      "claim": "City Council decides whether to adopt a change to the zoning text.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (PDF, adopted January 23, 2018, updated December 15, 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "Whether to amend the text of this Ordinance is a matter committed to the legislative discretion of the City Council and is not controlled by any one factor.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwif3nfdkjppgvm4bhmb4ukrx4wzee4atmklfqs3vyatwa2pwoka",
+        "bytes": 18057952,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Whether to amend the text of this Ordinance is a matter committed to the legislative discretion of the City Council and is not controlled by any one factor.",
+        "prefix": "TEXT AMENDMENT REVIEW STANDAR DS ",
+        "suffix": " In determining whether to adopt or"
+      }
+    },
+    {
+      "id": "council-hearing-required",
+      "stance": "who_decides",
+      "claim": "State law requires City Council to hold at least one public hearing before adopting a zoning amendment. The Planning Commission must hold one too.",
+      "source": {
+        "title": "Code of Virginia § 15.2-2285, Preparation and adoption of zoning ordinance and map and amendments thereto; appeal",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter22/section15.2-2285/"
+      },
+      "quote": "Before approving and adopting any zoning ordinance or amendment thereof, the governing body shall hold at least one public hearing thereon",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-24",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiaoqhphaaxaeil4pqmtqfnfvy3kn6acj3e4moj4uuhqunglafeqwe",
+        "bytes": 34528,
+        "read": "2026-12-24",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Before approving and adopting any zoning ordinance or amendment thereof, the governing body shall hold at least one public hearing thereon",
+        "prefix": "be required by this subsection. C. ",
+        "suffix": ", pursuant to public notice as required"
+      }
+    }
+  ],
+  "what_would_help": [
+    {
+      "text": "Read the City's Resilience Quotient (RQ) Amendment page for hearing dates, and email comments to Plan.Dev@norfolk.gov or call the Planning Department at 757-664-4752, as the page says. Staff say they are gathering feedback through December 2026.",
+      "finding": "timeline-spring"
+    },
+    {
+      "text": "Speak at the Planning Commission and City Council public hearings once they are set.",
+      "finding": "council-hearing-required"
+    },
+    {
+      "text": "Ask staff whether the two Coastal Resilience Overlay changes on the November 19 slides are still proposed. They are not mentioned on the project page or in the December 10 slides, though WHRO still reported the equipment change on December 11.",
+      "finding": "coastal-overlay-changes"
+    },
+    {
+      "text": "Ask how much stormwater capture and how many trees the point system has produced beyond what other rules already required, and how the City would measure the voluntary program.",
+      "finding": "city-sample-30-plans"
+    }
+  ],
+  "records_to_request": [
+    "The data behind the slides: the sample of 30 site plans from 2023 to 2026, how it was chosen, and which points each plan claimed.",
+    "The draft ordinance text, and any staff analysis comparing the current and proposed rules, including the Coastal Resilience Overlay changes.",
+    "The written comments received on the Resilience Quotient amendment since October 2026, and the summary staff prepare for the Planning Commission.",
+    "The Zoning Administrator's log of approved alternative Resilient Development Activities and the points assigned (the ordinance, Section 5.12.8, says it is kept online).",
+    "Any staff analysis of the Resilience Quotient as a barrier to development or housing."
+  ],
+  "pending": [
+    "The Planning Commission summary (tentatively January or February 2027) and the public hearings: no date was found. The project page lists the hearings as \"TBD\".",
+    "The draft ordinance itself: not published as of December 24, 2026. The point values and bonus sizes in the slides are images of draft tables, so they are not findings.",
+    "The minimum elevation for non-residential buildings: the City's slides and page describe 16 inches as today's minimum for all development, but Section 5.12.7 of the December 2026 ordinance says 8 inches for non-residential development. Whether the proposal would raise it to 16 is unconfirmed.",
+    "Whether the Coastal Resilience Overlay changes are still part of the proposal: they are in the November 19 slides. WHRO reported the equipment-elevation change again on December 11.",
+    "WHRO reported that planning officials said at public meetings that state law now provides similar standards in some cases, and that the City wants to get ahead of General Assembly directives to remove barriers to affordable housing. Which laws and bills are meant was not found.",
+    "Pew's 2019 brief on the 2018 ordinance refused this environment's automated request, so it was not read."
+  ]
+}
