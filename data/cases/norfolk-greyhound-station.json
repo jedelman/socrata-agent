@@ -1,0 +1,794 @@
+{
+  "id": "norfolk-greyhound-station",
+  "title": "What's the plan for the former Greyhound station site in Norfolk's NEON District, and how settled is it?",
+  "summary": "What the records show as of December 28, 2026 about the former Greyhound station at 701 Monticello Avenue. The plan is apartments, called Houndstooth, on the whole block between Monticello Avenue and Granby Street, by Breeden Investment Properties. It is approved in outline but isn't settled. The City and Breeden entered into a purchase and development agreement dated August 28, 2024, after Council approved the sale that July, and Council approved amendments on January 28 and July 15, 2025. WHRO reported on December 9, 2026 that City staff will bring Council another extension and amendment in January 2027; the Deputy City Manager said the project had faced higher construction costs and financing challenges, and called the new version a financeable deal. The reported cost has gone from $35 million (2024) to $53 million (December 2026), for about 220 homes. If Council approves in January, construction is projected to begin by 2028. News reports have said the City \"sold\" the site in 2024, but the agreement is to sell once conditions are met, the developer's financing among them, and this review found no City record that the sale has closed. (WHRO reported in December 2026 that the adjacent parcels \"have since been purchased\"; the agreement has both closings happening at the same time.) The July 2025 amendment puts the outside closing date nineteen months after a due diligence period that ran through July 28, 2025: by this review's count, about the end of February 2027, unless it has been extended since, by amendment or by the agreement's own extensions. The developer can defer that by up to sixty days over financing or construction price, and passing the date gives a side whose conditions aren't met the right to end the deal rather than ending it automatically. The money: the 2024 agreement has Breeden paying the City $750,000 for the station property; under the July 2025 amendment that could net out to $450,000 if every dollar set aside for soil, groundwater and a possible buried tank is spent. Breeden is also to take over a separate City contract to buy the rest of the block from its private owners for $5,250,000. (WHRO's 2024 story gives $750,000 as the price of the whole block; the City's documents show two contracts.) The 2024 agreement also calls for a $3,069,000 grant to the developer from the Economic Development Authority or the Norfolk Redevelopment and Housing Authority, paid over ten years after the building is finished. Staff said Council would consider the cooperation agreement for that grant later; this review found none in Siren's index of Council legislation, whose latest Council meeting is November 10, 2026, and the December 1 minutes and December 15 agenda don't name the project. WHRO reported in 2024 that the deal doesn't require affordable homes. City Council decides changes to the agreement; the building's design also needs a development certificate, from the Planning Commission or, if it asks for waivers, City Council. The 2024 terms here are quoted from the agreements in the July 16, 2024 Council agenda packet, not signed copies. The terms of the January amendment weren't found published yet.",
+  "steward": "Jason Edelman (Siren operator)",
+  "license": "CC-BY-4.0",
+  "reviewed": "2026-12-28",
+  "findings": [
+    {
+      "id": "january-council",
+      "stance": "confirms",
+      "claim": "WHRO reported on December 9, 2026 that City staff will ask Council in January to approve changes to the development agreement for a 221-unit apartment complex at the former bus station.",
+      "source": {
+        "title": "WHRO, December 9, 2026: \"Norfolk plans 221-unit apartment complex at former Greyhound station, sets MacArthur Center plan\"",
+        "url": "https://www.whro.org/business-growth/2026-12-09/norfolk-plans-221-unit-apartment-complex-at-former-greyhound-station-sets-macarthur-center-plan"
+      },
+      "quote": "Then in January, city staff will ask the council to approve changes to a development agreement for a 221-unit apartment complex at the former Greyhound bus station.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihb777lpip7tj2rft4ka3njs5lr7v7eiau5dswmcyqeld33o6mkr4",
+        "bytes": 155967,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Then in January, city staff will ask the council to approve changes to a development agreement for a 221-unit apartment complex at the former Greyhound bus station.",
+        "prefix": "Center site at its Dec. 15 meeting. ",
+        "suffix": " Greyhound station redevelopment The"
+      }
+    },
+    {
+      "id": "deal-needs-changing",
+      "stance": "weakens",
+      "claim": "The Deputy City Manager said in December 2026, as quoted by WHRO, that the project had faced higher construction costs and financing challenges, and that the City will bring Council an extension and amendment he called a financeable deal.",
+      "source": {
+        "title": "WHRO, December 9, 2026: \"Norfolk plans 221-unit apartment complex at former Greyhound station, sets MacArthur Center plan\"",
+        "url": "https://www.whro.org/business-growth/2026-12-09/norfolk-plans-221-unit-apartment-complex-at-former-greyhound-station-sets-macarthur-center-plan"
+      },
+      "quote": "We've had some increased cost of construction and some financing challenges, but I'm happy to report that now we will be bringing to city council in January a development and purchase agreement extension and amendment to what we put together that is a financeable deal, that is a constructable deal",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihb777lpip7tj2rft4ka3njs5lr7v7eiau5dswmcyqeld33o6mkr4",
+        "bytes": 155967,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "We've had some increased cost of construction and some financing challenges, but I'm happy to report that now we will be bringing to city council in January a development and purchase agreement extension and amendment to what we put together that is a financeable deal, that is a constructable deal",
+        "prefix": "which have since been purchased. \"",
+        "suffix": ",\" Williams said. When the original"
+      }
+    },
+    {
+      "id": "agreement-to-sell",
+      "stance": "confirms",
+      "claim": "The City and the developer entered into a purchase and development agreement for 701 Monticello Avenue dated August 28, 2024, according to its second amendment.",
+      "source": {
+        "title": "City of Norfolk, Ordinance No. 50065, July 15, 2025: Second Amendment to Purchase and Development Agreement (PDF, letter, ordinance and amendment)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/104354/07152025R8"
+      },
+      "quote": "City and Developer entered into a Purchase and Development Agreement dated August 28, 2024",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreia55kq4vjdekbleccqm76php6mi7ndpxabcpx5evlivpz3hkcpn24",
+        "bytes": 475944,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "City and Developer entered into a Purchase and Development Agreement dated August 28, 2024",
+        "prefix": "corporation (\"Developer\"). WHEREAS, ",
+        "suffix": ", that was amended by First Amendment"
+      }
+    },
+    {
+      "id": "council-approved-2024",
+      "stance": "confirms",
+      "claim": "WAVY reported in July 2024 that City Council had voted to approve the sale of the station and seven adjacent parcels to the developer.",
+      "source": {
+        "title": "WAVY, July 2024: \"Norfolk sells former Greyhound station property for 'Houndstooth' redevelopment\"",
+        "url": "https://www.wavy.com/news/local-news/norfolk-sells-former-greyhound-station-property-for-houndstooth-redevelopment/"
+      },
+      "quote": "to approve the sale of the former bus station property and seven additional parcels of adjacent land on Granby Street and Monticello Avenue to Breeden Investment Properties, Inc.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihspiebcgjp57zzptxm4e5afgv7pxpthrpc4os5n3pb5ar2vmkl5i",
+        "bytes": 978500,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "to approve the sale of the former bus station property and seven additional parcels of adjacent land on Granby Street and Monticello Avenue to Breeden Investment Properties, Inc.",
+        "prefix": "Jr. abstaining on PH-3 ) on Tuesday ",
+        "suffix": " Vice Mayor Thomas, who is listed as"
+      }
+    },
+    {
+      "id": "cost-now-53-million",
+      "stance": "weakens",
+      "claim": "WTKR reported in December 2026 that the project is put at $53 million, for a 221-unit complex covering the whole block.",
+      "source": {
+        "title": "WTKR, December 2026: \"Norfolk leaders update plans for MacArthur Center, former Greyhound bus station\"",
+        "url": "https://www.wtkr.com/news/in-the-community/norfolk/norfolk-leaders-update-plans-for-macarthur-center-former-greyhound-bus-station"
+      },
+      "quote": "The $53 million project, known as Houndstooth, would transform the former bus station and adjacent properties into a 221-unit apartment complex spanning an entire city block.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigrix3ntu6oywizm5uk326j5iaqaedqcorx62mrza4hpenexufs4q",
+        "bytes": 120729,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The $53 million project, known as Houndstooth, would transform the former bus station and adjacent properties into a 221-unit apartment complex spanning an entire city block.",
+        "prefix": "bus station in the NEON District. ",
+        "suffix": " The development, which would be built"
+      }
+    },
+    {
+      "id": "cost-in-2024",
+      "stance": "context",
+      "claim": "WHRO reported in July 2024 that the same developer’s plan was a $35 million, 220-unit complex.",
+      "source": {
+        "title": "WHRO, July 17, 2024: \"Norfolk sells defunct Greyhound station, site will become apartments\"",
+        "url": "https://www.whro.org/2024-07-17/norfolk-sells-defunct-greyhound-station-site-will-become-apartments"
+      },
+      "quote": "Breeden will build a $35 million, 220-unit apartment complex called Houndstooth on the site",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicqhpapywtj2keltojvndvmamvi3aj3qa6oxxgzmyphbvp43g3qd4",
+        "bytes": 153141,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Breeden will build a $35 million, 220-unit apartment complex called Houndstooth on the site",
+        "prefix": "worth of improvements on the lots. ",
+        "suffix": " at the edge of Norfolk's NEON arts"
+      }
+    },
+    {
+      "id": "construction-by-2028",
+      "stance": "confirms",
+      "claim": "WHRO reported that if Council approves the changes in January, the City and developer expect to spend the rest of 2027 on permitting and design, with construction projected to begin by 2028.",
+      "source": {
+        "title": "WHRO, December 9, 2026: \"Norfolk plans 221-unit apartment complex at former Greyhound station, sets MacArthur Center plan\"",
+        "url": "https://www.whro.org/business-growth/2026-12-09/norfolk-plans-221-unit-apartment-complex-at-former-greyhound-station-sets-macarthur-center-plan"
+      },
+      "quote": "the city and development team expect to spend the rest of 2027 on permitting and design. Construction is projected to begin by 2028.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihb777lpip7tj2rft4ka3njs5lr7v7eiau5dswmcyqeld33o6mkr4",
+        "bytes": 155967,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the city and development team expect to spend the rest of 2027 on permitting and design. Construction is projected to begin by 2028.",
+        "prefix": "changes for Houndstooth in January, ",
+        "suffix": " MacArthur Center and Norfolk Square"
+      }
+    },
+    {
+      "id": "what-the-agreement-calls-for",
+      "stance": "confirms",
+      "claim": "The 2024 agreement calls for a multi-family project of approximately 227 homes with structured parking of approximately 400 spaces; it lets those details be adjusted during the approvals.",
+      "source": {
+        "title": "City of Norfolk, July 16, 2024 Council agenda item PH-03: Purchase and Development Agreement, Houndstooth (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88991/PH-03-Purchase-and-Development-Agreement---Breeden-Investment-Properties-Inc"
+      },
+      "quote": "a multi-family project consisting of approximately 227 residential units, structured parking with approximately 400 parking spaces",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidyfkoyut5bus2dyrepbuiiw4cak2hkxcpz2rj43lw63nl6yltuoq",
+        "bytes": 928977,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "a multi-family project consisting of approximately 227 residential units, structured parking with approximately 400 parking spaces",
+        "prefix": "and all applicable laws and (b) as ",
+        "suffix": ", and on-site property management, a"
+      }
+    },
+    {
+      "id": "sale-price",
+      "stance": "context",
+      "claim": "The 2024 agreement sets a $750,000 price for the City’s Greyhound property.",
+      "source": {
+        "title": "City of Norfolk, July 16, 2024 Council agenda item PH-03: Purchase and Development Agreement, Houndstooth (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88991/PH-03-Purchase-and-Development-Agreement---Breeden-Investment-Properties-Inc"
+      },
+      "quote": "Greyhound Property shall be Seven Hundred Fifty Thousand and 00/100 Dollars ($750,000.00).",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidyfkoyut5bus2dyrepbuiiw4cak2hkxcpz2rj43lw63nl6yltuoq",
+        "bytes": 928977,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Greyhound Property shall be Seven Hundred Fifty Thousand and 00/100 Dollars ($750,000.00).",
+        "prefix": "price (the \"Purchase Price\") for the ",
+        "suffix": " In consideration for Seller's"
+      }
+    },
+    {
+      "id": "adjacent-price",
+      "stance": "context",
+      "claim": "The City separately agreed in 2024 to a $5,250,000 price for the rest of the block (718, 724 and 730 Granby Street, and 723, 727, 729 and 731 Monticello Avenue), a contract to be assigned to the developer.",
+      "source": {
+        "title": "City of Norfolk, July 16, 2024 Council agenda item R-02: Purchase and Sale Agreement, Granby Street and Monticello Avenue (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88997/R-02-Purchase-and-Sale-Agreement---Breeden-Investment-Properties-Inc"
+      },
+      "quote": "Property shall be Five Million Two Hundred Fifty Thousand and 00/100 Dollars ($5,250,000.00)",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreie3ifl75r532czyi7qn2kovkdvy3hveqsy4ycxat7a7lrx7fmiaq4",
+        "bytes": 780374,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Property shall be Five Million Two Hundred Fifty Thousand and 00/100 Dollars ($5,250,000.00)",
+        "prefix": "price (the \"Purchase Price\") for the ",
+        "suffix": " and shall be paid to Seller by wire"
+      }
+    },
+    {
+      "id": "developer-takes-adjacent-contract",
+      "stance": "context",
+      "claim": "City staff told Council in 2024 that the right to buy those adjacent parcels would be assigned to the developer.",
+      "source": {
+        "title": "City of Norfolk, July 16, 2024 Council agenda item R-02: Purchase and Sale Agreement, Granby Street and Monticello Avenue (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88997/R-02-Purchase-and-Sale-Agreement---Breeden-Investment-Properties-Inc"
+      },
+      "quote": "The right to purchase these parcels under the Agreement shall be assigned to Breeden Investment Properties, Inc. to be developed as part of the Project.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreie3ifl75r532czyi7qn2kovkdvy3hveqsy4ycxat7a7lrx7fmiaq4",
+        "bytes": 780374,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The right to purchase these parcels under the Agreement shall be assigned to Breeden Investment Properties, Inc. to be developed as part of the Project.",
+        "prefix": "701 Monticello Avenue (the \"Project\"). ",
+        "suffix": " V. Financial Impact None. VI."
+      }
+    },
+    {
+      "id": "grant-3-million",
+      "stance": "context",
+      "claim": "The 2024 agreement makes a public grant one of the conditions of the developer’s obligation to buy: $3,069,000 in total, paid over ten years starting a year after the finished building’s final certificate of occupancy, by the Economic Development Authority or the Norfolk Redevelopment and Housing Authority. City staff’s letter says a grant would offset part of the price of the adjacent property.",
+      "source": {
+        "title": "City of Norfolk, July 16, 2024 Council agenda item PH-03: Purchase and Development Agreement, Houndstooth (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88991/PH-03-Purchase-and-Development-Agreement---Breeden-Investment-Properties-Inc"
+      },
+      "quote": "Developer wherein the Grantor will pay to the Developer a grant over the course of ten (10) years commencing on the first anniversary of the issuance of the final certificate of occupancy by the City for the Project in the total amount of Three Million Sixty-Nine Thousand and 00/100 Dollars ($3,069,000.00)",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidyfkoyut5bus2dyrepbuiiw4cak2hkxcpz2rj43lw63nl6yltuoq",
+        "bytes": 928977,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Developer wherein the Grantor will pay to the Developer a grant over the course of ten (10) years commencing on the first anniversary of the issuance of the final certificate of occupancy by the City for the Project in the total amount of Three Million Sixty-Nine Thousand and 00/100 Dollars ($3,069,000.00)",
+        "prefix": "to the Seller, the Grantor, and the ",
+        "suffix": " (the \"Grant Agreement\"). Seller shall"
+      }
+    },
+    {
+      "id": "grant-needs-council",
+      "stance": "who_decides",
+      "claim": "City staff’s 2024 letter says Council will consider the cooperation agreement for that grant at a later date.",
+      "source": {
+        "title": "City of Norfolk, July 16, 2024 Council agenda item PH-03: Purchase and Development Agreement, Houndstooth (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88991/PH-03-Purchase-and-Development-Agreement---Breeden-Investment-Properties-Inc"
+      },
+      "quote": "A cooperation agreement for such grant will be considered by Council at a later date.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidyfkoyut5bus2dyrepbuiiw4cak2hkxcpz2rj43lw63nl6yltuoq",
+        "bytes": 928977,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A cooperation agreement for such grant will be considered by Council at a later date.",
+        "prefix": "price for the adjacent property. ",
+        "suffix": " VI. Environmental There are no known"
+      }
+    },
+    {
+      "id": "financing-condition",
+      "stance": "weakens",
+      "claim": "Under the 2024 agreement the developer doesn’t have to buy until it has a financing commitment that is sufficient in its own sole discretion.",
+      "source": {
+        "title": "City of Norfolk, July 16, 2024 Council agenda item PH-03: Purchase and Development Agreement, Houndstooth (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88991/PH-03-Purchase-and-Development-Agreement---Breeden-Investment-Properties-Inc"
+      },
+      "quote": "Developer shall have obtained a financing commitment sufficient, in Developer’s sole discretion, to acquire the Property and design, construct and equip the Project thereon for its Intended Use",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidyfkoyut5bus2dyrepbuiiw4cak2hkxcpz2rj43lw63nl6yltuoq",
+        "bytes": 928977,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Developer shall have obtained a financing commitment sufficient, in Developer’s sole discretion, to acquire the Property and design, construct and equip the Project thereon for its Intended Use",
+        "prefix": "Closing for the benefit of Developer, ",
+        "suffix": " (the \"Financing Commitment\"), and all"
+      }
+    },
+    {
+      "id": "contamination",
+      "stance": "weakens",
+      "claim": "City staff reported to Council in July 2025 that the developer’s studies found contaminated soil and groundwater, and a possible underground storage tank, on the Greyhound site.",
+      "source": {
+        "title": "City of Norfolk, Ordinance No. 50065, July 15, 2025: Second Amendment to Purchase and Development Agreement (PDF, letter, ordinance and amendment)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/104354/07152025R8"
+      },
+      "quote": "Breeden’s environmental studies indicated a possible underground storage tank and found contaminated soil and groundwater on the Greyhound site.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreia55kq4vjdekbleccqm76php6mi7ndpxabcpx5evlivpz3hkcpn24",
+        "bytes": 475944,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Breeden’s environmental studies indicated a possible underground storage tank and found contaminated soil and groundwater on the Greyhound site.",
+        "prefix": "Section IV above. VI. Environmental: ",
+        "suffix": " VII. Community Outreach/Notification:"
+      }
+    },
+    {
+      "id": "adjacent-pfas",
+      "stance": "weakens",
+      "claim": "City staff told Council in July 2025 that the amendment for the adjacent parcels has the sellers set up an escrow to remove and clean up a sprinkler system and PFAS chemicals there, with no City funds.",
+      "source": {
+        "title": "City of Norfolk, Ordinance No. 50066, July 15, 2025: Second Amendment to Purchase and Sale Agreement for the adjacent parcels (Council legislation record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5368"
+      },
+      "quote": "This amendment requires the seller to establish an escrow of funds to cover removal and remediation of the sprinkler system/PFAS chemicals.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreid6kcak3lkana4cr6zlghllplim5xgqxjlra5swetoohmifricgfa",
+        "bytes": 34601,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "This amendment requires the seller to establish an escrow of funds to cover removal and remediation of the sprinkler system/PFAS chemicals.",
+        "prefix": "&#xa0; IV. &#xa0;&#xa0; Analysis: ",
+        "suffix": " This amendment has no impact on the"
+      }
+    },
+    {
+      "id": "adjacent-sprinkler-credit",
+      "stance": "context",
+      "claim": "The amendment to the developer’s agreement describes that sprinkler arrangement differently from the staff letter: a $6,453 credit against the price of the adjacent property at closing, to drain and decommission the system at 724 Granby Street.",
+      "source": {
+        "title": "City of Norfolk, Ordinance No. 50065, July 15, 2025: Second Amendment to Purchase and Development Agreement (PDF, letter, ordinance and amendment)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/104354/07152025R8"
+      },
+      "quote": "require AP Seller to provide a credit against the purchase price thereunder of $6,453 to the City",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreia55kq4vjdekbleccqm76php6mi7ndpxabcpx5evlivpz3hkcpn24",
+        "bytes": 475944,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "require AP Seller to provide a credit against the purchase price thereunder of $6,453 to the City",
+        "prefix": "Seller that will, among other things, ",
+        "suffix": ", as the purchaser under the AP"
+      }
+    },
+    {
+      "id": "price-could-fall",
+      "stance": "context",
+      "claim": "The July 2025 amendment sets aside up to $300,000 of the sale price for cleanup. City staff said they didn’t expect to need all of it; if it were all used, the City’s effective price would be $450,000.",
+      "source": {
+        "title": "City of Norfolk, Ordinance No. 50065, July 15, 2025: Second Amendment to Purchase and Development Agreement (PDF, letter, ordinance and amendment)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/104354/07152025R8"
+      },
+      "quote": "Though we do not anticipate the escrow funds will be used entirely for the required remediation, if the escrow funds were exhausted, this would result in a purchase price of $450,000.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreia55kq4vjdekbleccqm76php6mi7ndpxabcpx5evlivpz3hkcpn24",
+        "bytes": 475944,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Though we do not anticipate the escrow funds will be used entirely for the required remediation, if the escrow funds were exhausted, this would result in a purchase price of $450,000.",
+        "prefix": "for a purchase price of $750,000. ",
+        "suffix": " V. Financial Impact: See Section IV"
+      }
+    },
+    {
+      "id": "first-extension",
+      "stance": "weakens",
+      "claim": "The first amendment, adopted January 28, 2025, extended the developer’s due diligence period to May 27, 2025.",
+      "source": {
+        "title": "City of Norfolk, Ordinance No. 49844, January 28, 2025: First Amendment to Purchase and Development Agreement (Council legislation record)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=5098"
+      },
+      "quote": "extension of the due diligence period to May 27, 2025",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreid4ulyhmukqt3rylkmvmw5cngzxo5bbuxwclau64aiystclxqe7rm",
+        "bytes": 34879,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "extension of the due diligence period to May 27, 2025",
+        "prefix": "T he Devel oper has requ ested an ",
+        "suffix": " pu rsuant to Section 5(b)(i) of the"
+      }
+    },
+    {
+      "id": "second-extension",
+      "stance": "weakens",
+      "claim": "The second amendment records that the developer extended its due diligence period again, through July 28, 2025.",
+      "source": {
+        "title": "City of Norfolk, Ordinance No. 50065, July 15, 2025: Second Amendment to Purchase and Development Agreement (PDF, letter, ordinance and amendment)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/104354/07152025R8"
+      },
+      "quote": "Developer exercised the Street Vacation Title Extension that extended the Due Diligence Period through July 28, 2025.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreia55kq4vjdekbleccqm76php6mi7ndpxabcpx5evlivpz3hkcpn24",
+        "bytes": 475944,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Developer exercised the Street Vacation Title Extension that extended the Due Diligence Period through July 28, 2025.",
+        "prefix": "22, 2025 from Developer to the City, ",
+        "suffix": " 3. Environmental Matters. a. Potential"
+      }
+    },
+    {
+      "id": "closing-deadline",
+      "stance": "weakens",
+      "claim": "The second amendment sets the “Outside Closing Date” for the sale at nineteen months after the due diligence period ends.",
+      "source": {
+        "title": "City of Norfolk, Ordinance No. 50065, July 15, 2025: Second Amendment to Purchase and Development Agreement (PDF, letter, ordinance and amendment)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/104354/07152025R8"
+      },
+      "quote": "is hereby amended and extended and shall now mean the date that is nineteen (19) months after the expiration of the Due Diligence Period",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreia55kq4vjdekbleccqm76php6mi7ndpxabcpx5evlivpz3hkcpn24",
+        "bytes": 475944,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "is hereby amended and extended and shall now mean the date that is nineteen (19) months after the expiration of the Due Diligence Period",
+        "prefix": "defined in Section 21 of the Agreement ",
+        "suffix": ", and, in accordance with Section 21 of"
+      }
+    },
+    {
+      "id": "closing-can-slip",
+      "stance": "weakens",
+      "claim": "Under the 2024 agreement, if the developer can’t get satisfactory financing or a satisfactory construction price for reasons beyond its control, it may defer closing by up to sixty days past the Outside Closing Date.",
+      "source": {
+        "title": "City of Norfolk, July 16, 2024 Council agenda item PH-03: Purchase and Development Agreement, Houndstooth (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88991/PH-03-Purchase-and-Development-Agreement---Breeden-Investment-Properties-Inc"
+      },
+      "quote": "as long as such date is not more than sixty (60) days after the Outside Closing Date",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidyfkoyut5bus2dyrepbuiiw4cak2hkxcpz2rj43lw63nl6yltuoq",
+        "bytes": 928977,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "as long as such date is not more than sixty (60) days after the Outside Closing Date",
+        "prefix": "of all conditions precedent, ",
+        "suffix": ". (a) At the Closing, Seller, in"
+      }
+    },
+    {
+      "id": "second-amendment-vote",
+      "stance": "confirms",
+      "claim": "Council adopted the second amendment on July 15, 2025, seven in favor and one abstaining.",
+      "source": {
+        "title": "City of Norfolk, minutes of the City Council meeting of July 15, 2025 (PDF)",
+        "url": "https://www.norfolk.gov/AgendaCenter/ViewFile/Minutes/_07152025-1248"
+      },
+      "quote": "(Ordinance No. 50065) ACTION: Adopted [Unanimous] AYES: Alexander, Clanton, Doyle, Johnson, McGee, Paige, Smigiel Jr. ABSTAIN: Thomas Jr.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreiadlfgnkaj6gsint2tlpq325gow2mvvmukhshhra6636wqjiuhney",
+        "bytes": 643472,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "(Ordinance No. 50065) ACTION: Adopted [Unanimous] AYES: Alexander, Clanton, Doyle, Johnson, McGee, Paige, Smigiel Jr. ABSTAIN: Thomas Jr.",
+        "prefix": "on Behalf of the City of Norfolk. - ",
+        "suffix": " R-9 An Ordinance Approving a Second"
+      }
+    },
+    {
+      "id": "construction-start-deadline",
+      "stance": "context",
+      "claim": "The 2024 agreement gives the developer 90 days after closing to start construction, allowing for permitted delays.",
+      "source": {
+        "title": "City of Norfolk, July 16, 2024 Council agenda item PH-03: Purchase and Development Agreement, Houndstooth (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88991/PH-03-Purchase-and-Development-Agreement---Breeden-Investment-Properties-Inc"
+      },
+      "quote": "shall commence construction of the Project on or before that date which is ninety (90) days after the Closing Date",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidyfkoyut5bus2dyrepbuiiw4cak2hkxcpz2rj43lw63nl6yltuoq",
+        "bytes": 928977,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "shall commence construction of the Project on or before that date which is ninety (90) days after the Closing Date",
+        "prefix": "as hereinafter defined, Developer ",
+        "suffix": " (the \"Construction Commencement"
+      }
+    },
+    {
+      "id": "keep-station-walls",
+      "stance": "context",
+      "claim": "The 2024 agreement requires the project to keep in place the portion of the original bus station shown in the developer’s proposal, unless it is damaged or destroyed before closing.",
+      "source": {
+        "title": "City of Norfolk, July 16, 2024 Council agenda item PH-03: Purchase and Development Agreement, Houndstooth (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/88991/PH-03-Purchase-and-Development-Agreement---Breeden-Investment-Properties-Inc"
+      },
+      "quote": "Developer shall design and construct the Project to preserve and to keep in place the portion of the original Greyhound bus station shown in Developer’s Proposal",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreidyfkoyut5bus2dyrepbuiiw4cak2hkxcpz2rj43lw63nl6yltuoq",
+        "bytes": 928977,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Developer shall design and construct the Project to preserve and to keep in place the portion of the original Greyhound bus station shown in Developer’s Proposal",
+        "prefix": "destroyed prior to the Closing Date, ",
+        "suffix": " in a manner substantially similar to"
+      }
+    },
+    {
+      "id": "no-affordable-requirement",
+      "stance": "context",
+      "claim": "WHRO reported in July 2024 that the land deal doesn’t require any of the homes to be reserved as affordable housing; the developer told WHRO it planned to include some.",
+      "source": {
+        "title": "WHRO, July 17, 2024: \"Norfolk sells defunct Greyhound station, site will become apartments\"",
+        "url": "https://www.whro.org/2024-07-17/norfolk-sells-defunct-greyhound-station-site-will-become-apartments"
+      },
+      "quote": "The land deal does not include any stipulation to reserve a portion of the complex for affordable housing",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicqhpapywtj2keltojvndvmamvi3aj3qa6oxxgzmyphbvp43g3qd4",
+        "bytes": 153141,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The land deal does not include any stipulation to reserve a portion of the complex for affordable housing",
+        "prefix": "apartments\" with studio space. ",
+        "suffix": ", a standard Norfolk has previously"
+      }
+    },
+    {
+      "id": "earlier-college-plan",
+      "stance": "context",
+      "claim": "An earlier plan for the site fell through: WHRO reported that Tidewater Community College’s 2018 arts building collapsed for lack of funding.",
+      "source": {
+        "title": "WHRO, July 17, 2024: \"Norfolk sells defunct Greyhound station, site will become apartments\"",
+        "url": "https://www.whro.org/2024-07-17/norfolk-sells-defunct-greyhound-station-site-will-become-apartments"
+      },
+      "quote": "that effort collapsed after the college couldn’t get funding behind the project",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicqhpapywtj2keltojvndvmamvi3aj3qa6oxxgzmyphbvp43g3qd4",
+        "bytes": 153141,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "that effort collapsed after the college couldn’t get funding behind the project",
+        "prefix": "new arts building on the property, but ",
+        "suffix": ". Norfolk then used the building and"
+      }
+    },
+    {
+      "id": "proposals-sought",
+      "stance": "context",
+      "claim": "The City then asked for redevelopment proposals, due February 18, 2022.",
+      "source": {
+        "title": "City of Norfolk news: \"Norfolk Seeks Proposals to Redevelop the Former Greyhound Site\"",
+        "url": "https://www.norfolk.gov/CivicAlerts.aspx?AID=5843&ARC=11336"
+      },
+      "quote": "The City of Norfolk is seeking visionary proposals to transform the former Greyhound bus station located at 701 Monticello Avenue",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreihrhp2d6dlcl2zcoj66t6ncbkupgqq7xntbqmpyozniqnsdztmq6u",
+        "bytes": 118928,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The City of Norfolk is seeking visionary proposals to transform the former Greyhound bus station located at 701 Monticello Avenue",
+        "prefix": "11:59:00 PM NORFOLK, VA &ndash; ",
+        "suffix": " . Proposals should complement the"
+      }
+    },
+    {
+      "id": "design-approval",
+      "stance": "who_decides",
+      "claim": "New buildings in the Downtown zoning districts need a development certificate. The Planning Commission decides it, unless the project asks to waive development standards; then only City Council can approve it.",
+      "source": {
+        "title": "City of Norfolk Zoning Ordinance (PDF, adopted January 23, 2018, updated December 15, 2026)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/35581"
+      },
+      "quote": "When no waivers to the development standards are requested, the Planning Commission shall be the deciding body on the application.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreigwif3nfdkjppgvm4bhmb4ukrx4wzee4atmklfqs3vyatwa2pwoka",
+        "bytes": 18057952,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "When no waivers to the development standards are requested, the Planning Commission shall be the deciding body on the application.",
+        "prefix": "an affirmative vote of City Council. ",
+        "suffix": " Downtown Districts Except in the D-SP"
+      }
+    },
+    {
+      "id": "sale-hearing",
+      "stance": "rules",
+      "claim": "State law requires a public hearing before a city disposes of its real property, with listed exceptions.",
+      "source": {
+        "title": "Code of Virginia § 15.2-1800, Purchase, sale, use, etc., of real property",
+        "url": "https://law.lis.virginia.gov/vacode/title15.2/chapter18/section15.2-1800/"
+      },
+      "quote": "no such real property, whether improved or unimproved, shall be disposed of until the governing body has held a public hearing concerning such disposal",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-28",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreicvnyxvqkal2ghsmlkbthjek6rjczqx25pz7qt72gwhpoptegeqiy",
+        "bytes": 31862,
+        "read": "2026-12-28",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "no such real property, whether improved or unimproved, shall be disposed of until the governing body has held a public hearing concerning such disposal",
+        "prefix": "subjacent land surface, provided that ",
+        "suffix": ". However, the holding of a public"
+      }
+    }
+  ],
+  "what_would_help": [
+    {
+      "text": "Watch the January 2027 City Council agendas for the amendment to the Houndstooth purchase and development agreement. On December 28, 2026 the City’s meeting calendar listed formal sessions on January 12 and January 26, 2027. The Council agenda says to register with the City Clerk by 3 p.m. on the day of the meeting to speak (ccouncil@norfolk.gov).",
+      "finding": "january-council"
+    },
+    {
+      "text": "When the amendment is posted, compare it with the 2024 and 2025 terms: the closing date, the size and timing of the grant, the price, the number of homes and parking spaces, and the station walls to be kept.",
+      "finding": "what-the-agreement-calls-for"
+    },
+    {
+      "text": "If affordable homes matter to you, ask Council whether the amended agreement will require any: WHRO reported that the 2024 deal didn’t.",
+      "finding": "no-affordable-requirement"
+    },
+    {
+      "text": "Watch Architectural Review Board and Planning Commission agendas for the development certificate, where the building’s design is reviewed.",
+      "finding": "design-approval"
+    }
+  ],
+  "records_to_request": [
+    "The draft third (or later) amendment to the Purchase and Development Agreement between the City and Breeden Investment Properties, Inc. for 701 Monticello Avenue, and any staff presentation to City Council on it.",
+    "Any grant agreement or cooperation agreement (draft or signed) for the Houndstooth project among the City, the Economic Development Authority of the City of Norfolk, the Norfolk Redevelopment and Housing Authority and the developer.",
+    "Any extension notices, closing documents or recorded deeds since July 2025 under the 701 Monticello Avenue agreement and the agreement for 718, 724 and 730 Granby Street and 723, 727, 729 and 731 Monticello Avenue.",
+    "Any environmental site assessments of 701 Monticello Avenue that the City holds, and any related correspondence with the Virginia Department of Environmental Quality.",
+    "Any development certificate application, and Architectural Review Board submission, for the Houndstooth project."
+  ],
+  "pending": [
+    "The January 2027 Council vote on the amended agreement, and its terms: no agenda or draft was found as of December 28, 2026.",
+    "Whether the City or the developer has bought the adjacent parcels: WHRO reported on December 9, 2026 that they \"have since been purchased\", and the 2024 agreement says that closing and the station’s are to occur at the same time; no City record of a closing was found.",
+    "Whether the closing deadline was extended after July 2025: no later amendment was found in Siren’s index of Council legislation (latest Council meeting November 10, 2026), the December 1 minutes or the December 15 agenda.",
+    "Whether the $3,069,000 grant agreement was ever drafted or approved, by which authority, and whether the January amendment changes the amount.",
+    "Whether the current design still keeps the station’s outer walls: the 2024 agreement requires keeping the portion shown in the developer’s proposal, WHRO’s 2024 story described renderings with the outer walls along Monticello and Brambleton preserved, and the December 2026 reports don’t say which walls stay.",
+    "Whether an application for the development certificate has been filed: a search of the City’s Agenda Center for \"Houndstooth\" on December 28, 2026 returned only the January 28, 2025 Council meeting.",
+    "The zoning district: the City’s Planning map service shows 701 Monticello Avenue as D-AD (Downtown - Arts and Design), read December 28, 2026; the Official Zoning Map is the authority, so it is not a finding."
+  ]
+}
