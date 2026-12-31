@@ -1,0 +1,745 @@
+{
+  "id": "norfolk-pretty-lake-shoreline",
+  "title": "Will Norfolk build the living shoreline behind the East Ocean View Community Center, and what is holding it up?",
+  "summary": "City Council has authorized the state grant agreement for this project, but the grant, which would pay 95% of the cost, is on hold as of WHRO's December 22, 2026 report. In September 2024 Council authorized a $3,705,000 agreement with the state, with $195,000 of City match, to restore half an acre of tidal marsh along 1,500 feet of eroding shoreline on Pretty Lake. WHRO reported that the Virginia Department of Conservation and Recreation (DCR) put the grant on hold on November 2, 2026 pending resolution of property ownership and compliance concerns, and planned to decide by early January 2027 whether the City can keep it. The land dispute is in court. A company, Pretty Lake 5757 LLC, bought land there in 2022 in a sale that followed a City suit over the previous owner's unpaid taxes. The City had, to some degree, kept the land as a public park since at least 1990. On April 21, 2026 the Court of Appeals of Virginia upheld a ruling that the City did not gain the \"Snake Parcel\" by using it, and that the City is bound by its own admission that the company owns the land under the unbuilt stretch of Pretty Lake Avenue. The City still has a right of way there that covers walking, biking and paved walkways, and it owns a 25-foot strip along the water that moves with the high-tide line. WHRO also reported that the Supreme Court of Virginia declined to review the case in November, that the City asked for a rehearing, that a separate City lawsuit over the street land is pending, that the City is redesigning the project to stay south of the Snake Parcel, and that the company's side believes the project would still intrude on its property. Those points, and the hold itself, rest on WHRO; I found no court or state record of them. The agreement gives the City 36 months from signing to finish. An extension depends on the project having started within nine months.",
+  "steward": "Jason Edelman (Siren operator)",
+  "license": "CC-BY-4.0",
+  "reviewed": "2026-12-31",
+  "findings": [
+    {
+      "id": "grant-on-hold",
+      "stance": "weakens",
+      "claim": "WHRO reported on December 22, 2026 that on November 2 the state Department of Conservation and Recreation (DCR) told the City it was putting the grant on hold until property ownership and compliance concerns are resolved.",
+      "source": {
+        "title": "WHRO, December 22, 2026: \"Rising tides are encroaching on a property in East Ocean View. A legal dispute could lose the city millions to protect the same land.\"",
+        "url": "https://www.whro.org/environment/2026-12-22/rising-tides-are-encroaching-on-a-property-in-east-ocean-view-a-legal-dispute-could-lose-the-city-millions-to-protect-the-same-land"
+      },
+      "quote": "On Nov. 2, DCR notified the city it was placing the grant on hold pending resolution of property ownership and compliance concerns.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifr4thv4lm76ljiaain2vqqiqmv65mzdjepqxvxu4b3ozl2nw5ddm",
+        "bytes": 172045,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "On Nov. 2, DCR notified the city it was placing the grant on hold pending resolution of property ownership and compliance concerns.",
+        "prefix": "across the mouth of Pretty Lake . ",
+        "suffix": " \"While mitigation projects are"
+      }
+    },
+    {
+      "id": "private-land-standard",
+      "stance": "rules",
+      "claim": "WHRO quoted a DCR spokesperson saying some projects may be allowed on privately owned property, but that DCR must see the right property rights, authorizations and agreements in place between the local government and the owner.",
+      "source": {
+        "title": "WHRO, December 22, 2026: \"Rising tides are encroaching on a property in East Ocean View. A legal dispute could lose the city millions to protect the same land.\"",
+        "url": "https://www.whro.org/environment/2026-12-22/rising-tides-are-encroaching-on-a-property-in-east-ocean-view-a-legal-dispute-could-lose-the-city-millions-to-protect-the-same-land"
+      },
+      "quote": "DCR must ensure that the appropriate property rights, land-use authorizations, and agreements are in place between the local government and property owner to support successful project implementation.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifr4thv4lm76ljiaain2vqqiqmv65mzdjepqxvxu4b3ozl2nw5ddm",
+        "bytes": 172045,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "DCR must ensure that the appropriate property rights, land-use authorizations, and agreements are in place between the local government and property owner to support successful project implementation.",
+        "prefix": "a project involves private property, ",
+        "suffix": "\" In a response to the state a month"
+      }
+    },
+    {
+      "id": "state-decision-january",
+      "stance": "who_decides",
+      "claim": "WHRO reported, citing a DCR spokesperson, that DCR planned to decide by early January 2027 whether the City can keep the grant.",
+      "source": {
+        "title": "WHRO, December 22, 2026: \"Rising tides are encroaching on a property in East Ocean View. A legal dispute could lose the city millions to protect the same land.\"",
+        "url": "https://www.whro.org/environment/2026-12-22/rising-tides-are-encroaching-on-a-property-in-east-ocean-view-a-legal-dispute-could-lose-the-city-millions-to-protect-the-same-land"
+      },
+      "quote": "DCR plans to decide whether the city can keep the grant by early next month",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifr4thv4lm76ljiaain2vqqiqmv65mzdjepqxvxu4b3ozl2nw5ddm",
+        "bytes": 172045,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "DCR plans to decide whether the city can keep the grant by early next month",
+        "prefix": "of construction; the line moves.\" ",
+        "suffix": ", Neudeck said. Image via City of"
+      }
+    },
+    {
+      "id": "council-authorized",
+      "stance": "confirms",
+      "claim": "On September 24, 2024, City Council adopted Ordinance No. 49742, authorizing the City to enter into the state grant agreement for the project.",
+      "source": {
+        "title": "Ordinance No. 49742 (City Council, September 24, 2024)",
+        "url": "https://norfolkcityva.iqm2.com/Citizens/Detail_LegiFile.aspx?ID=4950"
+      },
+      "quote": "for the East Ocean View Community Center Shoreline Project",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreih4faiukl43btumeq37vottk3x5f6tz45sy2i5ylsvbqkmaih4wpe",
+        "bytes": 33632,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "for the East Ocean View Community Center Shoreline Project",
+        "prefix": "of Conservation and Recreation, ",
+        "suffix": ". - City of Norfolk, VA &laquo;Back to"
+      }
+    },
+    {
+      "id": "what-it-builds",
+      "stance": "confirms",
+      "claim": "The City told Council the $3,705,000 grant would pay to design and construct a living shoreline, including restoring half an acre of tidal marsh along 1,500 feet of eroding shoreline.",
+      "source": {
+        "title": "City of Norfolk, September 24, 2024 Council agenda item R-06: grant agreement CFPF-24-04-37 (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/90484/R-06-Acceptance-of-a-grant-for-the-East-Ocean-View-Community-Center-Shoreline-Project"
+      },
+      "quote": "including restoring half an acre of tidal marsh along 1,500 linear feet of eroding shorelines.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif2axujgufzon7bb5qyo6v3vzyzn3voue3qn4ds7dtouwlsl55fme",
+        "bytes": 1402908,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "including restoring half an acre of tidal marsh along 1,500 linear feet of eroding shorelines.",
+        "prefix": "the East Ocean View Community Center, ",
+        "suffix": " IV. Analysis: The City of Norfolk was"
+      }
+    },
+    {
+      "id": "city-match",
+      "stance": "context",
+      "claim": "The City told Council it would use $195,000 in matching funds from its capital plan money for the Coastal Storm Risk Management project.",
+      "source": {
+        "title": "City of Norfolk, September 24, 2024 Council agenda item R-06: grant agreement CFPF-24-04-37 (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/90484/R-06-Acceptance-of-a-grant-for-the-East-Ocean-View-Community-Center-Shoreline-Project"
+      },
+      "quote": "$195,000.00 in matching funds will be utilized from the Office of Resilience CIP for the CSRM project.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif2axujgufzon7bb5qyo6v3vzyzn3voue3qn4ds7dtouwlsl55fme",
+        "bytes": 1402908,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "$195,000.00 in matching funds will be utilized from the Office of Resilience CIP for the CSRM project.",
+        "prefix": "and construction costs on the project. ",
+        "suffix": " VI. Environmental: The East Ocean View"
+      }
+    },
+    {
+      "id": "why-city-wants-it",
+      "stance": "context",
+      "claim": "The City says the project would stabilize eroding banks, keep sediment out of local waters, and add tidal marsh that filters water, softens waves and provides habitat.",
+      "source": {
+        "title": "City of Norfolk, September 24, 2024 Council agenda item R-06: grant agreement CFPF-24-04-37 (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/90484/R-06-Acceptance-of-a-grant-for-the-East-Ocean-View-Community-Center-Shoreline-Project"
+      },
+      "quote": "The project will stabilize eroding banks, preventing sediment pollution into local waters, and will increase tidal marsh, providing water quality filtration, wave attenuation, and wildlife habitat.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif2axujgufzon7bb5qyo6v3vzyzn3voue3qn4ds7dtouwlsl55fme",
+        "bytes": 1402908,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The project will stabilize eroding banks, preventing sediment pollution into local waters, and will increase tidal marsh, providing water quality filtration, wave attenuation, and wildlife habitat.",
+        "prefix": "in the adjacent waters of Pretty Lake. ",
+        "suffix": " Resilience will be enhanced for the"
+      }
+    },
+    {
+      "id": "state-award",
+      "stance": "confirms",
+      "claim": "The state lists the project among its Round 4 awards from the Community Flood Preparedness Fund.",
+      "source": {
+        "title": "Virginia DCR, Community Flood Preparedness Fund Round 4 awards",
+        "url": "https://www.dcr.virginia.gov/flood-resilience/dsfpm-cfpf-awards-round4"
+      },
+      "quote": "East Ocean View Community Center Living Shoreline, Norfolk.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreia7rwgqa7fsrw5rqkxavd3uedtbhhj3ay7iljfa7p2mvkwvyxmic4",
+        "bytes": 33019,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "East Ocean View Community Center Living Shoreline, Norfolk.",
+        "prefix": "Score Sheet Norfolk, City of ",
+        "suffix": " $3,705,000 Score Sheet Norfolk, City"
+      }
+    },
+    {
+      "id": "lawsuit-filed-2022",
+      "stance": "weakens",
+      "claim": "Pretty Lake 5757 LLC sued the City over the land in November 2022.",
+      "source": {
+        "title": "Court of Appeals of Virginia, City of Norfolk v. Pretty Lake 5757 LLC, Record No. 0073-25-1, April 21, 2026 (unpublished opinion, PDF)",
+        "url": "https://www.vacourts.gov/static/opinions/opncavwp/0073251.pdf"
+      },
+      "quote": "In November 2022, Pretty Lake filed a complaint against the City, bringing forward claims of declaratory judgment, statutory ejectment, common law ejectment, and unlawful entry.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreib6spp4fk6el4v77rx4bv7nlfs2qk7k5hzdezaahrumffarsqkqx4",
+        "bytes": 218884,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "In November 2022, Pretty Lake filed a complaint against the City, bringing forward claims of declaratory judgment, statutory ejectment, common law ejectment, and unlawful entry.",
+        "prefix": "real estate taxes against Pretty Lake. ",
+        "suffix": " Pretty Lake sought a judicial"
+      }
+    },
+    {
+      "id": "city-tax-suit",
+      "stance": "context",
+      "claim": "The land changed hands because of a previous owner's unpaid taxes: in 2021 the City sued to enforce its tax lien by having the property sold, and Pretty Lake 5757 LLC bought it in April 2022.",
+      "source": {
+        "title": "Court of Appeals of Virginia, City of Norfolk v. Pretty Lake 5757 LLC, Record No. 0073-25-1, April 21, 2026 (unpublished opinion, PDF)",
+        "url": "https://www.vacourts.gov/static/opinions/opncavwp/0073251.pdf"
+      },
+      "quote": "In 2021, the City filed a suit to enforce the resulting tax lien by selling the Property.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreib6spp4fk6el4v77rx4bv7nlfs2qk7k5hzdezaahrumffarsqkqx4",
+        "bytes": 218884,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "In 2021, the City filed a suit to enforce the resulting tax lien by selling the Property.",
+        "prefix": "stopped paying the assessed taxes. ",
+        "suffix": " In April 2022, Pretty Lake purchased"
+      }
+    },
+    {
+      "id": "used-as-park",
+      "stance": "context",
+      "claim": "The Court of Appeals said the City had, to some degree, maintained the property as a public park since at least 1990.",
+      "source": {
+        "title": "Court of Appeals of Virginia, City of Norfolk v. Pretty Lake 5757 LLC, Record No. 0073-25-1, April 21, 2026 (unpublished opinion, PDF)",
+        "url": "https://www.vacourts.gov/static/opinions/opncavwp/0073251.pdf"
+      },
+      "quote": "Since at least 1990, the City has to a certain degree maintained the Property as a public park.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreib6spp4fk6el4v77rx4bv7nlfs2qk7k5hzdezaahrumffarsqkqx4",
+        "bytes": 218884,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Since at least 1990, the City has to a certain degree maintained the Property as a public park.",
+        "prefix": "by the parties as a \"paper street\"). ",
+        "suffix": " In 1992, the City constructed three"
+      }
+    },
+    {
+      "id": "appeal-lost",
+      "stance": "weakens",
+      "claim": "On April 21, 2026 the Court of Appeals of Virginia held that the City had not shown it gained the Snake Parcel by long use (adverse possession), and upheld the circuit court's judgment.",
+      "source": {
+        "title": "Court of Appeals of Virginia, City of Norfolk v. Pretty Lake 5757 LLC, Record No. 0073-25-1, April 21, 2026 (unpublished opinion, PDF)",
+        "url": "https://www.vacourts.gov/static/opinions/opncavwp/0073251.pdf"
+      },
+      "quote": "the circuit court did not err in concluding it failed to prove the City adversely possessed the Snake Parcel.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreib6spp4fk6el4v77rx4bv7nlfs2qk7k5hzdezaahrumffarsqkqx4",
+        "bytes": 218884,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the circuit court did not err in concluding it failed to prove the City adversely possessed the Snake Parcel.",
+        "prefix": "of the Snake Parcel. Therefore, ",
+        "suffix": " III. Statute of Limitations The City"
+      }
+    },
+    {
+      "id": "city-owns-strip",
+      "stance": "context",
+      "claim": "The City owns the \"Bragg Strip\", a 25-foot strip next to the water between at least 19th and 21st Bay Streets, measured landward from the high-water mark.",
+      "source": {
+        "title": "Court of Appeals of Virginia, City of Norfolk v. Pretty Lake 5757 LLC, Record No. 0073-25-1, April 21, 2026 (unpublished opinion, PDF)",
+        "url": "https://www.vacourts.gov/static/opinions/opncavwp/0073251.pdf"
+      },
+      "quote": "stretches along at least the coastline between 19th and 21st Bay Streets and is owned by the City.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreib6spp4fk6el4v77rx4bv7nlfs2qk7k5hzdezaahrumffarsqkqx4",
+        "bytes": 218884,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "stretches along at least the coastline between 19th and 21st Bay Streets and is owned by the City.",
+        "prefix": "and, pursuant to prior litigation, ",
+        "suffix": " The Bragg Strip defines the southern"
+      }
+    },
+    {
+      "id": "street-land-admission",
+      "stance": "weakens",
+      "claim": "The Court of Appeals held the City to its admission, made during the lawsuit, that Pretty Lake 5757 LLC owns the land beneath the City's right of way on the unbuilt stretch of Pretty Lake Avenue. The City now disputes that.",
+      "source": {
+        "title": "Court of Appeals of Virginia, City of Norfolk v. Pretty Lake 5757 LLC, Record No. 0073-25-1, April 21, 2026 (unpublished opinion, PDF)",
+        "url": "https://www.vacourts.gov/static/opinions/opncavwp/0073251.pdf"
+      },
+      "quote": "the City is not in a position now where it is permitted to take the inconsistent stance that it was not bound by its admission.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreib6spp4fk6el4v77rx4bv7nlfs2qk7k5hzdezaahrumffarsqkqx4",
+        "bytes": 218884,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the City is not in a position now where it is permitted to take the inconsistent stance that it was not bound by its admission.",
+        "prefix": "to do so at trial. As such, ",
+        "suffix": " V. The Use of the Right of Way and the"
+      }
+    },
+    {
+      "id": "boundary-moves",
+      "stance": "context",
+      "claim": "A 2009 court order measures the City's strip from the visible high-water mark, so its location, and the edge of the Snake Parcel, moves with the tide line.",
+      "source": {
+        "title": "Court of Appeals of Virginia, City of Norfolk v. Pretty Lake 5757 LLC, Record No. 0073-25-1, April 21, 2026 (unpublished opinion, PDF)",
+        "url": "https://www.vacourts.gov/static/opinions/opncavwp/0073251.pdf"
+      },
+      "quote": "This measurement causes the precise location of the Bragg Strip to be dynamic over time, moving seaward or landward with the then-existing high tide at Little Creek.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreib6spp4fk6el4v77rx4bv7nlfs2qk7k5hzdezaahrumffarsqkqx4",
+        "bytes": 218884,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "This measurement causes the precise location of the Bragg Strip to be dynamic over time, moving seaward or landward with the then-existing high tide at Little Creek.",
+        "prefix": "to the naked eye at high tide.\" ",
+        "suffix": " The City assessed real estate taxes"
+      }
+    },
+    {
+      "id": "walkways-allowed",
+      "stance": "rules",
+      "claim": "The Court of Appeals left in place the finding that letting the public cross the Pretty Lake Avenue parcel, by bicycle or on foot for example, fits the City's right of way.",
+      "source": {
+        "title": "Court of Appeals of Virginia, City of Norfolk v. Pretty Lake 5757 LLC, Record No. 0073-25-1, April 21, 2026 (unpublished opinion, PDF)",
+        "url": "https://www.vacourts.gov/static/opinions/opncavwp/0073251.pdf"
+      },
+      "quote": "is both consistent with the particular purpose for which the right of way was dedicated and puts no additional burden on Pretty Lake’s fee interest in the Pretty Lake Parcel.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreib6spp4fk6el4v77rx4bv7nlfs2qk7k5hzdezaahrumffarsqkqx4",
+        "bytes": 218884,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "is both consistent with the particular purpose for which the right of way was dedicated and puts no additional burden on Pretty Lake’s fee interest in the Pretty Lake Parcel.",
+        "prefix": "by, for example, bicycle or foot, ",
+        "suffix": "\" The circuit court further found \"that"
+      }
+    },
+    {
+      "id": "gazebos-not-allowed",
+      "stance": "rules",
+      "claim": "The circuit court found that the gazebos, trash cans, benches and grills on the Pretty Lake Avenue parcel go beyond that right of way, and the Court of Appeals found no error in that.",
+      "source": {
+        "title": "Court of Appeals of Virginia, City of Norfolk v. Pretty Lake 5757 LLC, Record No. 0073-25-1, April 21, 2026 (unpublished opinion, PDF)",
+        "url": "https://www.vacourts.gov/static/opinions/opncavwp/0073251.pdf"
+      },
+      "quote": "not consistent with the purpose for which the Right of Way was dedicated.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreib6spp4fk6el4v77rx4bv7nlfs2qk7k5hzdezaahrumffarsqkqx4",
+        "bytes": 218884,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "not consistent with the purpose for which the Right of Way was dedicated.",
+        "prefix": "on the Pretty Lake Parcel [were] ",
+        "suffix": "\" Giving deference to the findings of"
+      }
+    },
+    {
+      "id": "supreme-court-declined",
+      "stance": "weakens",
+      "claim": "WHRO reported that in November 2026 the Supreme Court of Virginia declined to review the case, and that the City has asked for a rehearing.",
+      "source": {
+        "title": "WHRO, December 22, 2026: \"Rising tides are encroaching on a property in East Ocean View. A legal dispute could lose the city millions to protect the same land.\"",
+        "url": "https://www.whro.org/environment/2026-12-22/rising-tides-are-encroaching-on-a-property-in-east-ocean-view-a-legal-dispute-could-lose-the-city-millions-to-protect-the-same-land"
+      },
+      "quote": "in November the Supreme Court of Virginia declined the city’s request to review the case. The city of Norfolk has petitioned the Supreme Court for a rehearing",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifr4thv4lm76ljiaain2vqqiqmv65mzdjepqxvxu4b3ozl2nw5ddm",
+        "bytes": 172045,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "in November the Supreme Court of Virginia declined the city’s request to review the case. The city of Norfolk has petitioned the Supreme Court for a rehearing",
+        "prefix": "the 2024 ruling earlier this year, and ",
+        "suffix": ", which is rarely granted. Meanwhile,"
+      }
+    },
+    {
+      "id": "second-lawsuit",
+      "stance": "weakens",
+      "claim": "WHRO reported that the City has a separate, pending lawsuit claiming it owns the land beneath the unbuilt stretch of Pretty Lake Avenue, though it reports the ruling in the first case confirmed that the company owns it.",
+      "source": {
+        "title": "WHRO, December 22, 2026: \"Rising tides are encroaching on a property in East Ocean View. A legal dispute could lose the city millions to protect the same land.\"",
+        "url": "https://www.whro.org/environment/2026-12-22/rising-tides-are-encroaching-on-a-property-in-east-ocean-view-a-legal-dispute-could-lose-the-city-millions-to-protect-the-same-land"
+      },
+      "quote": "The ruling confirmed that Pretty Lake 5757 LLC owns the Snake parcel and the land beneath the public right-of-way, which is an unpaved extension of Pretty Lake Avenue. The city has filed a separate lawsuit claiming Norfolk owns the latter. That case is pending.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifr4thv4lm76ljiaain2vqqiqmv65mzdjepqxvxu4b3ozl2nw5ddm",
+        "bytes": 172045,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The ruling confirmed that Pretty Lake 5757 LLC owns the Snake parcel and the land beneath the public right-of-way, which is an unpaved extension of Pretty Lake Avenue. The city has filed a separate lawsuit claiming Norfolk owns the latter. That case is pending.",
+        "prefix": "to the fishing pier and kayak launch. ",
+        "suffix": " Image via City of Norfolk An aerial"
+      }
+    },
+    {
+      "id": "redesign",
+      "stance": "confirms",
+      "claim": "WHRO reported that the City told the state it is changing the design so that all work stays south of the court-ordered boundary with the Snake Parcel, while not accepting that boundary as permanent.",
+      "source": {
+        "title": "WHRO, December 22, 2026: \"Rising tides are encroaching on a property in East Ocean View. A legal dispute could lose the city millions to protect the same land.\"",
+        "url": "https://www.whro.org/environment/2026-12-22/rising-tides-are-encroaching-on-a-property-in-east-ocean-view-a-legal-dispute-could-lose-the-city-millions-to-protect-the-same-land"
+      },
+      "quote": "the city is modifying the living shoreline design to ensure all work is south of the court-ordered boundary with the Snake parcel – though the city “in no way accepts it as an indicator of a permanent boundary.”",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifr4thv4lm76ljiaain2vqqiqmv65mzdjepqxvxu4b3ozl2nw5ddm",
+        "bytes": 172045,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the city is modifying the living shoreline design to ensure all work is south of the court-ordered boundary with the Snake parcel – though the city “in no way accepts it as an indicator of a permanent boundary.”",
+        "prefix": "resilience manager Justin Shafer said ",
+        "suffix": " Shafer also noted one of the site's"
+      }
+    },
+    {
+      "id": "company-objects",
+      "stance": "weakens",
+      "claim": "WHRO reported that the company's side believes the project would still intrude on its property, and worries that the boundary keeps moving.",
+      "source": {
+        "title": "WHRO, December 22, 2026: \"Rising tides are encroaching on a property in East Ocean View. A legal dispute could lose the city millions to protect the same land.\"",
+        "url": "https://www.whro.org/environment/2026-12-22/rising-tides-are-encroaching-on-a-property-in-east-ocean-view-a-legal-dispute-could-lose-the-city-millions-to-protect-the-same-land"
+      },
+      "quote": "believes the project would still impede on his property – and worries the boundaries are a moving target.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifr4thv4lm76ljiaain2vqqiqmv65mzdjepqxvxu4b3ozl2nw5ddm",
+        "bytes": 172045,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "believes the project would still impede on his property – and worries the boundaries are a moving target.",
+        "prefix": "to address would continue.\" But Reed ",
+        "suffix": " \"There's no way that they can"
+      }
+    },
+    {
+      "id": "city-says-strip-overtook",
+      "stance": "context",
+      "claim": "WHRO reported the City's position that its strip has moved inland over parts of the Snake Parcel, leaving that parcel as small separate patches.",
+      "source": {
+        "title": "WHRO, December 22, 2026: \"Rising tides are encroaching on a property in East Ocean View. A legal dispute could lose the city millions to protect the same land.\"",
+        "url": "https://www.whro.org/environment/2026-12-22/rising-tides-are-encroaching-on-a-property-in-east-ocean-view-a-legal-dispute-could-lose-the-city-millions-to-protect-the-same-land"
+      },
+      "quote": "the inland advancement of the Bragg strip has resulted in the Snake parcel now existing as isolated small patches of land.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifr4thv4lm76ljiaain2vqqiqmv65mzdjepqxvxu4b3ozl2nw5ddm",
+        "bytes": 172045,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "the inland advancement of the Bragg strip has resulted in the Snake parcel now existing as isolated small patches of land.",
+        "prefix": "or less continuous thin strip of land, ",
+        "suffix": "\" Like shorelines across the city, the"
+      }
+    },
+    {
+      "id": "no-ready-replacement",
+      "stance": "weakens",
+      "claim": "WHRO reported the City's coastal resilience manager saying that if the grant is lost, replacement money would take a while to line up.",
+      "source": {
+        "title": "WHRO, December 22, 2026: \"Rising tides are encroaching on a property in East Ocean View. A legal dispute could lose the city millions to protect the same land.\"",
+        "url": "https://www.whro.org/environment/2026-12-22/rising-tides-are-encroaching-on-a-property-in-east-ocean-view-a-legal-dispute-could-lose-the-city-millions-to-protect-the-same-land"
+      },
+      "quote": "if the city loses the grant, it would take a while to line up replacement funding.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreifr4thv4lm76ljiaain2vqqiqmv65mzdjepqxvxu4b3ozl2nw5ddm",
+        "bytes": 172045,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "if the city loses the grant, it would take a while to line up replacement funding.",
+        "prefix": "level more consistently.\" Shafer said ",
+        "suffix": " \"In the meantime, the land would"
+      }
+    },
+    {
+      "id": "three-year-clock",
+      "stance": "rules",
+      "claim": "The grant agreement, as presented to Council, requires the work to be finished within 36 months of the agreement's execution unless an extension is granted. It is dated as of August 1, 2024; the copy in the agenda is unsigned.",
+      "source": {
+        "title": "City of Norfolk, September 24, 2024 Council agenda item R-06: grant agreement CFPF-24-04-37 (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/90484/R-06-Acceptance-of-a-grant-for-the-East-Ocean-View-Community-Center-Shoreline-Project"
+      },
+      "quote": "within thirty-six (36) months of the execution of this Agreement.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif2axujgufzon7bb5qyo6v3vzyzn3voue3qn4ds7dtouwlsl55fme",
+        "bytes": 1402908,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "within thirty-six (36) months of the execution of this Agreement.",
+        "prefix": "presented to the Department, ",
+        "suffix": " Unless an extension is granted"
+      }
+    },
+    {
+      "id": "money-can-be-withdrawn",
+      "stance": "rules",
+      "claim": "Under the agreement, if the project doesn't start in time to finish by its deadline, the funding will be withdrawn and may go to other projects.",
+      "source": {
+        "title": "City of Norfolk, September 24, 2024 Council agenda item R-06: grant agreement CFPF-24-04-37 (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/90484/R-06-Acceptance-of-a-grant-for-the-East-Ocean-View-Community-Center-Shoreline-Project"
+      },
+      "quote": "funding will be withdrawn and may be redistributed to other qualifying projects at the discretion of the Department",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif2axujgufzon7bb5qyo6v3vzyzn3voue3qn4ds7dtouwlsl55fme",
+        "bytes": 1402908,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "funding will be withdrawn and may be redistributed to other qualifying projects at the discretion of the Department",
+        "prefix": "by the Department and the Authority, ",
+        "suffix": " in -4- consultation with the Chief"
+      }
+    },
+    {
+      "id": "state-can-end-agreement",
+      "stance": "rules",
+      "claim": "The agreement lets the Virginia Resources Authority change or end it for any reason with 30 days' written notice.",
+      "source": {
+        "title": "City of Norfolk, September 24, 2024 Council agenda item R-06: grant agreement CFPF-24-04-37 (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/90484/R-06-Acceptance-of-a-grant-for-the-East-Ocean-View-Community-Center-Shoreline-Project"
+      },
+      "quote": "The Authority may amend, modify or terminate this Agreement for any reason upon thirty (30) days’ written notice to the Grantee.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif2axujgufzon7bb5qyo6v3vzyzn3voue3qn4ds7dtouwlsl55fme",
+        "bytes": 1402908,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The Authority may amend, modify or terminate this Agreement for any reason upon thirty (30) days’ written notice to the Grantee.",
+        "prefix": "herein. Section 5.3. Termination. (a) ",
+        "suffix": " The Grantee shall not be paid for any"
+      }
+    },
+    {
+      "id": "one-extension",
+      "stance": "rules",
+      "claim": "A later finish date needs approval from both DCR and the Virginia Resources Authority, and the project must have started within nine months after the agreement's date. The agreement's own extension form words that differently, as nine months from the award, and mentions a one-year extension.",
+      "source": {
+        "title": "City of Norfolk, September 24, 2024 Council agenda item R-06: grant agreement CFPF-24-04-37 (PDF, letter, ordinance and agreement)",
+        "url": "https://www.norfolk.gov/DocumentCenter/View/90484/R-06-Acceptance-of-a-grant-for-the-East-Ocean-View-Community-Center-Shoreline-Project"
+      },
+      "quote": "Project must have commenced within the first nine (9) months after the date of this Agreement.",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreif2axujgufzon7bb5qyo6v3vzyzn3voue3qn4ds7dtouwlsl55fme",
+        "bytes": 1402908,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Project must have commenced within the first nine (9) months after the date of this Agreement.",
+        "prefix": "in Article III, and the approved Local ",
+        "suffix": " If the Local Project does not commence"
+      }
+    },
+    {
+      "id": "state-runs-fund",
+      "stance": "who_decides",
+      "claim": "State law has the Department of Conservation and Recreation direct where the Community Flood Preparedness Fund's grants go; the Virginia Resources Authority manages the Fund and is the City's counterpart in the agreement.",
+      "source": {
+        "title": "Code of Virginia § 10.1-603.25, Virginia Community Flood Preparedness Fund; loan and grant program",
+        "url": "https://law.lis.virginia.gov/vacode/title10.1/chapter6/section10.1-603.25/"
+      },
+      "quote": "The Department shall direct distribution of loans and grants from the Fund",
+      "found_by": "Claude Code routine (Siren: compile and update case files), run by Jason Edelman",
+      "checked": "2026-12-31",
+      "checked_via": "live",
+      "evidence": {
+        "cid": "bafkreietjmzslta53cmwknvyrn3k2w2j2m3v7las473eytkhwokmlfxcpq",
+        "bytes": 37344,
+        "read": "2026-12-31",
+        "via": "live"
+      },
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "The Department shall direct distribution of loans and grants from the Fund",
+        "prefix": "in the management of the Fund. ",
+        "suffix": " in accordance with the provisions of"
+      }
+    }
+  ],
+  "what_would_help": [
+    {
+      "text": "Watch for DCR's decision on the grant, which WHRO reported was planned by early January 2027. It decides whether most of the project's money stays.",
+      "finding": "state-decision-january"
+    },
+    {
+      "text": "Ask the Office of Resilience for the revised design, and whether it still covers the full 1,500 feet and half an acre the grant describes.",
+      "finding": "redesign"
+    },
+    {
+      "text": "If the grant is withdrawn, watch for the City to propose replacement money; the yearly budget and capital plan hearings are one chance to speak on it.",
+      "finding": "no-ready-replacement"
+    },
+    {
+      "text": "If the work cannot finish within 36 months of signing, ask whether the project started within nine months of the agreement, which an extension depends on.",
+      "finding": "one-extension"
+    }
+  ],
+  "records_to_request": [
+    "DCR's November 2, 2026 notice placing grant CFPF-24-04-37 on hold, the City's response, and DCR's decision (ask the City of Norfolk or DCR).",
+    "The signed grant agreement CFPF-24-04-37 with its execution date, and any extension request or amendment.",
+    "Any quarterly progress reports to DCR that the agreement requires, and the amounts reimbursed so far.",
+    "The original and revised living shoreline designs, with the survey (WHRO shows one reflecting July 2024 tides) showing the Bragg Strip, the Snake Parcel and the Pretty Lake Avenue right of way.",
+    "Any wetlands or marine permit applications for the project (Norfolk Wetlands Board, Virginia Marine Resources Commission, U.S. Army Corps of Engineers)."
+  ],
+  "pending": [
+    "DCR's decision on whether the City keeps the $3,705,000 grant, which WHRO reported was planned by early January 2027.",
+    "The Supreme Court of Virginia's November 2026 refusal and the City's petition for rehearing: reported by WHRO, not yet read in a court record.",
+    "DCR's November 2, 2026 hold notice and the City's response about a month later: reported by WHRO, not yet read.",
+    "The City's separate lawsuit over the land under Pretty Lake Avenue: case number and next date not found.",
+    "When the grant agreement was signed, which sets the 36-month deadline, and whether work began within nine months; the agenda copy is unsigned.",
+    "What the state's final 2023 grant manual says about projects on private property; only a draft was found.",
+    "Whether Council adopted the September 10, 2024 appropriation of the grant and match as presented (agenda item R-09): the meeting's page was not available on the Council portal on December 31, 2026.",
+    "What the City told the state about the land dispute when it applied in November 2023: the application form's text does not mention it, but the attachments were not available to read."
+  ]
+}
